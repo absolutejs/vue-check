@@ -128,7 +128,8 @@ Errors in `.ts` files pass through unchanged. The output format is `vue-tsc`'s:
 
   The first changes one result: `vue-tsc` 3.3.14 doesn't check the props after a URL in a component's
   props (`<Child href="https://example.com" :count="'text'" />`), because its codegen turns the URL's
-  `//` into a comment, and vue-check does. Both are tracked, with their removal steps, in
+  `//` into a comment. Both vue-check and `vue-tsc` 3.4.0 report the error in either prop order.
+  Both workarounds and their removal steps are tracked in
   `UPSTREAM_ISSUES.md` (vuejs/language-tools#6360 and #6361).
 
   Any other syntax error that maps nowhere is codegen's own, which `vue-tsc` hides and then

@@ -12,12 +12,12 @@ duplicate or as fixed for a narrower case.
 
 ## Current status
 
-Last checked: **2026-11-16**, on `vue-tsc` / `@vue/language-core` **3.3.14**, vue 3.5.25, TypeScript
+Baseline check: **2026-11-16**, on `vue-tsc` / `@vue/language-core` **3.3.14**, vue 3.5.25, TypeScript
 5.9.3, Bun 1.4.4.
 
 | #   | Problem                                                    | Upstream                       | Fixed? |
 | --- | ---------------------------------------------------------- | ------------------------------ | ------ |
-| 1   | A prop value containing `//` hides the props after it      | vuejs/language-tools#6360 open | No     |
+| 1   | A prop value containing `//` hides the props after it      | vuejs/language-tools#6360 closed | Yes, in 3.4.0 |
 | 2   | An empty event handler generates code that doesn't parse   | vuejs/language-tools#6361 open | No     |
 | 3   | `bun check` output carries no error length                 | oven-sh/bun#45708 open         | No     |
 | 4   | `bun check` reports a TS2589 others don't, repeated, depending on threads | oven-sh/bun#49100 open | No     |
@@ -29,11 +29,12 @@ Last checked: **2026-11-16**, on `vue-tsc` / `@vue/language-core` **3.3.14**, vu
 
 - **Dependency:** `@vue/language-core` (vuejs/language-tools),
   `packages/language-core/lib/codegen/template/element.ts`
-- **Status:** open, filed by us 2026-11-13
+- **Status:** Closed by [PR #6371](https://github.com/vuejs/language-tools/pull/6371) on 2026-11-21.
+  The fix shipped in [3.4.0](https://github.com/vuejs/language-tools/releases/tag/v3.4.0).
     - **vuejs/language-tools#6360**: https://github.com/vuejs/language-tools/issues/6360
 
 **Symptom.** On a component, a wrong prop type after a prop whose value contains `//` is not
-reported by `vue-tsc`:
+reported by `vue-tsc` 3.3.14:
 
 ```vue
 <Child href="https://example.com" :count="'text'" />   <!-- vue-tsc: no error -->
@@ -62,11 +63,12 @@ error `vue-tsc` misses (the one result this changes; see README "Known differenc
 4. The blog post (absolutejs-docs, `src/frontend/components/blog/vueCheck/VueCheckContent.tsx`): the
    note that vue-check reports the error `vue-tsc` misses.
 
-**On fixed versions.** `repairPropsCopy` only rewrites the comment pattern on props copy lines, so once
-the codegen leaves strings alone it has nothing to undo (test: "code without the rewrite is untouched").
-vue-check and `vue-tsc` then agree on the example above, and footprint 3 and 4 become wrong.
+**Verified 2026-12-05.** With Vue 3.5.25 and TypeScript 5.9.3, the upstream repro has three
+invalid `count` props: after a URL, before a URL, and after a plain string. Standalone `vue-tsc`
+3.3.11, 3.3.12, 3.3.13 and 3.4.0 reported all three TS2322 errors. Version 3.3.14 missed the
+first. On both 3.3.14 and 3.4.0, vue-check reported all three at the same locations as fixed
+`vue-tsc`. Keep the repair and its tests while projects on 3.3.14 are supported.
 
-**Change when the fix ships:** in footprint 3 and 4, say which `vue-tsc` versions have the difference.
 **Remove when:** vue-check's oldest supported `vue-tsc` includes the fix. Delete footprint 1 and 2, the
 two doc mentions and the post note. Verify with the example above on that oldest version: `vue-tsc`
 reports both lines, and vue-check (without the repair) reports the same.

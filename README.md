@@ -153,7 +153,7 @@ Environment: Intel(R) Core(TM) Ultra 7 155U, 12 GB RAM (container limit 6 GB), B
   (`src/generate.ts`). The first changes one result. In `<Child href="https://example.com"
   :count="'text'" />`, `vue-tsc` 3.3.14 reports no error for `count`, because its codegen turns the `//`
   in the URL into the start of a comment that hides the props after it. `vue-check` reports the error,
-  as `vue-tsc` does when `count` comes before the URL.
+  as `vue-tsc` 3.4.0 does with either prop order.
 
 - **`checkJs` with a JavaScript `<script setup>` on vue-tsc 3.2.** That version of Vue's codegen writes
   TypeScript into a JavaScript component. Without `checkJs`, vue-check checks it the way vue-tsc does
