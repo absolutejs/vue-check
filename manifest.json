@@ -1,0 +1,31 @@
+{
+  "contract": 2,
+  "identity": {
+    "name": "@absolutejs/vue-check",
+    "category": "tooling",
+    "tagline": "Check Vue components and TypeScript projects with Bun",
+    "description": "Type-check Vue projects on Bun's native TypeScript checker: vue-tsc's output, at a fraction of the memory.",
+    "docsUrl": "https://github.com/absolutejs/vue-check"
+  },
+  "discovery": {
+    "intents": ["check Vue components and TypeScript projects with Bun"],
+    "keywords": ["tooling", "vue", "check"]
+  },
+  "integration": {
+    "mode": "code-first",
+    "description": "Run the vue-check command from the project directory."
+  },
+  "settings": {
+    "type": "object",
+    "properties": {}
+  },
+  "wiring": [],
+  "requires": {
+    "peers": [
+      {
+        "name": "typescript",
+        "range": ">=5.0.0"
+      }
+    ]
+  }
+}

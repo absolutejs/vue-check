@@ -104,7 +104,7 @@ done
 # at exactly this version.
 main="$npm_dir/vue-check"
 mkdir -p "$main"
-cp -R src README.md LICENSE package.json "$main/"
+cp -R src README.md LICENSE manifest.json manifest.mjs manifest.d.mts package.json "$main/"
 node -e '
 const fs = require("node:fs");
 const file = process.argv[1];
