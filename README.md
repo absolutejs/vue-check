@@ -173,6 +173,15 @@ Environment: Intel(R) Core(TM) Ultra 7 155U, 12 GB RAM (container limit 6 GB), B
 Workarounds for upstream bugs, and when to remove them, are tracked in
 [UPSTREAM_ISSUES.md](UPSTREAM_ISSUES.md).
 
+## Failures and exit codes
+
+vue-check never reports a project as clean when it couldn't check it. It
+exits 0 with no errors, 2 with type errors or when the tsconfig isn't found,
+and 3 when the check couldn't run (Vue codegen failed, a file it can't
+handle, or the checker stopped): those print "the project was NOT
+type-checked" and why. A cached result is replayed with its original exit
+code. As a developer tool it records no runtime health.
+
 ## License
 
 MIT
