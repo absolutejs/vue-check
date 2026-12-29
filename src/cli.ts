@@ -103,9 +103,9 @@ const oracleTsc = process.env.VUE_CHECK_TSC;
 /* The checker names every file it read, for the cache to watch. */
 const listFiles = useCache ? ['--listFiles'] : [];
 const checkStarted = performance.now();
-const checked = Bun.spawnSync(
+const check = (extra: string[] = []) => Bun.spawnSync(
 	oracleTsc
-		? [...(process.platform === 'win32' && !oracleTsc.endsWith('.exe') ? ['node'] : []), oracleTsc, '-p', checkConfig, '--noEmit', '--pretty', 'false', ...listFiles, ...passThrough]
+		? [...(process.platform === 'win32' && !oracleTsc.endsWith('.exe') ? ['node'] : []), oracleTsc, '-p', checkConfig, '--noEmit', '--pretty', 'false', ...listFiles, ...passThrough, ...extra]
 		: [
 				process.execPath,
 				'check',
@@ -117,12 +117,14 @@ const checked = Bun.spawnSync(
 				'--no-script',
 				...(threads ? [`--threads=${threads}`] : []),
 				...listFiles,
-				...passThrough
+				...passThrough,
+				...extra
 			],
 	{ cwd: root, stderr: 'pipe', stdout: 'pipe' }
 );
-const checkMs = performance.now() - checkStarted;
-const mapStarted = performance.now();
+let checked = check();
+let checkMs = performance.now() - checkStarted;
+let mapStarted = performance.now();
 // Keep source maps out of the parent process while the checker is at peak memory.
 const codegenResult = JSON.parse(readFileSync(join(outDir, 'codegen.json'), 'utf8')) as Serialized & {
 	reads: { configs: string[]; skipped: string[]; trees: string[] };
@@ -168,7 +170,52 @@ const sourcePaths = (message: string) =>
 
 const ERROR_LINE = /^(.+?)\((\d+),(\d+)\): (error|warning) (TS\d+): (.*)$/;
 const GLOBAL_ERROR = /^error TS\d+: /;
-const lines = checked.stdout.toString().split(/\r?\n/);
+/* A project's `rootDir` is checked against where each file is, and a
+ * generated file is in .vue-check/, outside it. TS6059 names the file and the
+ * rootDir: for a generated file whose Vue file is under that rootDir the
+ * error is this tool's own doing and vue-tsc has none. One whose Vue file is
+ * outside it too is the project's, and is reported for the Vue file. */
+const ROOT_DIR_ERROR = /^File '([^']+)' is not under 'rootDir' '([^']+)'/;
+const sourceOfGenerated = new Map(generatedPaths);
+const isOwnRootDirError = (message: string) => {
+	const [, file = '', rootDir = ''] = ROOT_DIR_ERROR.exec(message) ?? [];
+	const source = sourceOfGenerated.get(displayPath(file));
+	if (!source) return false;
+	const inside = relative(rootDir, source);
+
+	return inside !== '' && inside !== '..' && !inside.startsWith('..' + sep) && !isAbsolute(inside);
+};
+let lines = checked.stdout.toString().split(/\r?\n/);
+// Bun can stop before semantic checks on a global TS6059. Retry only
+// when every diagnostic points at a twin whose source is inside rootDir.
+// Preserve genuine out-of-root imports and all other project errors.
+if (checked.exitCode !== 0 && lines.some(line => line.startsWith('error TS6059: '))) {
+	const diagnostics = lines.filter(line => GLOBAL_ERROR.test(line) || ERROR_LINE.test(line));
+	if (diagnostics.every(line => line.startsWith('error TS6059: ') && isOwnRootDirError(line.slice('error TS6059: '.length)))) {
+		const start = performance.now();
+		const rootDir = ROOT_DIR_ERROR.exec(diagnostics[0]!.slice('error TS6059: '.length))![2]!;
+		const retry = check(['--rootDir', root, ...(useCache ? [] : ['--listFiles'])]);
+		const elapsed = performance.now() - start;
+		checkMs += elapsed;
+		mapStarted += elapsed;
+		const retried = retry.stdout.toString().split(/\r?\n/);
+		// TS can stop after naming just the first file outside rootDir.
+		// Verify the entire program before accepting the wider root.
+		const files = retried.filter(line => isAbsolute(line) && !ERROR_LINE.test(line));
+		const outside = files.find(file => {
+			const source = sourceOfGenerated.get(displayPath(file)) ?? file;
+			if (/\.d\.[cm]?ts$/i.test(source) || displayPath(source).includes('/node_modules/')) return false;
+			const path = relative(rootDir, source);
+			return path === '..' || path.startsWith('..' + sep) || isAbsolute(path);
+		});
+		if (outside) {
+			console.error(`vue-check: cannot relax rootDir '${rootDir}' because '${outside}' is outside it.`);
+		} else if (files.some(file => sourceOfGenerated.has(displayPath(file)))) {
+			checked = retry;
+			lines = retried;
+		}
+	}
+}
 const fileOf = (rawFile: string) => relative(root, resolve(root, rawFile));
 /* The maps, as data. A file whose rules aren't all data (see serialize.ts),
  * or with an error code the fixed rules weren't evaluated for, is
@@ -282,9 +329,13 @@ let parser: Ts | null = null;
 const projectTypeScript = (): Ts => {
 	if (parser) return parser;
 	const projectRequire = createRequire(join(root, 'package.json'));
-	for (const from of ['vue-tsc/package.json', 'package.json'])
+	for (const from of ['vue-tsc/package.json', './package.json'])
 		try {
-			parser = createRequire(projectRequire.resolve(from))('typescript') as Ts;
+			const req = createRequire(projectRequire.resolve(from));
+			// TypeScript 7's native CLI package lacks the legacy parser API.
+			const candidate = req(req.resolve('typescript')) as Ts;
+			if (!candidate?.ScriptKind || typeof candidate.createSourceFile !== 'function') continue;
+			parser = candidate;
 
 			return parser;
 		} catch {
@@ -532,21 +583,6 @@ const sourcePosition = (file: string, map: SourceMap, line: number, column: numb
  * needs asking TypeScript's parser whether it is a syntax error. */
 const TYPE_CHECK_ONLY = new Set(['TS2304', 'TS2322', 'TS2339', 'TS2344', 'TS2345', 'TS6133', 'TS6196']);
 const typeChecked = lines.some((line) => TYPE_CHECK_ONLY.has(ERROR_LINE.exec(line)?.[5] ?? ''));
-/* A project's `rootDir` is checked against where each file is, and a
- * generated file is in .vue-check/, outside it. TS6059 names the file and the
- * rootDir: for a generated file whose Vue file is under that rootDir the
- * error is this tool's own doing and vue-tsc has none. One whose Vue file is
- * outside it too is the project's, and is reported for the Vue file. */
-const ROOT_DIR_ERROR = /^File '([^']+)' is not under 'rootDir' '([^']+)'/;
-const sourceOfGenerated = new Map(generatedPaths);
-const isOwnRootDirError = (message: string) => {
-	const [, file = '', rootDir = ''] = ROOT_DIR_ERROR.exec(message) ?? [];
-	const source = sourceOfGenerated.get(displayPath(file));
-	if (!source) return false;
-	const inside = relative(rootDir, source);
-
-	return inside !== '' && !inside.startsWith('..');
-};
 let errors = 0;
 /* Every error the checker printed, before mapping drops vue-tsc's hidden ones. */
 let reported = 0;

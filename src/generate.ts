@@ -282,6 +282,27 @@ type EmbeddedCode = {
 	mappings: { data: ownVolar.CodeInformation; generatedLengths?: number[]; generatedOffsets: number[]; lengths: number[]; sourceOffsets: number[] }[];
 	text: string;
 };
+// Some Vue generators concatenate a setup block and the first helper
+// without a newline. Only split at a mapped end immediately before
+// </script>, so a similar string inside user code stays untouched.
+const separateSetup = ({ text, mappings }: EmbeddedCode, source: string) => {
+	if (!text.includes('const __VLS_ctx') || !/[^\s;]<\/script>/i.test(source)) return text;
+	for (const mapping of mappings) {
+		for (const [i, start] of mapping.sourceOffsets.entries()) {
+			const length = mapping.lengths[i];
+			const offset = mapping.generatedOffsets[i];
+			if (!length || offset === undefined || !source.startsWith('</script>', start + length)) continue;
+			const end = offset + (mapping.generatedLengths?.[i] ?? length);
+			if (!text.startsWith('const __VLS_ctx', end) || /[\n\r;]/.test(text[end - 1] ?? '')) continue;
+			for (const other of mappings) {
+				other.generatedOffsets = other.generatedOffsets.map(pos => pos >= end ? pos + 1 : pos);
+			}
+			return text.slice(0, end) + '\n' + text.slice(end);
+		}
+	}
+	return text;
+};
+
 type GenerateResult = {
 	extendedConfigs: Map<string, unknown>;
 	project: ReturnType<typeof parseProject> | undefined;
@@ -600,7 +621,7 @@ export const generate = (options: { native?: false; only?: string[]; outDir: str
 			if (!embedded.id.startsWith('script_') || embedded.id === 'script_raw') continue;
 			/* The generated code's own language: a plain <script> is JavaScript, as
 			 * vue-tsc's virtual file is (so checkJs decides, not us). */
-			const original = embedded.text;
+			const original = separateSetup(embedded, text);
 			const twin = twinLanguage(ts, EXTENSIONS[embedded.languageId] ?? '.ts', original, Boolean(parsed.options.checkJs) || /@ts-check\b/.test(text));
 			if (twin.unsupported)
 				unparsed.push({

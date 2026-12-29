@@ -75,15 +75,15 @@ const checkCase = async (name: string): Promise<CaseResult> => {
 	const withTsc7 = await vueCheck(tsc7);
 	const ours = await vueCheck();
 	const invalid = [
-		...(oracle.exitCode > 2 || (oracle.exitCode !== 0 && !oracle.errors.length) ? [`vue-tsc exited ${oracle.exitCode}`] : []),
+		...(![0, 1, 2].includes(oracle.exitCode) || (oracle.exitCode !== 0 && !oracle.errors.length) ? [`vue-tsc exited ${oracle.exitCode}`] : []),
 		...[
 			['vue-check (project TS)', withProjectTs],
 			['vue-check (tsc 7)', withTsc7],
 			['vue-check', ours]
 		].flatMap(([label, result]) => {
-			const { exitCode, stderr } = result as typeof ours;
+			const { errors, exitCode, stderr } = result as typeof ours;
 
-			return exitCode === 0 || exitCode === 2 ? [] : [`${label as string} exited ${exitCode}: ${stderr}`];
+			return exitCode === 0 || (exitCode === 2 && errors.length > 0) ? [] : [`${label as string} exited ${exitCode}: ${stderr}`];
 		})
 	];
 	const handling = { onlyVueCheck: minus(withProjectTs.errors, oracle.errors), onlyVueTsc: minus(oracle.errors, withProjectTs.errors) };
@@ -131,3 +131,4 @@ const report = {
 mkdirSync(join(tool, 'bench/results'), { recursive: true });
 writeFileSync(join(tool, 'bench/results', (process.argv.includes('--native') ? process.platform + '-' : '') + 'conformance.json'), JSON.stringify(report, null, '\t'));
 console.log(JSON.stringify({ ...report, failing: report.failing.map((result) => result.name), withTypeScript7Changes: undefined }, null, 2));
+if (results.some(result => result.invalid.length)) process.exitCode = 1;

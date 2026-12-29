@@ -158,7 +158,8 @@ const withChecker = async (tsc: string) => {
 	});
 	const [stdout, exitCode] = await Promise.all([new Response(child.stdout).text(), child.exited]);
 
-	return { errors: errorsOf(stdout), exitCode, finished: existsSync(phasesFile) && [0, 2].includes(exitCode) };
+	const errors = errorsOf(stdout);
+	return { errors, exitCode, finished: existsSync(phasesFile) && (exitCode === 0 || (exitCode === 2 && errors.length > 0)) };
 };
 /* The tsc a TypeScript package ships, from its own `bin` (an aliased package
  * such as @typescript/typescript6 names it tsc6). */
@@ -205,7 +206,16 @@ const invalid = Object.fromEntries(
 			.map((item) => item.exitCode)
 	])
 );
-const anyInvalid = Object.values(invalid).some((codes) => codes.length > 0) || !withProjectTs.finished || !withTsc7.finished;
+// All repetitions and both thread settings must reproduce the same diagnostics.
+const unstable = Object.entries(results).flatMap(([name, list]) => {
+	const expected = name === 'vue-tsc' ? oracle : ours;
+	return list.flatMap(({ stdout }, index) => {
+		const actual = errorsOf(stdout);
+		return actual.length === expected.length && actual.every((line, i) => line === expected[i])
+			? [] : [{ name, run: index + 1 }];
+	});
+});
+const anyInvalid = unstable.length > 0 || Object.values(invalid).some((codes) => codes.length > 0) || !withProjectTs.finished || !withTsc7.finished;
 
 const versionOf = (command: string[]) => {
 	const result = Bun.spawnSync(command, { cwd: project, stderr: 'pipe', stdout: 'pipe' });
@@ -248,6 +258,7 @@ const environment = {
 const report = {
 	environment,
 	invalidRuns: invalid,
+	unstable,
 	oraclesFinished: withProjectTs.finished && withTsc7.finished,
 	cores: availableParallelism(),
 	/** Same errors as vue-tsc on the same TypeScript, and end to end apart from exactly TypeScript 7's own changes. */

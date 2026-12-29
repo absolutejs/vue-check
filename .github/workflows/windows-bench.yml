@@ -16,8 +16,6 @@ jobs:
         with:
           persist-credentials: false
       - id: projects
-        env:
-          MESSAGE: ${{ github.event.head_commit.message }}
         run: |
           node --input-type=module <<'JS' >> "$GITHUB_OUTPUT"
           import { readFileSync } from 'node:fs';
@@ -27,10 +25,6 @@ jobs:
             os: ['ubuntu-24.04', 'windows-2025'],
             project: ['conformance', 'vue-pure-admin-planted-errors', ...names]
           };
-          if (process.env.MESSAGE.includes('[windows-probe]')) {
-            matrix.os = ['windows-2025'];
-            matrix.project = ['vitepress-docs', 'element-plus', 'misskey', 'vue-vben-admin', 'airi'];
-          }
           console.log('matrix=' + JSON.stringify(matrix));
           JS
   measure:
@@ -110,17 +104,7 @@ jobs:
           }
       - name: Measure
         if: runner.os == 'Windows'
-        env:
-          TRACE: ${{ contains(github.event.head_commit.message, '[windows-probe]') }}
-        run: |
-          if ($env:TRACE -eq 'true') {
-            $env:VUE_CHECK_NATIVE_EXPLAIN='1'
-            bun run bench sweep D:/c --inside-vm --only=$env:PROJECT --runs=1
-            if ($LASTEXITCODE) { exit 1 }
-            node bench/trace.mjs "bench/results/win32-$env:PROJECT.json"
-          } else {
-            bun run bench sweep D:/c --inside-vm --only=$env:PROJECT --runs=5
-          }
+        run: bun run bench sweep D:/c --inside-vm --only=$env:PROJECT --runs=5
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
