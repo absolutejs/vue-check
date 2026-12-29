@@ -1,5 +1,5 @@
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
-import { dirname, isAbsolute, join, parse, relative, resolve } from 'node:path';
+import { dirname, isAbsolute, join, parse, relative, resolve, sep } from 'node:path';
 import { createRequire } from 'node:module';
 import * as ownVolar from '@volar/language-core';
 import * as ownCore from '@vue/language-core';
@@ -108,6 +108,11 @@ export type SourceMap = {
 	/** Volar's own filter, from the project's @volar/language-core. */
 	shouldReport: (data: unknown, code: string) => boolean;
 };
+
+// TypeScript and Vue use forward slashes, including on Windows. Keying
+// the same file twice can overwrite its generated script with a different
+// component name when the import walk visits it again.
+const vuePath = (file: string) => sep === '/' ? file : file.replaceAll(sep, '/');
 
 const REFERENCE = /^\/\/\/\s*<reference\s+(path|types)\s*=\s*["']([^"']+)["']/gm;
 const EXTENSIONS: Record<string, '.js' | '.jsx' | '.ts' | '.tsx'> = {
@@ -278,6 +283,8 @@ type EmbeddedCode = {
 	text: string;
 };
 type GenerateResult = {
+	extendedConfigs: Map<string, unknown>;
+	project: ReturnType<typeof parseProject> | undefined;
 	codeFeatures: CodeFeatures;
 	core: typeof ownCore;
 	extensions: string[];
@@ -296,7 +303,7 @@ type GenerateResult = {
  */
 export const generate = (options: { native?: false; only?: string[]; outDir: string; root: string; tsconfig: string }): GenerateResult => {
 	const { core, coreRequire, ts, typescriptFile, volar } = projectModules(options.root);
-	const parsed = core.createParsedCommandLine(ts, ts.sys, options.tsconfig);
+	const parsed = core.createParsedCommandLine(ts, ts.sys, vuePath(options.tsconfig));
 	/* As vue-tsc sets up its plugin: versions that keep Vue's global types in
 	 * a file have vue-tsc write it (createGlobalTypesWriter); later ones don't. */
 	const withWriter = core as unknown as {
@@ -347,7 +354,9 @@ export const generate = (options: { native?: false; only?: string[]; outDir: str
 	const unparsed: UnparsedFile[] = [];
 	const references: { link: string; real: string }[] = [];
 	const isVue = (file: string) => extensions.some((extension) => file.endsWith(extension));
-	const projectFiles = options.only ? [] : projectFilesOf(ts, options.tsconfig, extensions);
+	const extendedConfigs = new Map<string, unknown>();
+	const project = options.only ? undefined : parseProject(ts, options.tsconfig, extensions, extendedConfigs);
+	const projectFiles = project?.fileNames ?? [];
 	/*
 	 * The Vue files to generate: the project's own, then every one the program
 	 * reaches by import (a monorepo's workspace packages, say), as vue-tsc
@@ -356,7 +365,7 @@ export const generate = (options: { native?: false; only?: string[]; outDir: str
 	 * code and from source files outside node_modules, and resolved as the
 	 * project resolves them.
 	 */
-	const queue = options.only ? [...options.only] : projectFiles.filter(isVue);
+	const queue = options.only ? options.only.map(vuePath) : projectFiles.filter(isVue).map(vuePath);
 	const queued = new Set(queue);
 	const scanned = new Set<string>();
 	const resolutionCache = ts.createModuleResolutionCache(dirname(options.tsconfig), (name) => name, parsed.options);
@@ -421,7 +430,7 @@ export const generate = (options: { native?: false; only?: string[]; outDir: str
 		}
 		if (known.has(name)) return known.get(name);
 		const found = ts.resolveModuleName(name, file, parsed.options, resolutionHost, resolutionCache).resolvedModule?.resolvedFileName;
-		const resolved = found === undefined ? undefined : (declarationOf.get(found) ?? found);
+		const resolved = found === undefined ? undefined : vuePath(declarationOf.get(found) ?? found);
 		known.set(name, resolved);
 
 		return resolved;
@@ -443,7 +452,7 @@ export const generate = (options: { native?: false; only?: string[]; outDir: str
 	};
 	const vueTarget = (name: string, from: string) => {
 		const candidates = name.startsWith('.') || isAbsolute(name) ? [resolve(dirname(from), name)] : aliasTargets(name);
-		for (const candidate of candidates) if (existsSync(candidate)) return candidate;
+		for (const candidate of candidates) if (existsSync(candidate)) return vuePath(candidate);
 		const target = resolveFrom(name, from);
 
 		return target !== undefined && isVue(target) ? packageTarget(name, target, from) : null;
@@ -551,6 +560,7 @@ export const generate = (options: { native?: false; only?: string[]; outDir: str
 		}
 		const text = read(file);
 		const nativeResult = nativeResults.get(file);
+		if (!process.env.VUE_CHECK_NATIVE_EXPLAIN) nativeResults.delete(file);
 		const fromNative = nativeResult !== undefined && 'generated' in nativeResult;
 		const embeddedCodes = ((): EmbeddedCode[] | null => {
 			if (nativeResult && 'generated' in nativeResult) {
@@ -653,5 +663,5 @@ export const generate = (options: { native?: false; only?: string[]; outDir: str
 		);
 	}
 
-	return { codeFeatures: codeFeaturesOf(core, coreRequire), core, extensions, maps, packageImports, references, ts, unparsed };
+	return { codeFeatures: codeFeaturesOf(core, coreRequire), core, extendedConfigs, extensions, maps, packageImports, project, references, ts, unparsed };
 };

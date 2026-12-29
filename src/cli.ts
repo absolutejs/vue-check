@@ -84,11 +84,6 @@ if (codegen.exitCode !== 0) {
 	console.error('vue-check: Vue codegen failed (above), so the project was NOT type-checked.');
 	process.exit(3);
 }
-const codegenResult = JSON.parse(readFileSync(join(outDir, 'codegen.json'), 'utf8')) as Serialized & {
-	reads: { configs: string[]; skipped: string[]; trees: string[] };
-	unparsed: UnparsedFile[];
-};
-const unparsedFiles = codegenResult.unparsed;
 const checkConfig = join(outDir, 'tsconfig.json');
 
 const threads = argument('--threads');
@@ -128,6 +123,12 @@ const checked = Bun.spawnSync(
 );
 const checkMs = performance.now() - checkStarted;
 const mapStarted = performance.now();
+// Keep source maps out of the parent process while the checker is at peak memory.
+const codegenResult = JSON.parse(readFileSync(join(outDir, 'codegen.json'), 'utf8')) as Serialized & {
+	reads: { configs: string[]; skipped: string[]; trees: string[] };
+	unparsed: UnparsedFile[];
+};
+const unparsedFiles = codegenResult.unparsed;
 
 const configChain = (config: string, seen = new Set<string>()): string[] => {
 	if (seen.has(config) || !existsSync(config)) return [];

@@ -16,8 +16,11 @@ import type { SourceMap } from './generate';
  */
 
 export type Verify = boolean | number;
+// A file's segments stay encoded until the checker names that file. The
+// optional fifth array is needed only for unequal generated/source lengths.
+type Segment = [Verify, number[], number[], number[], number[]?];
 export type SerialMap = Omit<SourceMap, 'mappings' | 'shouldReport'> & {
-	mappings: (Omit<SourceMap['mappings'][number], 'data'> & { verify: Verify })[];
+	mappings: string;
 	/** A segment has a rule that isn't data: ask Volar (regenerate the file). */
 	regenerate: boolean;
 };
@@ -58,14 +61,17 @@ export const serialize = (
 		maps: Object.fromEntries(
 			Object.entries(maps).map(([file, map]) => {
 				let regenerate = false;
-				const mappings = map.mappings.map(({ data, ...mapping }) => {
+				const mappings: Segment[] = [];
+				for (const { data, generated, source, lengths, generatedLengths } of map.mappings) {
 					const verify = verifyOf(data);
 					if (verify === null) regenerate = true;
 
-					return { ...mapping, verify: verify ?? false };
-				});
+					const segment: Segment = [verify ?? false, generated, source, lengths];
+					if (generatedLengths !== lengths) segment.push(generatedLengths);
+					mappings.push(segment);
+				}
 
-				return [file, { mappings, regenerate, shift: map.shift, source: map.source }];
+				return [file, { mappings: JSON.stringify(mappings), regenerate, shift: map.shift, source: map.source }];
 			})
 		),
 		rules
@@ -74,7 +80,9 @@ export const serialize = (
 
 /** A SourceMap that decides from the data, as Volar would have. */
 export const deserialize = (map: SerialMap, rules: number[][]): SourceMap => ({
-	mappings: map.mappings.map(({ verify, ...mapping }) => ({ ...mapping, data: verify })),
+	mappings: (JSON.parse(map.mappings) as Segment[]).map(([data, generated, source, lengths, generatedLengths]) => ({
+		data, generated, source, lengths, generatedLengths: generatedLengths ?? lengths
+	})),
 	shift: map.shift,
 	shouldReport: (data, code) => (typeof data === 'number' ? !(rules[data] ?? []).includes(Number(code)) : Boolean(data)),
 	source: map.source

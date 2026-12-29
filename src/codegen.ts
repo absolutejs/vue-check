@@ -2,7 +2,7 @@
 import { mirrorLink } from './mirrorLink';
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, isAbsolute, join, parse, relative, resolve } from 'node:path';
-import { generate, mirrorOf, packagesFolderOf, parseProject } from './generate';
+import { generate, mirrorOf, packagesFolderOf } from './generate';
 import { serialize } from './serialize';
 
 /*
@@ -18,7 +18,7 @@ import { serialize } from './serialize';
  */
 
 const [root = process.cwd(), tsconfig = join(root, 'tsconfig.json'), outDir = join(root, '.vue-check')] = process.argv.slice(2);
-const { codeFeatures, core, extensions, maps, packageImports, references, ts: projectTs, unparsed } = generate({ outDir, root, tsconfig });
+const { codeFeatures, extendedConfigs, extensions, maps, packageImports, project, references, ts: projectTs, unparsed } = generate({ outDir, root, tsconfig });
 
 /* A generated twin resolves imports from its own folder: bare imports walk up
  * node_modules folders, and the nearest package.json sets a file's module
@@ -72,8 +72,7 @@ const packageRoots = [
  * the order files enter a program decides the order types are created, and
  * so how TypeScript prints them in messages. */
 const generatedFor = new Map(Object.entries(maps).map(([file, map]) => [join(root, map.source), join(root, file)]));
-const extendedConfigs = new Map<string, unknown>();
-const project = parseProject(projectTs, tsconfig, extensions, extendedConfigs);
+if (!project) throw new Error('Missing project configuration during code generation');
 const files = project.fileNames.flatMap((file) => {
 	if (!extensions.some((extension) => file.endsWith(extension))) return [file];
 	const generatedFile = generatedFor.get(resolve(file));

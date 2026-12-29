@@ -2,7 +2,7 @@ import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
-import { dirname, isAbsolute, join, relative } from 'node:path';
+import { dirname, join, posix, sep } from 'node:path';
 
 /*
  * The native codegen (native/, see docs/NATIVE.md): a port of one exact
@@ -189,7 +189,7 @@ const portedPackages = (coreRequire: NodeJS.Require) => {
 		if (major !== '3' || minor !== '5' || rest.length > 0 || !(Number(patch) >= first && Number(patch) <= last))
 			return `@vue/compiler-dom ${compilerDomVersion}`;
 		const compilerCore = createRequire(compilerDom).resolve('@vue/compiler-core');
-		const decode = createRequire(compilerCore).resolve('entities/decode');
+		const decode = createRequire(compilerCore).resolve('entities/decode').split(sep).join('/');
 		const entities = versionOf(join(decode.slice(0, decode.lastIndexOf('/entities/') + 10), 'package.json'));
 		if (!ENTITIES.test(entities)) return `entities ${entities}`;
 
@@ -322,8 +322,10 @@ export const nativeCodegen = (core: unknown, ts: unknown, coreRequire: NodeJS.Re
 	const typesRoot = options.typesRoot ?? '';
 	/* As the codegen's reference lines name the types folder (generateGlobalTypesReference). */
 	const typesPathOf = (file: string) => {
-		if (!isAbsolute(typesRoot)) return typesRoot;
-		const relativePath = relative(dirname(file), typesRoot);
+		// Vue uses path-browserify (POSIX), so a Windows drive path is
+		// emitted verbatim rather than relativized with backslashes.
+		if (!posix.isAbsolute(typesRoot)) return typesRoot;
+		const relativePath = posix.relative(posix.dirname(file), typesRoot);
 
 		return relativePath !== typesRoot && !relativePath.startsWith('./') && !relativePath.startsWith('../') ? `./${relativePath}` : relativePath;
 	};

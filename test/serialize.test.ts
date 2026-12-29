@@ -46,3 +46,11 @@ describe('serialize', () => {
 		expect(seen).toBe(0);
 	});
 });
+
+test('source maps round-trip unequal lengths and multiple offsets through JSON', () => {
+	const live = mapOf({ verification: true });
+	const segment = { data: true, generated: [4, 20], source: [0, 15], lengths: [3, 6], generatedLengths: [7, 6] };
+	live['a.vue.ts']!.mappings.push({ ...segment, data: { verification: true } });
+	const { maps, rules } = JSON.parse(JSON.stringify(serialize(live, {}, codes)));
+	expect(deserialize(maps['a.vue.ts'], rules).mappings[1]).toEqual(segment);
+});
