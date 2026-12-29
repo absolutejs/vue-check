@@ -13,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-24.04, windows-2025]
+        os: ${{ fromJSON(contains(github.event.head_commit.message, '[linux-only]') && '["ubuntu-24.04"]' || '["ubuntu-24.04","windows-2025"]') }}
         project:
           - conformance
           - airi
@@ -72,6 +72,7 @@ jobs:
           mkdir -p bench/results
           docker run --rm --network none --memory 10g --memory-swap 10g --user "$(id -u):$(id -g)" \
             -v "$PWD:/tool:ro" -v "$PWD/bench/results:/tool/bench/results" -v /tmp/c:/tmp/c \
+            -v /usr/lib/x86_64-linux-gnu/libatomic.so.1:/usr/lib/x86_64-linux-gnu/libatomic.so.1:ro \
             -v "$(which bun):/usr/local/bin/bun:ro" -v "$(which node):/usr/local/bin/node:ro" \
             -e HOME=/tmp -e VUE_CHECK_NATIVE=/tool/package/bin/vue-check-codegen -w /tool ubuntu:24.04 \
             bun bench/index.ts sweep /tmp/c --inside-vm --only="$PROJECT" --runs=5
