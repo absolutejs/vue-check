@@ -71,7 +71,7 @@ const KINDS: Kind[] = [
 		plant: (text, id, file) => {
 			const component = vueFiles[id % vueFiles.length];
 			if (!component) return null;
-			let path = relative(dirname(join(directory, file)), join(directory, component));
+			let path = relative(dirname(join(directory, file)), join(directory, component)).replaceAll('\\', '/');
 			if (!path.startsWith('.')) path = `./${path}`;
 
 			return `import type VueCheckComponent${id} from '${path}';\n${text}\nexport const vueCheckProps${id}: InstanceType<typeof VueCheckComponent${id}>['$props'] = { vueCheckUnknownProp${id}: 1 };\n`;

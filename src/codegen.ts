@@ -1,5 +1,6 @@
 #!/usr/bin/env bun
-import { existsSync, mkdirSync, symlinkSync, writeFileSync } from 'node:fs';
+import { mirrorLink } from './mirrorLink';
+import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, isAbsolute, join, parse, relative, resolve } from 'node:path';
 import { generate, mirrorOf, packagesFolderOf, parseProject } from './generate';
 import { serialize } from './serialize';
@@ -35,7 +36,7 @@ for (const map of Object.values(maps)) {
 			if (!existsSync(real)) continue;
 			const mirrored = join(mirrorOf(outDir, folder), entry);
 			mkdirSync(dirname(mirrored), { recursive: true });
-			if (!existsSync(mirrored)) symlinkSync(real, mirrored);
+			if (!existsSync(mirrored)) mirrorLink(real, mirrored);
 		}
 		if (folder === parse(folder).root) break;
 	}
@@ -48,7 +49,7 @@ for (const { link, real } of references)
 	for (const suffix of ['', '.d.ts', '.ts', '/index.d.ts']) {
 		if (!existsSync(real + suffix) || existsSync(link + suffix)) continue;
 		mkdirSync(dirname(link + suffix), { recursive: true });
-		symlinkSync(real + suffix, link + suffix);
+		mirrorLink(real + suffix, link + suffix);
 		break;
 	}
 
@@ -75,7 +76,7 @@ const extendedConfigs = new Map<string, unknown>();
 const project = parseProject(projectTs, tsconfig, extensions, extendedConfigs);
 const files = project.fileNames.flatMap((file) => {
 	if (!extensions.some((extension) => file.endsWith(extension))) return [file];
-	const generatedFile = generatedFor.get(file);
+	const generatedFile = generatedFor.get(resolve(file));
 
 	return generatedFile ? [generatedFile] : [];
 });

@@ -101,7 +101,7 @@ export const readsOf = (given: {
 	for (const file of [...given.programFiles, ...given.sources]) {
 		if (generated(file)) continue;
 		if (!inTree(file)) files.add(file);
-		if (!file.includes('/node_modules/') && !inTree(file)) folders.add(dirname(file));
+		if (!/[\\/]node_modules[\\/]/.test(file) && !inTree(file)) folders.add(dirname(file));
 	}
 	for (let folder = given.root; ; folder = dirname(folder)) {
 		for (const name of LOCKFILES) files.add(join(folder, name));

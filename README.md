@@ -43,7 +43,9 @@ nothing, so `vue-check` exits with an error that names the file instead of repor
 
 ## How it's tested
 
-The same way Bun proved its checker against TypeScript: a differential, with the reference tools as
+Run `bun run bench` for a Windows or Linux smoke test. See the [benchmark guide](bench/README.md) for corpus runs.
+
+The corpus uses differential testing with the reference tools as
 oracles and no expected output stored. Every project is checked four ways, and each claim is an exact
 equality (every code, message, file, line and column):
 

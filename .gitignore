@@ -4,3 +4,4 @@ bench/apps/
 bench/results/*.raw.json
 *.log
 .DS_Store
+bench/results/fixture-*.json

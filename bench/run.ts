@@ -1,8 +1,10 @@
 #!/usr/bin/env bun
-import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { availableParallelism, cpus, tmpdir, totalmem } from 'node:os';
+import { sample, type PhaseRss } from './memory';
+import { tsc7 } from './typescript';
 import { createRequire } from 'node:module';
-import { dirname, join } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
 
 /*
  * vue-check against vue-tsc on a real project: the same errors, and what each
@@ -11,7 +13,7 @@ import { dirname, join } from 'node:path';
  *
  *   bun bench/run.ts <project-dir> [--runs=5] [--tsconfig=tsconfig.json] [--vue-tsc-args="--skipLibCheck"]
  *
- * Memory is the peak RSS of the whole process tree (sampled from /proc every
+ * Memory is the peak RSS of the whole process tree (sampled every
  * 20 ms), so all of vue-check's processes are counted together; each step's
  * own peak is recorded too (by which process it is). Time is wall-clock.
  * bun check uses every core by default; it's also measured on one thread so
@@ -21,45 +23,16 @@ import { dirname, join } from 'node:path';
 const option = (name: string, fallback: string) =>
 	process.argv.find((value) => value.startsWith(`--${name}=`))?.split('=').slice(1).join('=') ?? fallback;
 
-const project = process.argv[2];
-if (!project) throw new Error('usage: bun bench/run.ts <project-dir>');
-const runs = Number(option('runs', '5'));
+const input = process.argv[2]?.startsWith('--') ? undefined : process.argv[2];
+const project = resolve(input ?? join(import.meta.dir, 'fixture'));
+
+const runs = Number(option('runs', input ? '5' : '1'));
+if (!Number.isSafeInteger(runs) || runs < 1) throw new Error('Expected a positive --runs count');
+const name = option('name', input ? 'result' : 'fixture-' + process.platform);
+if (!/^[\w.-]+$/.test(name)) throw new Error('Invalid result name');
 const tsconfig = option('tsconfig', 'tsconfig.json');
 const vueTscArgs = option('vue-tsc-args', '').split(' ').filter(Boolean);
 const tool = join(import.meta.dir, '..');
-
-const rssOf = (pid: number) => {
-	try {
-		const status = readFileSync(`/proc/${pid}/status`, 'utf8');
-
-		return Number(/VmRSS:\s+(\d+)/.exec(status)?.[1] ?? 0) * 1024;
-	} catch {
-		return 0;
-	}
-};
-const childrenOf = (pid: number): number[] => {
-	try {
-		return readdirSync(`/proc/${pid}/task`).flatMap((task) =>
-			readFileSync(`/proc/${pid}/task/${task}/children`, 'utf8').split(' ').filter(Boolean).map(Number)
-		);
-	} catch {
-		return [];
-	}
-};
-const treePids = (pid: number): number[] => [pid, ...childrenOf(pid).flatMap(treePids)];
-/* Which vue-check step a process is: its own codegen process, the checker
- * (bun check or tsc), or the CLI itself (mapping errors back). */
-const phaseOf = (pid: number): 'check' | 'codegen' | 'map' => {
-	try {
-		const argv = readFileSync(`/proc/${pid}/cmdline`, 'utf8').split('\0');
-		if (argv.some((value) => value.endsWith('/codegen.ts'))) return 'codegen';
-		if (argv[1] === 'check' || argv.some((value) => value.endsWith('/tsc'))) return 'check';
-	} catch {
-		// Exited between samples.
-	}
-
-	return 'map';
-};
 
 type Phases = {
 	checkMs: number;
@@ -68,7 +41,7 @@ type Phases = {
 	regeneratedFiles: number;
 	vueFiles: number;
 };
-type PhaseRss = Record<'check' | 'codegen' | 'map', number>;
+
 type Measurement = { exitCode: number; peakRssBytes: number; phaseRss: PhaseRss; phases?: Phases; stdout: string; wallMs: number };
 
 const phasesFile = join(tmpdir(), `vue-check-phases-${process.pid}.json`);
@@ -78,19 +51,18 @@ const measure = async (command: string[]): Promise<Measurement> => {
 	const child = Bun.spawn(command, {
 		cwd: project,
 		env: { ...process.env, VUE_CHECK_PHASES: phasesFile },
-		stderr: 'pipe',
+		stderr: 'inherit',
 		stdout: 'pipe'
 	});
 	let peak = 0;
 	const phaseRss: PhaseRss = { check: 0, codegen: 0, map: 0 };
 	const sampler = setInterval(() => {
-		const now: PhaseRss = { check: 0, codegen: 0, map: 0 };
-		for (const pid of treePids(child.pid)) now[phaseOf(pid)] += rssOf(pid);
+		const now = sample(child.pid);
 		peak = Math.max(peak, now.check + now.codegen + now.map);
 		for (const phase of ['check', 'codegen', 'map'] as const) phaseRss[phase] = Math.max(phaseRss[phase], now[phase]);
 	}, 20);
-	const [stdout, exitCode] = await Promise.all([new Response(child.stdout).text(), child.exited]);
-	clearInterval(sampler);
+	const [stdout, exitCode] = await Promise.all([new Response(child.stdout).text(), child.exited]).finally(() => clearInterval(sampler));
+	if (!peak) throw new Error('No process memory samples collected');
 	const wallMs = performance.now() - started;
 	const phases = existsSync(phasesFile) ? (JSON.parse(readFileSync(phasesFile, 'utf8')) as Phases) : undefined;
 
@@ -181,7 +153,7 @@ const withChecker = async (tsc: string) => {
 	const child = Bun.spawn([process.execPath, join(tool, 'src/cli.ts'), '-p', tsconfig, ...vueTscArgs], {
 		cwd: project,
 		env: { ...process.env, VUE_CHECK_PHASES: phasesFile, VUE_CHECK_TSC: tsc },
-		stderr: 'pipe',
+		stderr: 'inherit',
 		stdout: 'pipe'
 	});
 	const [stdout, exitCode] = await Promise.all([new Response(child.stdout).text(), child.exited]);
@@ -202,7 +174,7 @@ const projectTsc = (() => {
 
 	return tscOf(fromVueTsc.resolve('typescript/package.json'));
 })();
-const tsc7 = join(tool, 'node_modules/@typescript/typescript-linux-x64/lib/tsc');
+
 const withProjectTs = await withChecker(projectTsc);
 const withTsc7 = await withChecker(tsc7);
 const vueHandling = { onlyVueCheck: minus(withProjectTs.errors, oracle), onlyVueTsc: minus(oracle, withProjectTs.errors) };
@@ -224,7 +196,8 @@ const invalid = Object.fromEntries(
 			.filter(
 				(item) =>
 					// vue-tsc (tsc) exits 0, 1 or 2 after a check; vue-check 0 or 2.
-					(name.startsWith('vue-check') ? item.exitCode !== 0 && item.exitCode !== 2 : item.exitCode > 2) ||
+					!(name.startsWith('vue-check') ? [0, 2] : [0, 1, 2]).includes(item.exitCode) ||
+					(item.exitCode !== 0 && !errorsOf(item.stdout).length) ||
 					// vue-check writes its phase report only after a finished check, so a
 					// run without one crashed, whatever its exit code says.
 					(name.startsWith('vue-check') && !item.phases)
@@ -237,7 +210,9 @@ const anyInvalid = Object.values(invalid).some((codes) => codes.length > 0) || !
 const versionOf = (command: string[]) => {
 	const result = Bun.spawnSync(command, { cwd: project, stderr: 'pipe', stdout: 'pipe' });
 
-	return result.stdout.toString().trim().split('\n')[0] ?? '';
+	const version = result.stdout.toString().trim().split(/\r?\n/)[0];
+	if (result.exitCode !== 0 || !version) throw new Error('Cannot obtain version from ' + command.join(' '));
+	return version;
 };
 /* Everything a reader needs to judge or repeat the numbers. */
 const environment = {
@@ -252,10 +227,14 @@ const environment = {
 		}
 	})(),
 	cpu: cpus()[0]?.model ?? 'unknown',
-	node: process.version,
+	node: versionOf(['node', '--version']),
+	platform: process.platform,
+	arch: process.arch,
+	memoryMetric: process.platform === 'win32' ? 'working set' : 'RSS',
+	sampleIntervalMs: 20,
 	projectTypeScript: versionOf(['node', projectTsc, '--version']).replace('Version ', ''),
 	totalMemoryGB: Math.round(totalmem() / 2 ** 30),
-	tsc7: versionOf([join(tool, 'node_modules/@typescript/typescript-linux-x64/lib/tsc'), '--version']).replace('Version ', ''),
+	tsc7: versionOf([tsc7, '--version']).replace('Version ', ''),
 	// vue-tsc --version prints TypeScript's version; vue-tsc's own is in its package.
 	vueTsc: (() => {
 		try {
@@ -279,7 +258,7 @@ const report = {
 		endToEnd.onlyExpected.length === 0 &&
 		endToEnd.onlyVueCheck.length === 0,
 	/** bun check against real tsc 7.0.2, on exactly the same generated code: must be empty both ways. */
-	bunCheckMatchesTsc7: bunVsTsc7.onlyBunCheck.length === 0 && bunVsTsc7.onlyTsc7.length === 0,
+	bunCheckMatchesTsc7: !anyInvalid && bunVsTsc7.onlyBunCheck.length === 0 && bunVsTsc7.onlyTsc7.length === 0,
 	bunVsTsc7,
 	endToEnd,
 	typeScript7Changes,
@@ -289,7 +268,14 @@ const report = {
 	summary
 };
 mkdirSync(join(tool, 'bench/results'), { recursive: true });
-const name = option('name', 'result');
 writeFileSync(join(tool, `bench/results/${name}.json`), JSON.stringify(report, null, '\t'));
 writeFileSync(join(tool, `bench/results/${name}.raw.json`), JSON.stringify(results));
+rmSync(phasesFile, { force: true });
 console.log(JSON.stringify(report, null, 2));
+if (anyInvalid) process.exitCode = 1;
+if (!input) {
+	const found = Object.values(results).every(list => list.every(item =>
+		errorsOf(item.stdout).some(line => line.startsWith('src/App.vue(2,7): error TS2322:'))
+	));
+	if (!found || !report.identical || !report.bunCheckMatchesTsc7) process.exitCode = 1;
+}

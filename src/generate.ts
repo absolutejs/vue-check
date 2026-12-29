@@ -17,7 +17,7 @@ const projectModules = (root: string) => {
 	 * then ours. */
 	const installed = (requirer: NodeJS.Require, name: string) => {
 		const resolved = requirer.resolve(name);
-		if (!resolved.includes('/node_modules/')) throw new Error(`${name} is not installed here`);
+		if (!/[\\/]node_modules[\\/]/.test(resolved)) throw new Error(`${name} is not installed here`);
 
 		return resolved;
 	};
@@ -458,7 +458,7 @@ export const generate = (options: { native?: false; only?: string[]; outDir: str
 		resolved !== undefined &&
 		!resolved.endsWith('.d.ts') &&
 		!isVue(resolved) &&
-		(!resolved.includes('/node_modules/') || name.startsWith('./') || name.startsWith('../'));
+		(!/[\\/]node_modules[\\/]/.test(resolved) || name.startsWith('./') || name.startsWith('../'));
 	const importsIn = (text: string) => ts.preProcessFile(text, true, true).importedFiles.map((imported) => imported.fileName);
 	/* What each source file imports, read natively and ahead of the walk
 	 * below (see importReader): the files given, then every file they reach.

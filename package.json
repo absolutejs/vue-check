@@ -20,7 +20,7 @@
 		"bun": ">=1.4.4"
 	},
 	"scripts": {
-		"bench": "bun bench/run.ts",
+		"bench": "bun bench/index.ts",
 		"test": "bun test",
 		"typecheck": "bun check"
 	},

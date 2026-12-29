@@ -1,7 +1,7 @@
 #!/usr/bin/env bun
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
-import { dirname, isAbsolute, join, relative, resolve } from 'node:path';
+import { dirname, isAbsolute, join, relative, resolve, sep } from 'node:path';
 import * as ownSourceMap from '@volar/source-map';
 import type { SourceMap, UnparsedFile } from './generate';
 import { keyOf, readsOf, remember, remembered } from './cache';
@@ -35,6 +35,7 @@ const argument = (name: string) => {
 };
 
 const root = process.cwd();
+const displayPath = (file: string) => file.split(sep).join('/');
 const tsconfig = resolve(root, argument('-p') ?? argument('--project') ?? 'tsconfig.json');
 if (!existsSync(tsconfig)) {
 	console.error(`vue-check: ${relative(root, tsconfig)} not found`);
@@ -109,7 +110,7 @@ const listFiles = useCache ? ['--listFiles'] : [];
 const checkStarted = performance.now();
 const checked = Bun.spawnSync(
 	oracleTsc
-		? [oracleTsc, '-p', checkConfig, '--noEmit', '--pretty', 'false', ...listFiles, ...passThrough]
+		? [...(process.platform === 'win32' && !oracleTsc.endsWith('.exe') ? ['node'] : []), oracleTsc, '-p', checkConfig, '--noEmit', '--pretty', 'false', ...listFiles, ...passThrough]
 		: [
 				process.execPath,
 				'check',
@@ -147,11 +148,11 @@ const optionPosition = (message: string) => {
 			if (index < 0) continue;
 			const { column, line } = positionOf(text, index);
 
-			return `${relative(root, config)}(${line},${column})`;
+			return `${displayPath(relative(root, config))}(${line},${column})`;
 		}
 	}
 
-	return `${relative(root, tsconfig)}(1,1)`;
+	return `${displayPath(relative(root, tsconfig))}(1,1)`;
 };
 
 /* A message that names a generated file names its Vue file, as vue-tsc's do
@@ -166,7 +167,7 @@ const sourcePaths = (message: string) =>
 
 const ERROR_LINE = /^(.+?)\((\d+),(\d+)\): (error|warning) (TS\d+): (.*)$/;
 const GLOBAL_ERROR = /^error TS\d+: /;
-const lines = checked.stdout.toString().split('\n');
+const lines = checked.stdout.toString().split(/\r?\n/);
 const fileOf = (rawFile: string) => relative(root, resolve(root, rawFile));
 /* The maps, as data. A file whose rules aren't all data (see serialize.ts),
  * or with an error code the fixed rules weren't evaluated for, is
@@ -600,7 +601,7 @@ for (const line of lines) {
 		continue;
 	}
 	errors++;
-	print(`${map ? map.source : file}(${position.line},${position.column}): ${severity} ${code}: ${sourcePaths(message ?? '')}`);
+	print(`${displayPath(map ? map.source : file)}(${position.line},${position.column}): ${severity} ${code}: ${sourcePaths(message ?? '')}`);
 }
 if (phasesFile)
 	writeFileSync(

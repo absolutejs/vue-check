@@ -1,0 +1,80 @@
+name: Windows benchmark
+on:
+  workflow_dispatch:
+  push:
+    branches: [bench/windows-corpus]
+    paths: ['.github/workflows/windows-bench.yml', 'bench/*.ts', 'src/**', 'bun.lock']
+permissions:
+  contents: read
+jobs:
+  measure:
+    runs-on: windows-2025
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        project:
+          - conformance
+          - airi
+          - directus
+          - misskey
+          - 1panel
+          - vue-pure-admin-planted-errors
+          - soybean-admin
+          - naive-ui-admin
+          - slidev
+          - vitepress-client
+          - vitepress-docs
+          - halo-console-components
+          - vue-element-plus-admin
+          - vue-vben-admin
+          - gitea
+          - vue-pure-admin
+          - element-plus
+          - dozzle
+          - vueuse
+          - vikunja
+          - reka-ui
+          - vue-devtools
+    env:
+      PROJECT: ${{ matrix.project }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: 26.15.1
+          package-manager-cache: false
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6
+        with:
+          bun-version: 1.5.0
+      - name: Prepare pinned tools
+        run: |
+          git config --global core.longpaths true
+          bun install --frozen-lockfile --ignore-scripts
+          if ($LASTEXITCODE) { exit 1 }
+          npm pack @absolutejs/vue-check-windows-x64@0.4.2 --ignore-scripts --silent
+          $archive = 'absolutejs-vue-check-windows-x64-0.4.2.tgz'
+          $hash = [Convert]::ToBase64String([Security.Cryptography.SHA512]::HashData([IO.File]::ReadAllBytes((Resolve-Path $archive).Path)))
+          if ($hash -cne 'bsoItBkgPKGdTNLKP+k/2gWoVO6rka4HxMwvpZdqwr93jwMdVBfRH1V63OIsmOZz+6hOIpwg30lbv2l8b1zs/Q==') { throw 'Codegen integrity mismatch' }
+          tar -xf $archive package/bin/vue-check-codegen.exe
+          $binary = (Resolve-Path package/bin/vue-check-codegen.exe).Path
+          "VUE_CHECK_NATIVE=$binary" >> $env:GITHUB_ENV
+          & $binary --version
+      - name: Install pinned project without scripts
+        run: bun run bench setup D:/c --inside-vm --only=$env:PROJECT
+      - name: Block benchmark executables from outbound access
+        run: |
+          $tsc = (Resolve-Path node_modules/@typescript/typescript-win32-x64/lib/tsc.exe).Path
+          foreach ($exe in @((Get-Command bun).Source, (Get-Command node).Source, $tsc, $env:VUE_CHECK_NATIVE)) {
+            New-NetFirewallRule -DisplayName "Offline benchmark $exe" -Direction Outbound -Action Block -Program $exe | Out-Null
+          }
+      - name: Measure
+        run: bun run bench sweep D:/c --inside-vm --only=$env:PROJECT --runs=5
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: win32-${{ matrix.project }}
+          path: bench/results/win32-*.json
+          if-no-files-found: error

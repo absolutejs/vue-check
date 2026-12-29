@@ -1,7 +1,8 @@
 #!/usr/bin/env bun
-import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { tsc7 } from './typescript';
 import { createRequire } from 'node:module';
-import { dirname, join } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
 
 /*
  * Vue's own conformance suite: every case in vuejs/language-tools'
@@ -17,8 +18,8 @@ import { dirname, join } from 'node:path';
  * bench/run-in-docker.sh: run it inside the container).
  */
 
-const workspace = process.argv[2];
-if (!workspace) throw new Error('usage: bun bench/conformance.ts <workspace>');
+const workspace = resolve(process.argv[2] ?? '.');
+if (!process.argv[2]) throw new Error('usage: bun bench/conformance.ts <workspace>');
 const jobs = Number(process.argv.find((value) => value.startsWith('--jobs='))?.split('=')[1] ?? '4');
 const tool = join(import.meta.dir, '..');
 const workspaceRequire = createRequire(join(workspace, 'package.json'));
@@ -32,11 +33,13 @@ const tscOf = (packageJson: string) => {
 	return join(dirname(packageJson), entry);
 };
 const projectTsc = tscOf(createRequire(vueTsc).resolve('typescript/package.json'));
-const tsc7 = join(tool, 'node_modules/@typescript/typescript-linux-x64/lib/tsc');
+
 const casesDir = join(workspace, 'tsc');
 const cases = readdirSync(casesDir)
 	.filter((name) => existsSync(join(casesDir, name, 'tsconfig.json')))
 	.sort();
+
+if (!cases.length || !Number.isSafeInteger(jobs) || jobs < 1) throw new Error('Expected conformance cases and positive job count');
 
 const errorsOf = (stdout: string) =>
 	stdout
@@ -72,7 +75,7 @@ const checkCase = async (name: string): Promise<CaseResult> => {
 	const withTsc7 = await vueCheck(tsc7);
 	const ours = await vueCheck();
 	const invalid = [
-		...(oracle.exitCode > 2 ? [`vue-tsc exited ${oracle.exitCode}`] : []),
+		...(oracle.exitCode > 2 || (oracle.exitCode !== 0 && !oracle.errors.length) ? [`vue-tsc exited ${oracle.exitCode}`] : []),
 		...[
 			['vue-check (project TS)', withProjectTs],
 			['vue-check (tsc 7)', withTsc7],
@@ -125,5 +128,6 @@ const report = {
 	failing: results.filter((result) => !passing.includes(result)),
 	withTypeScript7Changes: passing.filter((result) => result.notes)
 };
-writeFileSync(join(tool, 'bench/results/conformance.json'), JSON.stringify(report, null, '\t'));
+mkdirSync(join(tool, 'bench/results'), { recursive: true });
+writeFileSync(join(tool, 'bench/results', (process.argv.includes('--native') ? process.platform + '-' : '') + 'conformance.json'), JSON.stringify(report, null, '\t'));
 console.log(JSON.stringify({ ...report, failing: report.failing.map((result) => result.name), withTypeScript7Changes: undefined }, null, 2));

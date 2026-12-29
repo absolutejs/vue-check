@@ -1,5 +1,6 @@
 import { expect, test } from 'bun:test';
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
+import { mirrorLink } from '../src/mirrorLink';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
@@ -14,8 +15,8 @@ test('clearing .vue-check removes its links, not their targets', () => {
 	writeFileSync(join(base, 'project', 'package.json'), '{}');
 	const mirror = join(base, 'project', '.vue-check', 'project');
 	mkdirSync(mirror, { recursive: true });
-	symlinkSync(join(base, 'project', 'node_modules'), join(mirror, 'node_modules'));
-	symlinkSync(join(base, 'project', 'package.json'), join(mirror, 'package.json'));
+	mirrorLink(join(base, 'project', 'node_modules'), join(mirror, 'node_modules'));
+	mirrorLink(join(base, 'project', 'package.json'), join(mirror, 'package.json'));
 
 	rmSync(join(base, 'project', '.vue-check'), { force: true, recursive: true });
 

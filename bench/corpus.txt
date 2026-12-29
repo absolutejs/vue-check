@@ -1,7 +1,7 @@
 # The benchmark corpus: name|repository|commit|project dir|workspace root (- for none)|tsconfig|vue-tsc args|vue-tsc heap in MB (optional)
 # The heap is for the projects vue-tsc can't check within Node's default limit (about 2 GB).
 # Commits are full hashes: a shallow fetch of one commit needs the whole hash.
-# bench/setup-corpus.sh clones and installs it; bench/sweep.sh runs the differential over it.
+# Use bun run bench setup and bun run bench sweep. See bench/README.md.
 soybean-admin|soybeanjs/soybean-admin|d2dfefd757e37d8d6077ea1cea6181fb628d6097|soybean-admin|-|tsconfig.json|--skipLibCheck
 naive-ui-admin|jekip/naive-ui-admin|c9db4cde447240eaa17fbe439f507680819add3d|naive-ui-admin|-|tsconfig.json|--skipLibCheck
 slidev|slidevjs/slidev|437f139ccd4c8482a193b217922e7800a5b3baec|slidev|-|tsconfig.json|--skipLibCheck
