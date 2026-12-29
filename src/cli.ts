@@ -158,10 +158,10 @@ const optionPosition = (message: string) => {
 /* A message that names a generated file names its Vue file, as vue-tsc's do
  * (its virtual file is the .vue file itself). */
 const generatedPaths = Object.entries(codegenResult.maps).map(
-	([file, map]) => [join(root, file), join(root, map.source)] as const
+	([file, map]) => [displayPath(join(root, file)), displayPath(join(root, map.source))] as const
 );
 const sourcePaths = (message: string) =>
-	message.includes(outDir)
+	message.includes(displayPath(outDir))
 		? generatedPaths.reduce((text, [generatedFile, source]) => text.split(generatedFile).join(source), message)
 		: message;
 
@@ -540,7 +540,7 @@ const ROOT_DIR_ERROR = /^File '([^']+)' is not under 'rootDir' '([^']+)'/;
 const sourceOfGenerated = new Map(generatedPaths);
 const isOwnRootDirError = (message: string) => {
 	const [, file = '', rootDir = ''] = ROOT_DIR_ERROR.exec(message) ?? [];
-	const source = sourceOfGenerated.get(file);
+	const source = sourceOfGenerated.get(displayPath(file));
 	if (!source) return false;
 	const inside = relative(rootDir, source);
 

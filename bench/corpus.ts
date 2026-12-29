@@ -56,8 +56,13 @@ export async function corpus(action: 'setup' | 'sweep', args: string[]) {
 		for (const p of selected) {
 			const root = p.project.split('/')[0]!;
 			await checkout(p.repo, p.commit, join(dir, root));
-			const folder = join(dir, p.workspace === '-' ? root : p.workspace);
-			if (!installed.has(folder)) await install(folder);
+			const folder = join(dir, p.workspace === '-' ? p.project : p.workspace);
+			if (installed.has(folder)) continue;
+			// Some pnpm workspaces have Git dependencies whose integrity values
+			// Bun cannot import. Keep the repository's lockfile and verify it with pnpm.
+			if (native && process.env.BENCH_PNPM)
+				await exec([process.env.BENCH_PNPM, 'install', '--frozen-lockfile', '--ignore-scripts'], folder);
+			else await install(folder);
 			installed.add(folder);
 		}
 		if (!only || only === plantedName) {

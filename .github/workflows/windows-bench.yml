@@ -62,6 +62,11 @@ jobs:
           $binary = (Resolve-Path package/bin/vue-check-codegen.exe).Path
           "VUE_CHECK_NATIVE=$binary" >> $env:GITHUB_ENV
           & $binary --version
+      - name: Use Misskey's pinned lockfile reader
+        if: matrix.project == 'misskey'
+        run: |
+          npm install --ignore-scripts --prefix D:/tools @pnpm/exe.win32-x64@12.17.0
+          "BENCH_PNPM=D:/tools/node_modules/@pnpm/exe.win32-x64/pnpm.exe" >> $env:GITHUB_ENV
       - name: Install pinned project without scripts
         run: bun run bench setup D:/c --inside-vm --only=$env:PROJECT
       - name: Block benchmark executables from outbound access
