@@ -1,4 +1,4 @@
-name: Windows benchmark
+name: Vue benchmark
 on:
   workflow_dispatch:
   push:
@@ -8,11 +8,12 @@ permissions:
   contents: read
 jobs:
   measure:
-    runs-on: windows-2025
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 90
     strategy:
       fail-fast: false
       matrix:
+        os: [ubuntu-24.04, windows-2025]
         project:
           - conformance
           - airi
@@ -49,7 +50,33 @@ jobs:
       - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6
         with:
           bun-version: 1.5.0
-      - name: Prepare pinned tools
+      - name: Prepare Linux tools
+        if: runner.os == 'Linux'
+        run: |
+          bun install --frozen-lockfile --ignore-scripts
+          npm pack @absolutejs/vue-check-linux-x64@0.4.2 --ignore-scripts --silent
+          archive=absolutejs-vue-check-linux-x64-0.4.2.tgz
+          test "$(openssl dgst -sha512 -binary "$archive" | openssl base64 -A)" = 'yT8JrNHkyOAd+zr3fzT93grvgJs0eK6uYmrEhNezArbuvMGVu1HEyWK+3s6IwuC8VeMlBXIBmZZyK/TVJI9itQ=='
+          tar -xf "$archive" package/bin/vue-check-codegen
+          package/bin/vue-check-codegen --version
+          if [ "$PROJECT" = misskey ]; then
+            npm install --ignore-scripts --prefix /tmp/tools @pnpm/exe.linux-x64@12.17.0
+            echo 'BENCH_PNPM=/tmp/tools/node_modules/@pnpm/exe.linux-x64/pnpm' >> "$GITHUB_ENV"
+          fi
+      - name: Install Linux project without scripts
+        if: runner.os == 'Linux'
+        run: bun run bench setup /tmp/c --inside-vm --only="$PROJECT"
+      - name: Measure Linux without networking
+        if: runner.os == 'Linux'
+        run: |
+          mkdir -p bench/results
+          docker run --rm --network none --memory 10g --memory-swap 10g --user "$(id -u):$(id -g)" \
+            -v "$PWD:/tool:ro" -v "$PWD/bench/results:/tool/bench/results" -v /tmp/c:/tmp/c \
+            -v "$(which bun):/usr/local/bin/bun:ro" -v "$(which node):/usr/local/bin/node:ro" \
+            -e HOME=/tmp -e VUE_CHECK_NATIVE=/tool/package/bin/vue-check-codegen -w /tool ubuntu:24.04 \
+            bun bench/index.ts sweep /tmp/c --inside-vm --only="$PROJECT" --runs=5
+      - name: Prepare pinned Windows tools
+        if: runner.os == 'Windows'
         run: |
           git config --global core.longpaths true
           bun install --frozen-lockfile --ignore-scripts
@@ -63,23 +90,28 @@ jobs:
           "VUE_CHECK_NATIVE=$binary" >> $env:GITHUB_ENV
           & $binary --version
       - name: Use Misskey's pinned lockfile reader
-        if: matrix.project == 'misskey'
+        if: runner.os == 'Windows' && matrix.project == 'misskey'
         run: |
           npm install --ignore-scripts --prefix D:/tools @pnpm/exe.win32-x64@12.17.0
           "BENCH_PNPM=D:/tools/node_modules/@pnpm/exe.win32-x64/pnpm.exe" >> $env:GITHUB_ENV
       - name: Install pinned project without scripts
+        if: runner.os == 'Windows'
         run: bun run bench setup D:/c --inside-vm --only=$env:PROJECT
       - name: Block benchmark executables from outbound access
+        if: runner.os == 'Windows'
         run: |
           $tsc = (Resolve-Path node_modules/@typescript/typescript-win32-x64/lib/tsc.exe).Path
           foreach ($exe in @((Get-Command bun).Source, (Get-Command node).Source, $tsc, $env:VUE_CHECK_NATIVE)) {
             New-NetFirewallRule -DisplayName "Offline benchmark $exe" -Direction Outbound -Action Block -Program $exe | Out-Null
           }
       - name: Measure
+        if: runner.os == 'Windows'
         run: bun run bench sweep D:/c --inside-vm --only=$env:PROJECT --runs=5
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: win32-${{ matrix.project }}
-          path: bench/results/win32-*.json
+          name: ${{ runner.os }}-${{ matrix.project }}
+          path: |
+            bench/results/win32-*.json
+            bench/results/linux-*.json
           if-no-files-found: error

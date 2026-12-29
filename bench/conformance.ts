@@ -1,4 +1,5 @@
 #!/usr/bin/env bun
+import { minus } from './diagnostics';
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { tsc7 } from './typescript';
 import { createRequire } from 'node:module';
@@ -47,7 +48,6 @@ const errorsOf = (stdout: string) =>
 		.map((line) => line.trim())
 		.filter((line) => /\(\d+,\d+\): error TS\d+|^error TS\d+/.test(line))
 		.sort();
-const minus = (a: string[], b: string[]) => a.filter((line) => !b.includes(line));
 
 const run = async (command: string[], cwd: string, env: Record<string, string> = {}) => {
 	const child = Bun.spawn(command, { cwd, env: { ...process.env, ...env }, stderr: 'pipe', stdout: 'pipe' });

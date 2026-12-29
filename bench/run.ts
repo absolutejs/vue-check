@@ -1,4 +1,5 @@
 #!/usr/bin/env bun
+import { minus } from './diagnostics';
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { availableParallelism, cpus, tmpdir, totalmem } from 'node:os';
 import { sample, type PhaseRss } from './memory';
@@ -132,7 +133,6 @@ const summary = Object.fromEntries(
 );
 const oracle = errorsOf(results['vue-tsc']?.[0]?.stdout ?? '');
 const ours = errorsOf(results['vue-check']?.[0]?.stdout ?? '');
-const minus = (a: string[], b: string[]) => a.filter((line) => !b.includes(line));
 
 /*
  * Four ways, so each question is answered on its own, and every answer is an
@@ -140,7 +140,7 @@ const minus = (a: string[], b: string[]) => a.filter((line) => !b.includes(line)
  *
  *   vue-check on the project's own TypeScript vs vue-tsc: is the Vue
  *     handling right? Same TypeScript, so they must agree exactly.
- *   vue-check on bun check vs vue-check on tsc 7.0.2 (the oracle Bun tests
+ *   vue-check on bun check vs vue-check on tsc 7.1.2 (the oracle Bun tests
  *     against), on exactly the same generated program: is Bun's checker
  *     right? They must agree exactly.
  *   vue-check on the project's TypeScript vs on tsc 7, again on the same
@@ -257,7 +257,7 @@ const report = {
 		vueHandling.onlyVueTsc.length === 0 &&
 		endToEnd.onlyExpected.length === 0 &&
 		endToEnd.onlyVueCheck.length === 0,
-	/** bun check against real tsc 7.0.2, on exactly the same generated code: must be empty both ways. */
+	/** bun check against real tsc 7.1.2, on exactly the same generated code: must be empty both ways. */
 	bunCheckMatchesTsc7: !anyInvalid && bunVsTsc7.onlyBunCheck.length === 0 && bunVsTsc7.onlyTsc7.length === 0,
 	bunVsTsc7,
 	endToEnd,
