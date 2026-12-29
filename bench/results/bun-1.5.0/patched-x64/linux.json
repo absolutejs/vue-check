@@ -1,0 +1,244 @@
+{
+	"report": {
+		"environment": {
+			"bun": "1.5.0+absolute.1",
+			"containerMemoryLimit": "none",
+			"cpu": "Intel(R) Core(TM) Ultra 7 155U",
+			"node": "v26.15.1",
+			"platform": "linux",
+			"arch": "x64",
+			"memoryMetric": "RSS",
+			"sampleIntervalMs": 20,
+			"projectTypeScript": "5.9.3",
+			"totalMemoryGB": 12,
+			"tsc7": "7.1.2",
+			"vueTsc": "3.3.14"
+		},
+		"invalidRuns": {
+			"vue-tsc": [],
+			"vue-check": [],
+			"vue-check (1 thread)": []
+		},
+		"unstable": [],
+		"oraclesFinished": true,
+		"cores": 2,
+		"identical": true,
+		"bunCheckMatchesTsc7": true,
+		"bunVsTsc7": {
+			"onlyBunCheck": [],
+			"onlyTsc7": []
+		},
+		"endToEnd": {
+			"onlyExpected": [],
+			"onlyVueCheck": []
+		},
+		"typeScript7Changes": {
+			"added": [],
+			"removed": []
+		},
+		"vueHandling": {
+			"onlyVueCheck": [],
+			"onlyVueTsc": []
+		},
+		"project": "bench/fixture",
+		"runs": 3,
+		"summary": {
+			"vue-tsc": {
+				"errors": 1,
+				"medianPeakRssMB": 197,
+				"medianWallS": 0.62
+			},
+			"vue-check": {
+				"errors": 1,
+				"medianPeakRssMB": 171,
+				"medianWallS": 0.29,
+				"phases": {
+					"checkMB": 34,
+					"checkS": 0.03,
+					"codegenMB": 116,
+					"codegenS": 0.25,
+					"mapMB": 56,
+					"regeneratedFiles": 0,
+					"mapS": 0,
+					"vueFiles": 1
+				}
+			},
+			"vue-check (1 thread)": {
+				"errors": 1,
+				"medianPeakRssMB": 170,
+				"medianWallS": 0.29,
+				"phases": {
+					"checkMB": 37,
+					"checkS": 0.03,
+					"codegenMB": 115,
+					"codegenS": 0.25,
+					"mapMB": 56,
+					"regeneratedFiles": 0,
+					"mapS": 0,
+					"vueFiles": 1
+				}
+			}
+		}
+	},
+	"samples": {
+		"vue-tsc": [
+			{
+				"exitCode": 2,
+				"peakRssBytes": 209489920,
+				"phaseRss": {
+					"check": 0,
+					"codegen": 0,
+					"map": 209489920
+				},
+				"stdout": "src/App.vue(2,7): error TS2322: Type 'string' is not assignable to type 'number'.\n",
+				"wallMs": 768.7783019999999
+			},
+			{
+				"exitCode": 2,
+				"peakRssBytes": 205934592,
+				"phaseRss": {
+					"check": 0,
+					"codegen": 0,
+					"map": 205934592
+				},
+				"stdout": "src/App.vue(2,7): error TS2322: Type 'string' is not assignable to type 'number'.\n",
+				"wallMs": 613.2124859999999
+			},
+			{
+				"exitCode": 2,
+				"peakRssBytes": 206372864,
+				"phaseRss": {
+					"check": 0,
+					"codegen": 0,
+					"map": 206372864
+				},
+				"stdout": "src/App.vue(2,7): error TS2322: Type 'string' is not assignable to type 'number'.\n",
+				"wallMs": 617.629856
+			}
+		],
+		"vue-check": [
+			{
+				"exitCode": 2,
+				"peakRssBytes": 179470336,
+				"phaseRss": {
+					"check": 48082944,
+					"codegen": 121217024,
+					"map": 58429440
+				},
+				"phases": {
+					"checkMs": 24.416496999999993,
+					"codegenMs": 259.220464,
+					"mapMs": 4.036674000000005,
+					"regeneratedFiles": 0,
+					"spansParsed": 0,
+					"spansRead": 1,
+					"vueFiles": 1
+				},
+				"stdout": "src/App.vue(2,7): error TS2322: Type 'string' is not assignable to type 'number'.\n",
+				"wallMs": 301.737447
+			},
+			{
+				"exitCode": 2,
+				"peakRssBytes": 178831360,
+				"phaseRss": {
+					"check": 30732288,
+					"codegen": 120582144,
+					"map": 58425344
+				},
+				"phases": {
+					"checkMs": 26.06034500000004,
+					"codegenMs": 248.053851,
+					"mapMs": 4.243349999999964,
+					"regeneratedFiles": 0,
+					"spansParsed": 0,
+					"spansRead": 1,
+					"vueFiles": 1
+				},
+				"stdout": "src/App.vue(2,7): error TS2322: Type 'string' is not assignable to type 'number'.\n",
+				"wallMs": 292.4388789999998
+			},
+			{
+				"exitCode": 2,
+				"peakRssBytes": 180101120,
+				"phaseRss": {
+					"check": 35172352,
+					"codegen": 121847808,
+					"map": 58429440
+				},
+				"phases": {
+					"checkMs": 28.417569000000015,
+					"codegenMs": 238.413871,
+					"mapMs": 3.694541000000015,
+					"regeneratedFiles": 0,
+					"spansParsed": 0,
+					"spansRead": 1,
+					"vueFiles": 1
+				},
+				"stdout": "src/App.vue(2,7): error TS2322: Type 'string' is not assignable to type 'number'.\n",
+				"wallMs": 285.06019499999957
+			}
+		],
+		"vue-check (1 thread)": [
+			{
+				"exitCode": 2,
+				"peakRssBytes": 180404224,
+				"phaseRss": {
+					"check": 38457344,
+					"codegen": 122142720,
+					"map": 58466304
+				},
+				"phases": {
+					"checkMs": 28.04012799999998,
+					"codegenMs": 238.768121,
+					"mapMs": 3.829112000000009,
+					"regeneratedFiles": 0,
+					"spansParsed": 0,
+					"spansRead": 1,
+					"vueFiles": 1
+				},
+				"stdout": "src/App.vue(2,7): error TS2322: Type 'string' is not assignable to type 'number'.\n",
+				"wallMs": 285.06336699999974
+			},
+			{
+				"exitCode": 2,
+				"peakRssBytes": 175013888,
+				"phaseRss": {
+					"check": 39251968,
+					"codegen": 116760576,
+					"map": 60346368
+				},
+				"phases": {
+					"checkMs": 36.7432,
+					"codegenMs": 251.94220600000003,
+					"mapMs": 3.5763559999999757,
+					"regeneratedFiles": 0,
+					"spansParsed": 0,
+					"spansRead": 1,
+					"vueFiles": 1
+				},
+				"stdout": "src/App.vue(2,7): error TS2322: Type 'string' is not assignable to type 'number'.\n",
+				"wallMs": 305.6940990000003
+			},
+			{
+				"exitCode": 2,
+				"peakRssBytes": 178438144,
+				"phaseRss": {
+					"check": 46067712,
+					"codegen": 120184832,
+					"map": 58458112
+				},
+				"phases": {
+					"checkMs": 26.498524999999972,
+					"codegenMs": 247.22537,
+					"mapMs": 4.546909000000028,
+					"regeneratedFiles": 0,
+					"spansParsed": 0,
+					"spansRead": 1,
+					"vueFiles": 1
+				},
+				"stdout": "src/App.vue(2,7): error TS2322: Type 'string' is not assignable to type 'number'.\n",
+				"wallMs": 293.3755070000002
+			}
+		]
+	}
+}
