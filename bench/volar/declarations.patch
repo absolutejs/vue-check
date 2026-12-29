@@ -1,0 +1,6 @@
+--- a/packages/typescript/lib/node/decorateProgram.ts
++++ b/packages/typescript/lib/node/decorateProgram.ts
+@@ -28 +28,2 @@
+-	program.getSemanticDiagnostics = decorateGetDiagnostics(getSemanticDiagnostics);
++	program.getSemanticDiagnostics = decorateGetDiagnostics(getSemanticDiagnostics);
++	program.getDeclarationDiagnostics = decorateGetDiagnostics(program.getDeclarationDiagnostics);

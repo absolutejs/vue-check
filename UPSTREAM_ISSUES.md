@@ -157,6 +157,8 @@ to that method's return value. It mapped the diagnostic to offset 32 with length
 which vue-tsc printed as (1,33), exactly where vue-check reports it. The [real comparison](bench/results/bun-1.5.0/README.md)
 uses unmodified dependencies and counts the difference. Retest when Volar changes its declaration handling.
 
+The [upstream issue draft and executable regression check](bench/volar/README.md) also reproduce the position error on vue-tsc 3.4.5 and test a one-line fix against Volar source.
+
 ---
 
 ## 4. `bun check` reports a TS2589 the other runs don't, once per file that reaches it, depending on the thread count

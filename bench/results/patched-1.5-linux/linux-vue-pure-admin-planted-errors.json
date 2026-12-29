@@ -1,0 +1,107 @@
+{
+	"environment": {
+		"bun": "1.5.0+absolute.1",
+		"containerMemoryLimit": "4 GB",
+		"cpu": "Intel(R) Core(TM) Ultra 7 155U",
+		"node": "v26.15.1",
+		"platform": "linux",
+		"arch": "x64",
+		"memoryMetric": "RSS",
+		"sampleIntervalMs": 20,
+		"projectTypeScript": "6.0.3",
+		"totalMemoryGB": 12,
+		"tsc7": "7.1.2",
+		"vueTsc": "3.3.13"
+	},
+	"invalidRuns": {
+		"vue-tsc": [],
+		"vue-check": [],
+		"vue-check (1 thread)": []
+	},
+	"unstable": [],
+	"oraclesFinished": true,
+	"cores": 3,
+	"identical": true,
+	"bunCheckMatchesTsc7": true,
+	"bunVsTsc7": {
+		"onlyBunCheck": [],
+		"onlyTsc7": []
+	},
+	"endToEnd": {
+		"onlyExpected": [],
+		"onlyVueCheck": []
+	},
+	"typeScript7Changes": {
+		"added": [
+			"src/components/ReBarcode/src/index.vue(44,17): error TS2339: Property 'vueCheckUnknown1' does not exist on type '{ $: ComponentInternalInstance; $data: {}; $attrs: Attrs; $refs: Data; $slots: Readonly<InternalSlots>; $root: ComponentPublicInstance<{}, ... 13 more ..., any>; ... 32 more ...; $loading: ...; }'.",
+			"src/components/ReFlowChart/src/DataDialog.vue(18,17): error TS2339: Property 'vueCheckUnknown157' does not exist on type '{ $: ComponentInternalInstance; $data: {}; $attrs: Attrs; $refs: Data; $slots: Readonly<InternalSlots>; $root: ComponentPublicInstance<{}, ... 13 more ..., any>; ... 29 more ...; $loading: ...; }'.",
+			"src/components/ReIcon/src/Select.vue(214,19): error TS2339: Property 'vueCheckHandler5' does not exist on type '{ $: ComponentInternalInstance; $data: {}; $attrs: Attrs; $refs: Data; $slots: Readonly<InternalSlots>; $root: ComponentPublicInstance<{}, ... 13 more ..., any>; ... 30 more ...; \"onUpdate:modelValue\"?: ...; }'.",
+			"src/layout/components/lay-search/components/SearchModal.vue(337,12): error TS2339: Property 'vueCheckFlag15' does not exist on type '{ $: ComponentInternalInstance; $data: {}; $attrs: Attrs; $refs: Data; $slots: Readonly<InternalSlots>; $root: ComponentPublicInstance<{}, ... 13 more ..., any>; ... 30 more ...; \"onUpdate:value\"?: ...; }'.",
+			"src/utils/print.ts(127,17): error TS2339: Property 'dom' does not exist on type '{ init: () => void; extendOptions: <T>(obj: any, obj2: T) => T; getStyle: () => string; getHtml: () => Element; writeIframe: (content: any) => void; toPrint: (frameWindow: any) => void; isDOM: ...; setDomHeight(arr: any): void; }'.",
+			"src/utils/print.ts(161,17): error TS2339: Property 'conf' does not exist on type '{ init: () => void; extendOptions: <T>(obj: any, obj2: T) => T; getStyle: () => string; getHtml: () => Element; writeIframe: (content: any) => void; toPrint: (frameWindow: any) => void; isDOM: ...; setDomHeight(arr: any): void; }'.",
+			"src/utils/print.ts(162,15): error TS2339: Property 'conf' does not exist on type '{ init: () => void; extendOptions: <T>(obj: any, obj2: T) => T; getStyle: () => string; getHtml: () => Element; writeIframe: (content: any) => void; toPrint: (frameWindow: any) => void; isDOM: ...; setDomHeight(arr: any): void; }'.",
+			"src/utils/print.ts(168,19): error TS2339: Property 'conf' does not exist on type '{ init: () => void; extendOptions: <T>(obj: any, obj2: T) => T; getStyle: () => string; getHtml: () => Element; writeIframe: (content: any) => void; toPrint: (frameWindow: any) => void; isDOM: ...; setDomHeight(arr: any): void; }'.",
+			"src/utils/print.ts(169,17): error TS2339: Property 'conf' does not exist on type '{ init: () => void; extendOptions: <T>(obj: any, obj2: T) => T; getStyle: () => string; getHtml: () => Element; writeIframe: (content: any) => void; toPrint: (frameWindow: any) => void; isDOM: ...; setDomHeight(arr: any): void; }'.",
+			"src/utils/print.ts(73,51): error TS2339: Property 'conf' does not exist on type '{ init: () => void; extendOptions: <T>(obj: any, obj2: T) => T; getStyle: () => string; getHtml: () => Element; writeIframe: (content: any) => void; toPrint: (frameWindow: any) => void; isDOM: ...; setDomHeight(arr: any): void; }'.",
+			"src/views/components/dialog/formPrimitive.vue(23,19): error TS2339: Property 'vueCheckHandler65' does not exist on type '{ $: ComponentInternalInstance; $data: {}; $attrs: Attrs; $refs: Data; $slots: Readonly<InternalSlots>; $root: ComponentPublicInstance<{}, ... 13 more ..., any>; ... 30 more ...; \"onUpdate:data\"?: ...; }'.",
+			"src/views/components/drawer/form.vue(48,12): error TS2339: Property 'vueCheckFlag219' does not exist on type '{ $: ComponentInternalInstance; $data: {}; $attrs: Attrs; $refs: Data; $slots: Readonly<InternalSlots>; $root: ComponentPublicInstance<{}, ... 13 more ..., any>; ... 29 more ...; $loading: ...; }'.",
+			"src/views/system/menu/form.vue(342,19): error TS2339: Property 'vueCheckHandler113' does not exist on type '{ $: ComponentInternalInstance; $data: {}; $attrs: Attrs; $refs: Data; $slots: Readonly<InternalSlots>; $root: ComponentPublicInstance<{}, ... 13 more ..., any>; ... 29 more ...; $loading: ...; }'.",
+			"src/views/vue-flow/layouting/animationEdge.vue(196,12): error TS2339: Property 'vueCheckFlag147' does not exist on type '{ $: ComponentInternalInstance; $data: {}; $attrs: Attrs; $refs: Data; $slots: Readonly<InternalSlots>; $root: ComponentPublicInstance<{}, ... 13 more ..., any>; ... 37 more ...; $loading: ...; }'.",
+			"src/views/welcome/components/charts/ChartBar.vue(108,19): error TS2339: Property 'vueCheckHandler149' does not exist on type '{ $: ComponentInternalInstance; $data: {}; $attrs: Attrs; $refs: Data; $slots: Readonly<InternalSlots>; $root: ComponentPublicInstance<{}, ... 13 more ..., any>; ... 30 more ...; $loading: ...; }'."
+		],
+		"removed": [
+			"src/components/ReBarcode/src/index.vue(44,17): error TS2339: Property 'vueCheckUnknown1' does not exist on type '{ options: Record<string, any>; type: string; tag: string; text?: string; $props: { readonly options: Record<string, any>; readonly type: string; readonly tag: string; readonly text?: string; }; ... 33 more ...; $loading: { ...; }; }'.",
+			"src/components/ReFlowChart/src/DataDialog.vue(18,17): error TS2339: Property 'vueCheckUnknown157' does not exist on type '{ graphData?: Record<string, any>; $props: { readonly graphData?: Record<string, any>; }; $: ComponentInternalInstance; $data: {}; $attrs: Attrs; ... 30 more ...; $loading: { ...; }; }'.",
+			"src/components/ReIcon/src/Select.vue(214,19): error TS2339: Property 'vueCheckHandler5' does not exist on type '{ modelValue?: string; \"onUpdate:modelValue\"?: (value: string) => any; $props: __VLS_ModelProps & { \"onUpdate:modelValue\"?: (value: string) => any; }; $emit: (event: \"update:modelValue\", value: string) => void; ... 32 more ...; $loading: { ...; }; }'.",
+			"src/layout/components/lay-search/components/SearchModal.vue(337,12): error TS2339: Property 'vueCheckFlag15' does not exist on type '{ value: boolean; \"onUpdate:value\"?: (val: boolean) => any; $props: Readonly<MappedOmit<LooseRequired<Props>, never>> & {} & { readonly value: boolean; } & { ...; }; ... 33 more ...; $loading: { ...; }; }'.",
+			"src/views/components/dialog/formPrimitive.vue(23,19): error TS2339: Property 'vueCheckHandler65' does not exist on type '{ data: string; \"onUpdate:data\"?: (...args: any[]) => any; $props: Readonly<MappedOmit<LooseRequired<FormProps>, \"data\">> & { readonly data: string; } & {} & { ...; }; ... 33 more ...; $loading: { ...; }; }'.",
+			"src/views/components/drawer/form.vue(48,12): error TS2339: Property 'vueCheckFlag219' does not exist on type '{ formInline: { user: string; region: string; }; $props: Readonly<MappedOmit<LooseRequired<FormProps>, \"formInline\">> & { readonly formInline: { ...; }; } & {}; ... 33 more ...; $loading: { ...; }; }'.",
+			"src/views/system/menu/form.vue(342,19): error TS2339: Property 'vueCheckHandler113' does not exist on type '{ formInline: FormItemProps; $props: Readonly<MappedOmit<LooseRequired<FormProps>, \"formInline\">> & { readonly formInline: FormItemProps; } & {}; ... 33 more ...; $loading: { ...; }; }'.",
+			"src/views/vue-flow/layouting/animationEdge.vue(196,12): error TS2339: Property 'vueCheckFlag147' does not exist on type '{ id: string; target: string; source: string; targetX: number; targetY: number; sourcePosition: string; targetPosition: string; sourceX: number; sourceY: number; $props: { readonly id: string; readonly target: string; ... 6 more ...; readonly sourceY: number; }; ... 33 more ...; $loading: { ...; }; }'.",
+			"src/views/welcome/components/charts/ChartBar.vue(108,19): error TS2339: Property 'vueCheckHandler149' does not exist on type '{ requireData: number[]; questionData: number[]; $props: { readonly requireData: number[]; readonly questionData: number[]; }; $: ComponentInternalInstance; $data: {}; ... 31 more ...; $loading: { ...; }; }'."
+		]
+	},
+	"vueHandling": {
+		"onlyVueCheck": [],
+		"onlyVueTsc": []
+	},
+	"project": "/tmp/gates15/c/pure-admin-planted",
+	"runs": 1,
+	"summary": {
+		"vue-tsc": {
+			"errors": 220,
+			"medianPeakRssMB": 1500,
+			"medianWallS": 27.36
+		},
+		"vue-check": {
+			"errors": 226,
+			"medianPeakRssMB": 342,
+			"medianWallS": 4.62,
+			"phases": {
+				"checkMB": 297,
+				"checkS": 1.65,
+				"codegenMB": 220,
+				"codegenS": 1.42,
+				"mapMB": 254,
+				"regeneratedFiles": 42,
+				"mapS": 1.49,
+				"vueFiles": 255
+			}
+		},
+		"vue-check (1 thread)": {
+			"errors": 226,
+			"medianPeakRssMB": 315,
+			"medianWallS": 7.35,
+			"phases": {
+				"checkMB": 270,
+				"checkS": 3.91,
+				"codegenMB": 199,
+				"codegenS": 1.5,
+				"mapMB": 262,
+				"regeneratedFiles": 42,
+				"mapS": 1.9,
+				"vueFiles": 255
+			}
+		}
+	}
+}
