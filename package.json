@@ -1,6 +1,6 @@
 {
 	"name": "@absolutejs/vue-check",
-	"version": "0.4.1",
+	"version": "0.4.2",
 	"description": "Type-check Vue projects on Bun's native TypeScript checker: vue-tsc's output, at a fraction of the memory.",
 	"license": "MIT",
 	"type": "module",
@@ -13,7 +13,8 @@
 		"README.md",
 		"manifest.json",
 		"manifest.mjs",
-		"manifest.d.mts"
+		"manifest.d.mts",
+		"diagnostics.mjs"
 	],
 	"engines": {
 		"bun": ">=1.4.4"
@@ -48,9 +49,12 @@
 			"import": "./manifest.mjs",
 			"default": "./manifest.mjs"
 		},
-		"./manifest.json": "./manifest.json"
+		"./manifest.json": "./manifest.json",
+		"./diagnostics": "./diagnostics.mjs"
 	},
 	"absolutejs": {
-		"manifestContract": 2
+		"manifestContract": 2,
+		"doctorContract": 1,
+		"doctorHostChecks": true
 	}
 }
