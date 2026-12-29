@@ -1,0 +1,81 @@
+{
+  "environment": {
+    "bun": "1.5.0",
+    "containerMemoryLimit": "10 GB",
+    "cpu": "AMD EPYC 9V45 96-Core Processor",
+    "node": "v26.15.1",
+    "platform": "linux",
+    "arch": "x64",
+    "memoryMetric": "RSS",
+    "sampleIntervalMs": 20,
+    "projectTypeScript": "6.0.3",
+    "totalMemoryGB": 16,
+    "tsc7": "7.1.2",
+    "vueTsc": "3.3.9"
+  },
+  "invalidRuns": {
+    "vue-tsc": [],
+    "vue-check": [],
+    "vue-check (1 thread)": []
+  },
+  "unstable": [],
+  "oraclesFinished": true,
+  "cores": 4,
+  "identical": true,
+  "bunCheckMatchesTsc7": true,
+  "bunVsTsc7": {
+    "onlyBunCheck": [],
+    "onlyTsc7": []
+  },
+  "endToEnd": {
+    "onlyExpected": [],
+    "onlyVueCheck": []
+  },
+  "typeScript7Changes": {
+    "added": [],
+    "removed": []
+  },
+  "vueHandling": {
+    "onlyVueCheck": [],
+    "onlyVueTsc": []
+  },
+  "project": "/tmp/c/vue-element-plus-admin/apps/admin",
+  "runs": 5,
+  "summary": {
+    "vue-tsc": {
+      "errors": 0,
+      "medianPeakRssMB": 568,
+      "medianWallS": 2.55
+    },
+    "vue-check": {
+      "errors": 0,
+      "medianPeakRssMB": 160,
+      "medianWallS": 0.49,
+      "phases": {
+        "checkMB": 136,
+        "checkS": 0.17,
+        "codegenMB": 123,
+        "codegenS": 0.3,
+        "mapMB": 27,
+        "regeneratedFiles": 0,
+        "mapS": 0.01,
+        "vueFiles": 34
+      }
+    },
+    "vue-check (1 thread)": {
+      "errors": 0,
+      "medianPeakRssMB": 150,
+      "medianWallS": 0.58,
+      "phases": {
+        "checkMB": 117,
+        "checkS": 0.26,
+        "codegenMB": 126,
+        "codegenS": 0.3,
+        "mapMB": 24,
+        "regeneratedFiles": 0,
+        "mapS": 0.01,
+        "vueFiles": 34
+      }
+    }
+  }
+}

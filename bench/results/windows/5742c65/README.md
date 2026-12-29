@@ -1,5 +1,7 @@
 # Windows x64 benchmark • 29 December 2026
 
+> Historical run. The checker comparison used TypeScript 7.0.2 with Bun 1.5.0. See the [corrected 7.1.2 comparison](../../bun-1.5.0/README.md) before attributing differences to Bun.
+
 [Source revision 5742c65](https://github.com/absolutejs/vue-check/tree/5742c65b7a9456896c4817e600462e3e764c1490) · [Windows jobs and raw artifacts](https://github.com/absolutejs/vue-check/actions/runs/52566761254) · [Pinned projects](../../../corpus.txt) · [Individual measurements](samples.json)
 
 All 20 projects completed five runs for each of three commands. **11 of 20 matched on every comparison.** For those 11 projects, the median per-project speed ratio was **2.30×** in favor of vue-check, and the median reduction in peak working set was **57.0%**. Vue-check was faster on 10 of those 11 projects and used less memory on all 11. Soybean Admin took 2.16 seconds with vue-check and 2.00 with vue-tsc.

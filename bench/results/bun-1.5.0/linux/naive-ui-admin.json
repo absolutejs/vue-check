@@ -1,0 +1,81 @@
+{
+  "environment": {
+    "bun": "1.5.0",
+    "containerMemoryLimit": "10 GB",
+    "cpu": "Intel(R) Xeon(R) 6975P-C",
+    "node": "v26.15.1",
+    "platform": "linux",
+    "arch": "x64",
+    "memoryMetric": "RSS",
+    "sampleIntervalMs": 20,
+    "projectTypeScript": "5.9.3",
+    "totalMemoryGB": 15,
+    "tsc7": "7.1.2",
+    "vueTsc": "3.3.13"
+  },
+  "invalidRuns": {
+    "vue-tsc": [],
+    "vue-check": [],
+    "vue-check (1 thread)": []
+  },
+  "unstable": [],
+  "oraclesFinished": true,
+  "cores": 4,
+  "identical": true,
+  "bunCheckMatchesTsc7": true,
+  "bunVsTsc7": {
+    "onlyBunCheck": [],
+    "onlyTsc7": []
+  },
+  "endToEnd": {
+    "onlyExpected": [],
+    "onlyVueCheck": []
+  },
+  "typeScript7Changes": {
+    "added": [],
+    "removed": []
+  },
+  "vueHandling": {
+    "onlyVueCheck": [],
+    "onlyVueTsc": []
+  },
+  "project": "/tmp/c/naive-ui-admin",
+  "runs": 5,
+  "summary": {
+    "vue-tsc": {
+      "errors": 0,
+      "medianPeakRssMB": 971,
+      "medianWallS": 5.78
+    },
+    "vue-check": {
+      "errors": 0,
+      "medianPeakRssMB": 282,
+      "medianWallS": 1.13,
+      "phases": {
+        "checkMB": 200,
+        "checkS": 0.26,
+        "codegenMB": 258,
+        "codegenS": 0.84,
+        "mapMB": 41,
+        "regeneratedFiles": 0,
+        "mapS": 0.02,
+        "vueFiles": 68
+      }
+    },
+    "vue-check (1 thread)": {
+      "errors": 0,
+      "medianPeakRssMB": 280,
+      "medianWallS": 1.45,
+      "phases": {
+        "checkMB": 170,
+        "checkS": 0.53,
+        "codegenMB": 256,
+        "codegenS": 0.89,
+        "mapMB": 42,
+        "regeneratedFiles": 0,
+        "mapS": 0.02,
+        "vueFiles": 68
+      }
+    }
+  }
+}

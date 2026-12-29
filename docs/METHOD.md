@@ -157,7 +157,7 @@ Every project is checked four ways. The checker is the only thing `vue-check` le
 |---|---|---|
 | `vue-tsc` | Vue's | the project's TypeScript (5 or 6) |
 | `vue-check` on the project's TypeScript | vue-check's | the project's TypeScript |
-| `vue-check` on `tsc` 7 | vue-check's | real `tsc` 7.0.2 |
+| `vue-check` on `tsc` 7 | vue-check's | real `tsc` 7.1.2 |
 | `vue-check` | vue-check's | `bun check` |
 
 That answers each question separately:
@@ -165,8 +165,9 @@ That answers each question separately:
 1. **Is the Vue handling right?** `vue-check` on the project's TypeScript must report exactly what
    `vue-tsc` reports. Same TypeScript, so no difference is allowed.
 2. **Is Bun's checker right?** `vue-check` on `bun check` and on `tsc` 7 check the same generated
-   program, so they must agree exactly. TypeScript 7.0.2 is the version Bun's own differential tests use
-   as their oracle.
+   program, so they must agree exactly. [Bun 1.5.0](https://bun.com/blog/release-notes/bun-v1.5.0)
+   moved to TypeScript 7.1. The [paired benchmark](../bench/results/bun-1.5.0/README.md)
+   uses 7.1.2. The older Linux table below used 7.0.2.
 3. **What does TypeScript 7 change?** The same program on the project's TypeScript and on `tsc` 7. These
    changes are measured, not chosen.
 4. **End to end.** `vue-check` must equal `vue-tsc` with exactly those TypeScript 7 changes applied.

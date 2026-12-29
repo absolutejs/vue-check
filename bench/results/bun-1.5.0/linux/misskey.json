@@ -1,0 +1,87 @@
+{
+  "environment": {
+    "bun": "1.5.0",
+    "containerMemoryLimit": "10 GB",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "node": "v26.15.1",
+    "platform": "linux",
+    "arch": "x64",
+    "memoryMetric": "RSS",
+    "sampleIntervalMs": 20,
+    "projectTypeScript": "6.0.3",
+    "totalMemoryGB": 16,
+    "tsc7": "7.1.2",
+    "vueTsc": "3.3.11"
+  },
+  "invalidRuns": {
+    "vue-tsc": [],
+    "vue-check": [],
+    "vue-check (1 thread)": []
+  },
+  "unstable": [],
+  "oraclesFinished": true,
+  "cores": 4,
+  "identical": true,
+  "bunCheckMatchesTsc7": true,
+  "bunVsTsc7": {
+    "onlyBunCheck": [],
+    "onlyTsc7": []
+  },
+  "endToEnd": {
+    "onlyExpected": [],
+    "onlyVueCheck": []
+  },
+  "typeScript7Changes": {
+    "added": [
+      "src/pages/chat/room.vue(143,55): error TS2345: Argument of type 'Ref<{ [x: string]: any; [x: number]: any; [x: symbol]: Misskey.entities.ChatMessageLite; fromUser: any; reactions: any; }[], { [x: string]: any; [x: number]: any; [x: symbol]: Misskey.entities.ChatMessageLite; fromUser: any; reactions: any; }[] | NormalizedChatMessage[]>' is not assignable to parameter of type 'Ref<{ id: string; createdAt: string; }[], { id: string; createdAt: string; }[]> | ShallowRef<{ id: string; createdAt: string; }[]>'.",
+      "src/pages/settings/avatar-decoration.vue(39,30): error TS2739: Type 'AvatarDecorationBase' is missing the following properties from type '{ id: string; url: string; name: string; roleIdsThatCanBeUsedThisDecoration: string[]; }': id, url, name, roleIdsThatCanBeUsedThisDecoration"
+    ],
+    "removed": [
+      "src/pages/chat/room.vue(143,55): error TS2345: Argument of type 'Ref<{ [x: string]: any; [x: number]: any; [x: symbol]: Misskey.entities.ChatMessageLite; fromUser: any; reactions: any; }[], NormalizedChatMessage[] | { [x: string]: any; [x: number]: any; [x: symbol]: Misskey.entities.ChatMessageLite; fromUser: any; reactions: any; }[]>' is not assignable to parameter of type 'Ref<{ id: string; createdAt: string; }[], { id: string; createdAt: string; }[]> | ShallowRef<{ id: string; createdAt: string; }[]>'.",
+      "src/pages/settings/avatar-decoration.vue(39,30): error TS2345: Argument of type 'AvatarDecorationBase' is not assignable to parameter of type '{ id: string; url: string; name: string; roleIdsThatCanBeUsedThisDecoration: string[]; }'."
+    ]
+  },
+  "vueHandling": {
+    "onlyVueCheck": [],
+    "onlyVueTsc": []
+  },
+  "project": "/tmp/c/misskey/packages/frontend",
+  "runs": 5,
+  "summary": {
+    "vue-tsc": {
+      "errors": 686,
+      "medianPeakRssMB": 2158,
+      "medianWallS": 29.85
+    },
+    "vue-check": {
+      "errors": 686,
+      "medianPeakRssMB": 636,
+      "medianWallS": 8.12,
+      "phases": {
+        "checkMB": 613,
+        "checkS": 6.07,
+        "codegenMB": 311,
+        "codegenS": 1.23,
+        "mapMB": 283,
+        "regeneratedFiles": 1,
+        "mapS": 0.78,
+        "vueFiles": 592
+      }
+    },
+    "vue-check (1 thread)": {
+      "errors": 686,
+      "medianPeakRssMB": 627,
+      "medianWallS": 13.44,
+      "phases": {
+        "checkMB": 603,
+        "checkS": 11.47,
+        "codegenMB": 295,
+        "codegenS": 1.19,
+        "mapMB": 292,
+        "regeneratedFiles": 1,
+        "mapS": 0.75,
+        "vueFiles": 592
+      }
+    }
+  }
+}

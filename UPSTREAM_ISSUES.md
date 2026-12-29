@@ -122,14 +122,23 @@ the length.
 **Workaround in vue-check.** `spanAt` in `src/cli.ts` reads the length from the text where the error
 starts on a plain name, a one-line string or a name read from the component, and otherwise takes it
 from TypeScript's parser on the generated file: the parser's own diagnostic for a syntax error, the innermost syntax node starting at
-the position otherwise, and the comment for an unused `@ts-expect-error`. It matches on every project
-benchmarked and on 251 of 252 conformance cases. The exception is `_failed_#4569` (a declaration-emit
-error, TS4025, on Vue's internal export), whose span isn't the node at its start (README "Known
-differences").
+the position otherwise, and the comment for an unused `@ts-expect-error`. The corpus compares the mapped diagnostics on every project.
 
-**Remove when:** `bun check` can print each diagnostic's length. Then read the length from the output,
-delete `spanAt`, `SPAN` and the lazy TypeScript parser in `src/cli.ts`, and rerun the conformance suite:
-`_failed_#4569` should become identical.
+**Removal criterion.** If Bun provides lengths, compare them with the inferred spans before
+removing `spanAt`, `SPAN` and the lazy TypeScript parser. Declaration mapping is a separate issue.
+
+### Declaration diagnostics
+
+On 2026-12-29 we traced `_failed_#4569` using TypeScript 5.9.3, vue-tsc 3.3.14
+and @volar/typescript 2.4.30. Under `--noEmit` with declarations enabled,
+TypeScript calls `program.getDeclarationDiagnostics`. Volar's `decorateProgram`
+leaves that method unchanged. The TS4025 for `__VLS_export` reaches the formatter
+at virtual offset 341 with length 12, so vue-tsc prints (13,7) for a seven-line source.
+
+In a disposable copy we applied Volar's own `transformDiagnostic(language, d, program, true)`
+to that method's return value. It mapped the diagnostic to offset 32 with length 56,
+which vue-tsc printed as (1,33), exactly where vue-check reports it. The [real comparison](bench/results/bun-1.5.0/README.md)
+uses unmodified dependencies and counts the difference. Retest when Volar changes its declaration handling.
 
 ---
 

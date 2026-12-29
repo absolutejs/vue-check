@@ -1,0 +1,88 @@
+{
+  "environment": {
+    "bun": "1.5.0",
+    "containerMemoryLimit": "unknown",
+    "cpu": "AMD EPYC 9V45 96-Core Processor                ",
+    "node": "v26.15.1",
+    "platform": "win32",
+    "arch": "x64",
+    "memoryMetric": "working set",
+    "sampleIntervalMs": 20,
+    "projectTypeScript": "6.0.3",
+    "totalMemoryGB": 16,
+    "tsc7": "7.1.2",
+    "vueTsc": "3.3.13"
+  },
+  "invalidRuns": {
+    "vue-tsc": [],
+    "vue-check": [],
+    "vue-check (1 thread)": []
+  },
+  "unstable": [],
+  "oraclesFinished": true,
+  "cores": 4,
+  "identical": true,
+  "bunCheckMatchesTsc7": true,
+  "bunVsTsc7": {
+    "onlyBunCheck": [],
+    "onlyTsc7": []
+  },
+  "endToEnd": {
+    "onlyExpected": [],
+    "onlyVueCheck": []
+  },
+  "typeScript7Changes": {
+    "added": [
+      "src/utils/print.ts(127,17): error TS2339: Property 'dom' does not exist on type '{ init: () => void; extendOptions: <T>(obj: any, obj2: T) => T; getStyle: () => string; getHtml: () => Element; writeIframe: (content: any) => void; toPrint: (frameWindow: any) => void; isDOM: ...; setDomHeight(arr: any): void; }'.",
+      "src/utils/print.ts(161,17): error TS2339: Property 'conf' does not exist on type '{ init: () => void; extendOptions: <T>(obj: any, obj2: T) => T; getStyle: () => string; getHtml: () => Element; writeIframe: (content: any) => void; toPrint: (frameWindow: any) => void; isDOM: ...; setDomHeight(arr: any): void; }'.",
+      "src/utils/print.ts(162,15): error TS2339: Property 'conf' does not exist on type '{ init: () => void; extendOptions: <T>(obj: any, obj2: T) => T; getStyle: () => string; getHtml: () => Element; writeIframe: (content: any) => void; toPrint: (frameWindow: any) => void; isDOM: ...; setDomHeight(arr: any): void; }'.",
+      "src/utils/print.ts(168,19): error TS2339: Property 'conf' does not exist on type '{ init: () => void; extendOptions: <T>(obj: any, obj2: T) => T; getStyle: () => string; getHtml: () => Element; writeIframe: (content: any) => void; toPrint: (frameWindow: any) => void; isDOM: ...; setDomHeight(arr: any): void; }'.",
+      "src/utils/print.ts(169,17): error TS2339: Property 'conf' does not exist on type '{ init: () => void; extendOptions: <T>(obj: any, obj2: T) => T; getStyle: () => string; getHtml: () => Element; writeIframe: (content: any) => void; toPrint: (frameWindow: any) => void; isDOM: ...; setDomHeight(arr: any): void; }'.",
+      "src/utils/print.ts(73,51): error TS2339: Property 'conf' does not exist on type '{ init: () => void; extendOptions: <T>(obj: any, obj2: T) => T; getStyle: () => string; getHtml: () => Element; writeIframe: (content: any) => void; toPrint: (frameWindow: any) => void; isDOM: ...; setDomHeight(arr: any): void; }'."
+    ],
+    "removed": []
+  },
+  "vueHandling": {
+    "onlyVueCheck": [],
+    "onlyVueTsc": []
+  },
+  "project": "D:\\c\\vue-pure-admin",
+  "runs": 5,
+  "summary": {
+    "vue-tsc": {
+      "errors": 0,
+      "medianPeakRssMB": 1426,
+      "medianWallS": 11.66
+    },
+    "vue-check": {
+      "errors": 6,
+      "medianPeakRssMB": 341,
+      "medianWallS": 2.02,
+      "phases": {
+        "checkMB": 316,
+        "checkS": 0.75,
+        "codegenMB": 183,
+        "codegenS": 0.83,
+        "mapMB": 150,
+        "regeneratedFiles": 2,
+        "mapS": 0.39,
+        "vueFiles": 255
+      }
+    },
+    "vue-check (1 thread)": {
+      "errors": 6,
+      "medianPeakRssMB": 305,
+      "medianWallS": 2.41,
+      "phases": {
+        "checkMB": 280,
+        "checkS": 1.22,
+        "codegenMB": 169,
+        "codegenS": 0.77,
+        "mapMB": 152,
+        "regeneratedFiles": 2,
+        "mapS": 0.38,
+        "vueFiles": 255
+      }
+    }
+  }
+}

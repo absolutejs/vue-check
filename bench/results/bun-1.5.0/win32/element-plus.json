@@ -1,0 +1,85 @@
+{
+  "environment": {
+    "bun": "1.5.0",
+    "containerMemoryLimit": "unknown",
+    "cpu": "AMD EPYC 9V74 80-Core Processor                ",
+    "node": "v26.15.1",
+    "platform": "win32",
+    "arch": "x64",
+    "memoryMetric": "working set",
+    "sampleIntervalMs": 20,
+    "projectTypeScript": "6.0.3",
+    "totalMemoryGB": 16,
+    "tsc7": "7.1.2",
+    "vueTsc": "3.1.5"
+  },
+  "invalidRuns": {
+    "vue-tsc": [],
+    "vue-check": [],
+    "vue-check (1 thread)": []
+  },
+  "unstable": [],
+  "oraclesFinished": true,
+  "cores": 4,
+  "identical": true,
+  "bunCheckMatchesTsc7": true,
+  "bunVsTsc7": {
+    "onlyBunCheck": [],
+    "onlyTsc7": []
+  },
+  "endToEnd": {
+    "onlyExpected": [],
+    "onlyVueCheck": []
+  },
+  "typeScript7Changes": {
+    "added": [
+      "packages/components/popper/src/trigger.vue(111,15): error TS2769: No overload matches this call.",
+      "packages/components/popper/src/trigger.vue(161,11): error TS2769: No overload matches this call.",
+      "packages/components/popper/src/trigger.vue(97,15): error TS2769: No overload matches this call."
+    ],
+    "removed": []
+  },
+  "vueHandling": {
+    "onlyVueCheck": [],
+    "onlyVueTsc": []
+  },
+  "project": "D:\\c\\element-plus",
+  "runs": 5,
+  "summary": {
+    "vue-tsc": {
+      "errors": 1,
+      "medianPeakRssMB": 1023,
+      "medianWallS": 14.67
+    },
+    "vue-check": {
+      "errors": 4,
+      "medianPeakRssMB": 339,
+      "medianWallS": 3.34,
+      "phases": {
+        "checkMB": 223,
+        "checkS": 1.09,
+        "codegenMB": 313,
+        "codegenS": 2.13,
+        "mapMB": 75,
+        "regeneratedFiles": 0,
+        "mapS": 0.09,
+        "vueFiles": 165
+      }
+    },
+    "vue-check (1 thread)": {
+      "errors": 4,
+      "medianPeakRssMB": 337,
+      "medianWallS": 4.31,
+      "phases": {
+        "checkMB": 202,
+        "checkS": 2.07,
+        "codegenMB": 312,
+        "codegenS": 2.13,
+        "mapMB": 285,
+        "regeneratedFiles": 0,
+        "mapS": 0.08,
+        "vueFiles": 165
+      }
+    }
+  }
+}

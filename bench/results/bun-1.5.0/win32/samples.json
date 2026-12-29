@@ -1,0 +1,5321 @@
+{
+  "soybean-admin": {
+    "vue-tsc": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 469762048,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 469762048
+        },
+        "wallMs": 1688.3065,
+        "diagnosticsSha256": "3092dae07e47deb5ce4984100e56cd866ed8e343244719cd981e19b87d009083"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 525062144,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 525062144
+        },
+        "wallMs": 1843.7348,
+        "diagnosticsSha256": "3092dae07e47deb5ce4984100e56cd866ed8e343244719cd981e19b87d009083"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 524673024,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 524673024
+        },
+        "wallMs": 1862.6717000000003,
+        "diagnosticsSha256": "3092dae07e47deb5ce4984100e56cd866ed8e343244719cd981e19b87d009083"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 465154048,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 465154048
+        },
+        "wallMs": 1641.9890999999998,
+        "diagnosticsSha256": "3092dae07e47deb5ce4984100e56cd866ed8e343244719cd981e19b87d009083"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 463708160,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 463708160
+        },
+        "wallMs": 1720.1968000000006,
+        "diagnosticsSha256": "3092dae07e47deb5ce4984100e56cd866ed8e343244719cd981e19b87d009083"
+      }
+    ],
+    "vue-check": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 208953344,
+        "phaseRss": {
+          "check": 173117440,
+          "codegen": 183914496,
+          "map": 186556416
+        },
+        "phases": {
+          "checkMs": 226.67009999999982,
+          "codegenMs": 1706.7209999999998,
+          "mapMs": 2.253900000000158,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 90
+        },
+        "wallMs": 3257.3980999999985,
+        "diagnosticsSha256": "3092dae07e47deb5ce4984100e56cd866ed8e343244719cd981e19b87d009083"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 197988352,
+        "phaseRss": {
+          "check": 173125632,
+          "codegen": 140201984,
+          "map": 34992128
+        },
+        "phases": {
+          "checkMs": 230.74739999999997,
+          "codegenMs": 790.3156,
+          "mapMs": 2.441400000000158,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 90
+        },
+        "wallMs": 1052.5094000000008,
+        "diagnosticsSha256": "3092dae07e47deb5ce4984100e56cd866ed8e343244719cd981e19b87d009083"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 190701568,
+        "phaseRss": {
+          "check": 165752832,
+          "codegen": 145215488,
+          "map": 34971648
+        },
+        "phases": {
+          "checkMs": 212.4882,
+          "codegenMs": 752.2217,
+          "mapMs": 2.345800000000054,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 90
+        },
+        "wallMs": 996.4058999999997,
+        "diagnosticsSha256": "3092dae07e47deb5ce4984100e56cd866ed8e343244719cd981e19b87d009083"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 194084864,
+        "phaseRss": {
+          "check": 169136128,
+          "codegen": 146268160,
+          "map": 163233792
+        },
+        "phases": {
+          "checkMs": 224.44119999999998,
+          "codegenMs": 741.0164,
+          "mapMs": 2.213300000000004,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 90
+        },
+        "wallMs": 997.3135000000002,
+        "diagnosticsSha256": "3092dae07e47deb5ce4984100e56cd866ed8e343244719cd981e19b87d009083"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 192417792,
+        "phaseRss": {
+          "check": 167473152,
+          "codegen": 142942208,
+          "map": 86274048
+        },
+        "phases": {
+          "checkMs": 220.68999999999994,
+          "codegenMs": 778.7093,
+          "mapMs": 2.3063999999999396,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 90
+        },
+        "wallMs": 1031.3597000000009,
+        "diagnosticsSha256": "3092dae07e47deb5ce4984100e56cd866ed8e343244719cd981e19b87d009083"
+      }
+    ],
+    "vue-check (1 thread)": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 171769856,
+        "phaseRss": {
+          "check": 140201984,
+          "codegen": 146653184,
+          "map": 170156032
+        },
+        "phases": {
+          "checkMs": 455.44359999999995,
+          "codegenMs": 745.1419999999999,
+          "mapMs": 2.338999999999942,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 90
+        },
+        "wallMs": 1232.5545999999995,
+        "diagnosticsSha256": "3092dae07e47deb5ce4984100e56cd866ed8e343244719cd981e19b87d009083"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 176758784,
+        "phaseRss": {
+          "check": 139395072,
+          "codegen": 146096128,
+          "map": 34832384
+        },
+        "phases": {
+          "checkMs": 420.2410000000001,
+          "codegenMs": 725.6159,
+          "mapMs": 2.329400000000078,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 90
+        },
+        "wallMs": 1177.721800000003,
+        "diagnosticsSha256": "3092dae07e47deb5ce4984100e56cd866ed8e343244719cd981e19b87d009083"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 166727680,
+        "phaseRss": {
+          "check": 139923456,
+          "codegen": 141606912,
+          "map": 157323264
+        },
+        "phases": {
+          "checkMs": 423.1667,
+          "codegenMs": 765.6461,
+          "mapMs": 2.3745000000001255,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 90
+        },
+        "wallMs": 1221.4075999999986,
+        "diagnosticsSha256": "3092dae07e47deb5ce4984100e56cd866ed8e343244719cd981e19b87d009083"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 168148992,
+        "phaseRss": {
+          "check": 143183872,
+          "codegen": 138821632,
+          "map": 34136064
+        },
+        "phases": {
+          "checkMs": 434.92819999999995,
+          "codegenMs": 786.7822,
+          "mapMs": 2.666099999999915,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 90
+        },
+        "wallMs": 1254.9205999999976,
+        "diagnosticsSha256": "3092dae07e47deb5ce4984100e56cd866ed8e343244719cd981e19b87d009083"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 173588480,
+        "phaseRss": {
+          "check": 139161600,
+          "codegen": 142942208,
+          "map": 34230272
+        },
+        "phases": {
+          "checkMs": 419.35649999999987,
+          "codegenMs": 765.16,
+          "mapMs": 2.2661000000000513,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 90
+        },
+        "wallMs": 1217.7037000000018,
+        "diagnosticsSha256": "3092dae07e47deb5ce4984100e56cd866ed8e343244719cd981e19b87d009083"
+      }
+    ]
+  },
+  "naive-ui-admin": {
+    "vue-tsc": [
+      {
+        "exitCode": 0,
+        "peakRssBytes": 893599744,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 893599744
+        },
+        "wallMs": 7383.5917,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 894668800,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 894668800
+        },
+        "wallMs": 7891.5276,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 899973120,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 899973120
+        },
+        "wallMs": 7216.4378000000015,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 895053824,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 895053824
+        },
+        "wallMs": 7523.7487,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 916316160,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 916316160
+        },
+        "wallMs": 7714.331000000002,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "vue-check": [
+      {
+        "exitCode": 0,
+        "peakRssBytes": 314982400,
+        "phaseRss": {
+          "check": 224518144,
+          "codegen": 288661504,
+          "map": 211243008
+        },
+        "phases": {
+          "checkMs": 491.59360000000015,
+          "codegenMs": 1652.7026,
+          "mapMs": 30.424800000000232,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 68
+        },
+        "wallMs": 2211.095000000001,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 307613696,
+        "phaseRss": {
+          "check": 225738752,
+          "codegen": 281362432,
+          "map": 272785408
+        },
+        "phases": {
+          "checkMs": 485.29009999999994,
+          "codegenMs": 1328.3949,
+          "mapMs": 33.13980000000015,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 68
+        },
+        "wallMs": 1874.940999999999,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 285609984,
+        "phaseRss": {
+          "check": 222101504,
+          "codegen": 259284992,
+          "map": 238997504
+        },
+        "phases": {
+          "checkMs": 477.23199999999997,
+          "codegenMs": 1296.8055,
+          "mapMs": 29.38819999999987,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 68
+        },
+        "wallMs": 1830.601300000002,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 284401664,
+        "phaseRss": {
+          "check": 225284096,
+          "codegen": 258072576,
+          "map": 171814912
+        },
+        "phases": {
+          "checkMs": 476.7177999999999,
+          "codegenMs": 1317.2439,
+          "mapMs": 28.879899999999907,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 68
+        },
+        "wallMs": 1848.2571000000025,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 293978112,
+        "phaseRss": {
+          "check": 226869248,
+          "codegen": 267653120,
+          "map": 89837568
+        },
+        "phases": {
+          "checkMs": 459.8790999999999,
+          "codegenMs": 1305.6209,
+          "mapMs": 31.54639999999995,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 68
+        },
+        "wallMs": 1824.026899999997,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "vue-check (1 thread)": [
+      {
+        "exitCode": 0,
+        "peakRssBytes": 287498240,
+        "phaseRss": {
+          "check": 191180800,
+          "codegen": 261140480,
+          "map": 68173824
+        },
+        "phases": {
+          "checkMs": 917.6838999999998,
+          "codegenMs": 1316.8319,
+          "mapMs": 29.943500000000313,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 68
+        },
+        "wallMs": 2292.5899999999965,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 288059392,
+        "phaseRss": {
+          "check": 190783488,
+          "codegen": 261672960,
+          "map": 258338816
+        },
+        "phases": {
+          "checkMs": 884.3192000000001,
+          "codegenMs": 1259.2006,
+          "mapMs": 30.597099999999955,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 68
+        },
+        "wallMs": 2200.330900000001,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 294563840,
+        "phaseRss": {
+          "check": 191430656,
+          "codegen": 268177408,
+          "map": 291450880
+        },
+        "phases": {
+          "checkMs": 877.3618000000001,
+          "codegenMs": 1317.0070999999998,
+          "mapMs": 29.786200000000008,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 68
+        },
+        "wallMs": 2250.8902000000016,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 285769728,
+        "phaseRss": {
+          "check": 189218816,
+          "codegen": 259383296,
+          "map": 209465344
+        },
+        "phases": {
+          "checkMs": 866.2965999999999,
+          "codegenMs": 1251.7722,
+          "mapMs": 28.950800000000072,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 68
+        },
+        "wallMs": 2173.8534,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 300273664,
+        "phaseRss": {
+          "check": 189956096,
+          "codegen": 273895424,
+          "map": 38014976
+        },
+        "phases": {
+          "checkMs": 881.8889000000001,
+          "codegenMs": 1296.8168,
+          "mapMs": 28.888600000000224,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 68
+        },
+        "wallMs": 2233.860999999997,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "slidev": {
+    "vue-tsc": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 757567488,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 757567488
+        },
+        "wallMs": 5958.9542,
+        "diagnosticsSha256": "0ad860c98899991ef3a3875886a92effd89785feb27d3a0bc25a6e53b6321a84"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 757563392,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 757563392
+        },
+        "wallMs": 6362.390199999999,
+        "diagnosticsSha256": "0ad860c98899991ef3a3875886a92effd89785feb27d3a0bc25a6e53b6321a84"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 757092352,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 757092352
+        },
+        "wallMs": 5952.9540000000015,
+        "diagnosticsSha256": "0ad860c98899991ef3a3875886a92effd89785feb27d3a0bc25a6e53b6321a84"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 756568064,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 756568064
+        },
+        "wallMs": 5905.965899999999,
+        "diagnosticsSha256": "0ad860c98899991ef3a3875886a92effd89785feb27d3a0bc25a6e53b6321a84"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 761778176,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 761778176
+        },
+        "wallMs": 5610.5517999999975,
+        "diagnosticsSha256": "0ad860c98899991ef3a3875886a92effd89785feb27d3a0bc25a6e53b6321a84"
+      }
+    ],
+    "vue-check": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 226459648,
+        "phaseRss": {
+          "check": 200314880,
+          "codegen": 170479616,
+          "map": 39124992
+        },
+        "phases": {
+          "checkMs": 375.2536,
+          "codegenMs": 1602.6558,
+          "mapMs": 2.163100000000213,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 121
+        },
+        "wallMs": 2021.9059000000016,
+        "diagnosticsSha256": "0ad860c98899991ef3a3875886a92effd89785feb27d3a0bc25a6e53b6321a84"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 227307520,
+        "phaseRss": {
+          "check": 201109504,
+          "codegen": 137068544,
+          "map": 57397248
+        },
+        "phases": {
+          "checkMs": 320.6631,
+          "codegenMs": 1044.3063000000002,
+          "mapMs": 2.2779999999997926,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 121
+        },
+        "wallMs": 1396.7315000000017,
+        "diagnosticsSha256": "0ad860c98899991ef3a3875886a92effd89785feb27d3a0bc25a6e53b6321a84"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 233193472,
+        "phaseRss": {
+          "check": 206966784,
+          "codegen": 137650176,
+          "map": 38174720
+        },
+        "phases": {
+          "checkMs": 327.62889999999993,
+          "codegenMs": 1015.8394999999999,
+          "mapMs": 2.3248000000000957,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 121
+        },
+        "wallMs": 1376.7980000000025,
+        "diagnosticsSha256": "0ad860c98899991ef3a3875886a92effd89785feb27d3a0bc25a6e53b6321a84"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 232259584,
+        "phaseRss": {
+          "check": 206024704,
+          "codegen": 136998912,
+          "map": 57446400
+        },
+        "phases": {
+          "checkMs": 315.6169,
+          "codegenMs": 1021.5886,
+          "mapMs": 2.31450000000018,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 121
+        },
+        "wallMs": 1369.3473999999987,
+        "diagnosticsSha256": "0ad860c98899991ef3a3875886a92effd89785feb27d3a0bc25a6e53b6321a84"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 231088128,
+        "phaseRss": {
+          "check": 204861440,
+          "codegen": 139845632,
+          "map": 37322752
+        },
+        "phases": {
+          "checkMs": 326.9919,
+          "codegenMs": 1006.1552,
+          "mapMs": 2.2740000000001146,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 121
+        },
+        "wallMs": 1365.1802000000025,
+        "diagnosticsSha256": "0ad860c98899991ef3a3875886a92effd89785feb27d3a0bc25a6e53b6321a84"
+      }
+    ],
+    "vue-check (1 thread)": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 196521984,
+        "phaseRss": {
+          "check": 170295296,
+          "codegen": 142352384,
+          "map": 139403264
+        },
+        "phases": {
+          "checkMs": 634.1931999999999,
+          "codegenMs": 1015.0776999999999,
+          "mapMs": 2.1422999999999774,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 121
+        },
+        "wallMs": 1681.6183999999994,
+        "diagnosticsSha256": "0ad860c98899991ef3a3875886a92effd89785feb27d3a0bc25a6e53b6321a84"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 196702208,
+        "phaseRss": {
+          "check": 170450944,
+          "codegen": 138956800,
+          "map": 37699584
+        },
+        "phases": {
+          "checkMs": 648.2239,
+          "codegenMs": 1013.4915000000001,
+          "mapMs": 2.1557999999999993,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 121
+        },
+        "wallMs": 1693.5600999999951,
+        "diagnosticsSha256": "0ad860c98899991ef3a3875886a92effd89785feb27d3a0bc25a6e53b6321a84"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 198955008,
+        "phaseRss": {
+          "check": 172720128,
+          "codegen": 137564160,
+          "map": 41439232
+        },
+        "phases": {
+          "checkMs": 653.2013,
+          "codegenMs": 1019.3858,
+          "mapMs": 2.1925999999998567,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 121
+        },
+        "wallMs": 1704.6968000000052,
+        "diagnosticsSha256": "0ad860c98899991ef3a3875886a92effd89785feb27d3a0bc25a6e53b6321a84"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 198688768,
+        "phaseRss": {
+          "check": 172433408,
+          "codegen": 137879552,
+          "map": 44720128
+        },
+        "phases": {
+          "checkMs": 852.4605000000001,
+          "codegenMs": 1040.3183000000001,
+          "mapMs": 2.399400000000014,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 121
+        },
+        "wallMs": 1925.9568,
+        "diagnosticsSha256": "0ad860c98899991ef3a3875886a92effd89785feb27d3a0bc25a6e53b6321a84"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 198148096,
+        "phaseRss": {
+          "check": 171876352,
+          "codegen": 147853312,
+          "map": 76009472
+        },
+        "phases": {
+          "checkMs": 649.1705,
+          "codegenMs": 1067.1734999999999,
+          "mapMs": 2.5172999999999774,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 121
+        },
+        "wallMs": 1749.127800000002,
+        "diagnosticsSha256": "0ad860c98899991ef3a3875886a92effd89785feb27d3a0bc25a6e53b6321a84"
+      }
+    ]
+  },
+  "vitepress-client": {
+    "vue-tsc": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 378540032,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 378540032
+        },
+        "wallMs": 2383.8093,
+        "diagnosticsSha256": "b64ab95b8fff315d4a39157a31185c023180ebd530a29c176a1890238851e462"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 373010432,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 373010432
+        },
+        "wallMs": 2215.2773,
+        "diagnosticsSha256": "b64ab95b8fff315d4a39157a31185c023180ebd530a29c176a1890238851e462"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 379817984,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 379817984
+        },
+        "wallMs": 2214.8034000000007,
+        "diagnosticsSha256": "b64ab95b8fff315d4a39157a31185c023180ebd530a29c176a1890238851e462"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 376688640,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 376688640
+        },
+        "wallMs": 2219.2914,
+        "diagnosticsSha256": "b64ab95b8fff315d4a39157a31185c023180ebd530a29c176a1890238851e462"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 377925632,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 377925632
+        },
+        "wallMs": 2529.3752999999997,
+        "diagnosticsSha256": "b64ab95b8fff315d4a39157a31185c023180ebd530a29c176a1890238851e462"
+      }
+    ],
+    "vue-check": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 264925184,
+        "phaseRss": {
+          "check": 96518144,
+          "codegen": 239955968,
+          "map": 212688896
+        },
+        "phases": {
+          "checkMs": 92.73829999999998,
+          "codegenMs": 1392.6708,
+          "mapMs": 665.7933,
+          "regeneratedFiles": 42,
+          "spansParsed": 0,
+          "spansRead": 100,
+          "vueFiles": 66
+        },
+        "wallMs": 2194.1786999999986,
+        "diagnosticsSha256": "b64ab95b8fff315d4a39157a31185c023180ebd530a29c176a1890238851e462"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 254799872,
+        "phaseRss": {
+          "check": 93069312,
+          "codegen": 229773312,
+          "map": 204898304
+        },
+        "phases": {
+          "checkMs": 90.18689999999992,
+          "codegenMs": 848.9172,
+          "mapMs": 654.8018999999999,
+          "regeneratedFiles": 42,
+          "spansParsed": 0,
+          "spansRead": 100,
+          "vueFiles": 66
+        },
+        "wallMs": 1623.654700000001,
+        "diagnosticsSha256": "b64ab95b8fff315d4a39157a31185c023180ebd530a29c176a1890238851e462"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 256331776,
+        "phaseRss": {
+          "check": 95555584,
+          "codegen": 231243776,
+          "map": 206790656
+        },
+        "phases": {
+          "checkMs": 94.03870000000006,
+          "codegenMs": 847.3669,
+          "mapMs": 719.6119,
+          "regeneratedFiles": 42,
+          "spansParsed": 0,
+          "spansRead": 100,
+          "vueFiles": 66
+        },
+        "wallMs": 1699.9929999999986,
+        "diagnosticsSha256": "b64ab95b8fff315d4a39157a31185c023180ebd530a29c176a1890238851e462"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 258174976,
+        "phaseRss": {
+          "check": 94322688,
+          "codegen": 233099264,
+          "map": 208338944
+        },
+        "phases": {
+          "checkMs": 94.92319999999995,
+          "codegenMs": 893.3235,
+          "mapMs": 654.6712000000001,
+          "regeneratedFiles": 42,
+          "spansParsed": 0,
+          "spansRead": 100,
+          "vueFiles": 66
+        },
+        "wallMs": 1675.1195000000007,
+        "diagnosticsSha256": "b64ab95b8fff315d4a39157a31185c023180ebd530a29c176a1890238851e462"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 252932096,
+        "phaseRss": {
+          "check": 97144832,
+          "codegen": 227831808,
+          "map": 206987264
+        },
+        "phases": {
+          "checkMs": 94.15819999999997,
+          "codegenMs": 850.6663,
+          "mapMs": 652.7457,
+          "regeneratedFiles": 42,
+          "spansParsed": 0,
+          "spansRead": 100,
+          "vueFiles": 66
+        },
+        "wallMs": 1627.8761999999988,
+        "diagnosticsSha256": "b64ab95b8fff315d4a39157a31185c023180ebd530a29c176a1890238851e462"
+      }
+    ],
+    "vue-check (1 thread)": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 255856640,
+        "phaseRss": {
+          "check": 78200832,
+          "codegen": 230805504,
+          "map": 216866816
+        },
+        "phases": {
+          "checkMs": 181.2824999999999,
+          "codegenMs": 854.7513,
+          "mapMs": 658.1322,
+          "regeneratedFiles": 42,
+          "spansParsed": 0,
+          "spansRead": 100,
+          "vueFiles": 66
+        },
+        "wallMs": 1735.634299999998,
+        "diagnosticsSha256": "b64ab95b8fff315d4a39157a31185c023180ebd530a29c176a1890238851e462"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 252489728,
+        "phaseRss": {
+          "check": 78585856,
+          "codegen": 227348480,
+          "map": 208547840
+        },
+        "phases": {
+          "checkMs": 203.6979,
+          "codegenMs": 854.0070999999999,
+          "mapMs": 671.8693000000001,
+          "regeneratedFiles": 42,
+          "spansParsed": 0,
+          "spansRead": 100,
+          "vueFiles": 66
+        },
+        "wallMs": 1762.0635999999977,
+        "diagnosticsSha256": "b64ab95b8fff315d4a39157a31185c023180ebd530a29c176a1890238851e462"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 254320640,
+        "phaseRss": {
+          "check": 78872576,
+          "codegen": 229158912,
+          "map": 219934720
+        },
+        "phases": {
+          "checkMs": 180.50189999999998,
+          "codegenMs": 858.364,
+          "mapMs": 668.2392,
+          "regeneratedFiles": 42,
+          "spansParsed": 0,
+          "spansRead": 100,
+          "vueFiles": 66
+        },
+        "wallMs": 1739.2525000000023,
+        "diagnosticsSha256": "b64ab95b8fff315d4a39157a31185c023180ebd530a29c176a1890238851e462"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 263442432,
+        "phaseRss": {
+          "check": 78721024,
+          "codegen": 238276608,
+          "map": 226611200
+        },
+        "phases": {
+          "checkMs": 182.67560000000003,
+          "codegenMs": 856.7549,
+          "mapMs": 663.1606999999999,
+          "regeneratedFiles": 42,
+          "spansParsed": 0,
+          "spansRead": 100,
+          "vueFiles": 66
+        },
+        "wallMs": 1733.7877000000008,
+        "diagnosticsSha256": "b64ab95b8fff315d4a39157a31185c023180ebd530a29c176a1890238851e462"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 257802240,
+        "phaseRss": {
+          "check": 78065664,
+          "codegen": 232644608,
+          "map": 213843968
+        },
+        "phases": {
+          "checkMs": 188.2455000000001,
+          "codegenMs": 871.3338,
+          "mapMs": 625.0820000000001,
+          "regeneratedFiles": 42,
+          "spansParsed": 0,
+          "spansRead": 100,
+          "vueFiles": 66
+        },
+        "wallMs": 1717.5625999999975,
+        "diagnosticsSha256": "b64ab95b8fff315d4a39157a31185c023180ebd530a29c176a1890238851e462"
+      }
+    ]
+  },
+  "vitepress-docs": {
+    "vue-tsc": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 325287936,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 325287936
+        },
+        "wallMs": 2096.9551,
+        "diagnosticsSha256": "91e6c112e30264ea077e8b0e2568b0fd700a043ab663c50c0b2527ceb77ada05"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 325763072,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 325763072
+        },
+        "wallMs": 1976.7864,
+        "diagnosticsSha256": "91e6c112e30264ea077e8b0e2568b0fd700a043ab663c50c0b2527ceb77ada05"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 322969600,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 322969600
+        },
+        "wallMs": 1936.7313000000004,
+        "diagnosticsSha256": "91e6c112e30264ea077e8b0e2568b0fd700a043ab663c50c0b2527ceb77ada05"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 326496256,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 326496256
+        },
+        "wallMs": 1969.0789000000004,
+        "diagnosticsSha256": "91e6c112e30264ea077e8b0e2568b0fd700a043ab663c50c0b2527ceb77ada05"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 325955584,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 325955584
+        },
+        "wallMs": 1982.4152000000004,
+        "diagnosticsSha256": "91e6c112e30264ea077e8b0e2568b0fd700a043ab663c50c0b2527ceb77ada05"
+      }
+    ],
+    "vue-check": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 198459392,
+        "phaseRss": {
+          "check": 99098624,
+          "codegen": 173383680,
+          "map": 27234304
+        },
+        "phases": {
+          "checkMs": 108.18700000000013,
+          "codegenMs": 1265.5002,
+          "mapMs": 14.543899999999894,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 1,
+          "vueFiles": 4
+        },
+        "wallMs": 1430.830899999999,
+        "diagnosticsSha256": "91e6c112e30264ea077e8b0e2568b0fd700a043ab663c50c0b2527ceb77ada05"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 167698432,
+        "phaseRss": {
+          "check": 97517568,
+          "codegen": 142647296,
+          "map": 159195136
+        },
+        "phases": {
+          "checkMs": 95.08459999999991,
+          "codegenMs": 717.7001,
+          "mapMs": 7.544099999999958,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 1,
+          "vueFiles": 4
+        },
+        "wallMs": 849.6767,
+        "diagnosticsSha256": "91e6c112e30264ea077e8b0e2568b0fd700a043ab663c50c0b2527ceb77ada05"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 167284736,
+        "phaseRss": {
+          "check": 103522304,
+          "codegen": 142217216,
+          "map": 95244288
+        },
+        "phases": {
+          "checkMs": 92.87339999999995,
+          "codegenMs": 713.8542,
+          "mapMs": 7.56860000000006,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 1,
+          "vueFiles": 4
+        },
+        "wallMs": 845.9566000000013,
+        "diagnosticsSha256": "91e6c112e30264ea077e8b0e2568b0fd700a043ab663c50c0b2527ceb77ada05"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 166518784,
+        "phaseRss": {
+          "check": 102817792,
+          "codegen": 141422592,
+          "map": 137662464
+        },
+        "phases": {
+          "checkMs": 94.04629999999997,
+          "codegenMs": 719.1306000000001,
+          "mapMs": 7.383000000000038,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 1,
+          "vueFiles": 4
+        },
+        "wallMs": 849.8341999999993,
+        "diagnosticsSha256": "91e6c112e30264ea077e8b0e2568b0fd700a043ab663c50c0b2527ceb77ada05"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 166887424,
+        "phaseRss": {
+          "check": 102748160,
+          "codegen": 141787136,
+          "map": 122744832
+        },
+        "phases": {
+          "checkMs": 97.01530000000002,
+          "codegenMs": 722.477,
+          "mapMs": 7.543699999999944,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 1,
+          "vueFiles": 4
+        },
+        "wallMs": 857.1973999999991,
+        "diagnosticsSha256": "91e6c112e30264ea077e8b0e2568b0fd700a043ab663c50c0b2527ceb77ada05"
+      }
+    ],
+    "vue-check (1 thread)": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 178737152,
+        "phaseRss": {
+          "check": 80150528,
+          "codegen": 153632768,
+          "map": 28221440
+        },
+        "phases": {
+          "checkMs": 156.4068000000001,
+          "codegenMs": 716.3691,
+          "mapMs": 7.4184999999999945,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 1,
+          "vueFiles": 4
+        },
+        "wallMs": 909.6116000000002,
+        "diagnosticsSha256": "91e6c112e30264ea077e8b0e2568b0fd700a043ab663c50c0b2527ceb77ada05"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 168837120,
+        "phaseRss": {
+          "check": 80826368,
+          "codegen": 143712256,
+          "map": 25464832
+        },
+        "phases": {
+          "checkMs": 154.09489999999994,
+          "codegenMs": 721.3253000000001,
+          "mapMs": 7.502399999999966,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 1,
+          "vueFiles": 4
+        },
+        "wallMs": 913.7204999999994,
+        "diagnosticsSha256": "91e6c112e30264ea077e8b0e2568b0fd700a043ab663c50c0b2527ceb77ada05"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 169639936,
+        "phaseRss": {
+          "check": 80343040,
+          "codegen": 144510976,
+          "map": 26992640
+        },
+        "phases": {
+          "checkMs": 179.06690000000003,
+          "codegenMs": 743.0020999999999,
+          "mapMs": 7.639300000000048,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 1,
+          "vueFiles": 4
+        },
+        "wallMs": 959.4809999999998,
+        "diagnosticsSha256": "91e6c112e30264ea077e8b0e2568b0fd700a043ab663c50c0b2527ceb77ada05"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 171577344,
+        "phaseRss": {
+          "check": 80863232,
+          "codegen": 146444288,
+          "map": 159289344
+        },
+        "phases": {
+          "checkMs": 157.49329999999998,
+          "codegenMs": 722.3722,
+          "mapMs": 7.694000000000074,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 1,
+          "vueFiles": 4
+        },
+        "wallMs": 920.3413999999975,
+        "diagnosticsSha256": "91e6c112e30264ea077e8b0e2568b0fd700a043ab663c50c0b2527ceb77ada05"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 171098112,
+        "phaseRss": {
+          "check": 80154624,
+          "codegen": 145952768,
+          "map": 27652096
+        },
+        "phases": {
+          "checkMs": 156.46130000000005,
+          "codegenMs": 753.2004000000001,
+          "mapMs": 7.3034000000000106,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 1,
+          "vueFiles": 4
+        },
+        "wallMs": 947.0216999999975,
+        "diagnosticsSha256": "91e6c112e30264ea077e8b0e2568b0fd700a043ab663c50c0b2527ceb77ada05"
+      }
+    ]
+  },
+  "halo-console-components": {
+    "vue-tsc": [
+      {
+        "exitCode": 0,
+        "peakRssBytes": 312262656,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 312262656
+        },
+        "wallMs": 1666.248,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 306995200,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 306995200
+        },
+        "wallMs": 1714.5276999999999,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 313335808,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 313335808
+        },
+        "wallMs": 1675.2261999999996,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 303788032,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 303788032
+        },
+        "wallMs": 1534.1587999999992,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 302071808,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 302071808
+        },
+        "wallMs": 1653.33,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "vue-check": [
+      {
+        "exitCode": 0,
+        "peakRssBytes": 202227712,
+        "phaseRss": {
+          "check": 88956928,
+          "codegen": 177283072,
+          "map": 144650240
+        },
+        "phases": {
+          "checkMs": 85.81170000000009,
+          "codegenMs": 860.8934,
+          "mapMs": 4.205500000000029,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 31
+        },
+        "wallMs": 980.2532999999985,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 161505280,
+        "phaseRss": {
+          "check": 86368256,
+          "codegen": 131502080,
+          "map": 31326208
+        },
+        "phases": {
+          "checkMs": 73.74859999999995,
+          "codegenMs": 466.46250000000003,
+          "mapMs": 4.601299999999924,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 31
+        },
+        "wallMs": 566.199700000001,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 163041280,
+        "phaseRss": {
+          "check": 85995520,
+          "codegen": 133169152,
+          "map": 31117312
+        },
+        "phases": {
+          "checkMs": 71.7199,
+          "codegenMs": 421.65930000000003,
+          "mapMs": 4.361199999999997,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 31
+        },
+        "wallMs": 519.7843999999986,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 160882688,
+        "phaseRss": {
+          "check": 88686592,
+          "codegen": 130633728,
+          "map": 94019584
+        },
+        "phases": {
+          "checkMs": 72.92900000000003,
+          "codegenMs": 426.5673,
+          "mapMs": 3.7755999999999403,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 31
+        },
+        "wallMs": 523.7282999999989,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 160149504,
+        "phaseRss": {
+          "check": 89444352,
+          "codegen": 130330624,
+          "map": 110858240
+        },
+        "phases": {
+          "checkMs": 79.54500000000002,
+          "codegenMs": 432.0183,
+          "mapMs": 4.324000000000069,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 31
+        },
+        "wallMs": 536.5838999999996,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "vue-check (1 thread)": [
+      {
+        "exitCode": 0,
+        "peakRssBytes": 157765632,
+        "phaseRss": {
+          "check": 69668864,
+          "codegen": 131883008,
+          "map": 45531136
+        },
+        "phases": {
+          "checkMs": 134.33590000000004,
+          "codegenMs": 872.6676,
+          "mapMs": 4.205900000000156,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 31
+        },
+        "wallMs": 1032.7052000000003,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 160165888,
+        "phaseRss": {
+          "check": 73396224,
+          "codegen": 131821568,
+          "map": 29605888
+        },
+        "phases": {
+          "checkMs": 130.1922,
+          "codegenMs": 422.36719999999997,
+          "mapMs": 3.95130000000006,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 31
+        },
+        "wallMs": 577.3809999999994,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 157261824,
+        "phaseRss": {
+          "check": 70135808,
+          "codegen": 131706880,
+          "map": 66203648
+        },
+        "phases": {
+          "checkMs": 131.38289999999995,
+          "codegenMs": 436.6533,
+          "mapMs": 3.9021999999999935,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 31
+        },
+        "wallMs": 593.1373999999996,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 159719424,
+        "phaseRss": {
+          "check": 69955584,
+          "codegen": 134590464,
+          "map": 133828608
+        },
+        "phases": {
+          "checkMs": 129.92370000000005,
+          "codegenMs": 417.774,
+          "mapMs": 3.8315000000000055,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 31
+        },
+        "wallMs": 572.777,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 161030144,
+        "phaseRss": {
+          "check": 70184960,
+          "codegen": 131043328,
+          "map": 31272960
+        },
+        "phases": {
+          "checkMs": 134.31340000000006,
+          "codegenMs": 430.83770000000004,
+          "mapMs": 3.912499999999909,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 31
+        },
+        "wallMs": 592.0581000000002,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "vue-element-plus-admin": {
+    "vue-tsc": [
+      {
+        "exitCode": 0,
+        "peakRssBytes": 547078144,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 547078144
+        },
+        "wallMs": 3708.0886,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 560082944,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 560082944
+        },
+        "wallMs": 3873.7602999999995,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 548626432,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 548626432
+        },
+        "wallMs": 3838.3770000000004,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 549195776,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 549195776
+        },
+        "wallMs": 3655.7819,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 559026176,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 559026176
+        },
+        "wallMs": 3658.1878000000015,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "vue-check": [
+      {
+        "exitCode": 0,
+        "peakRssBytes": 201359360,
+        "phaseRss": {
+          "check": 156090368,
+          "codegen": 176242688,
+          "map": 163119104
+        },
+        "phases": {
+          "checkMs": 321.0437000000002,
+          "codegenMs": 1170.7939,
+          "mapMs": 15.62519999999995,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 34
+        },
+        "wallMs": 1553.2549,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 182431744,
+        "phaseRss": {
+          "check": 157532160,
+          "codegen": 124030976,
+          "map": 43204608
+        },
+        "phases": {
+          "checkMs": 308.34180000000003,
+          "codegenMs": 614.2748,
+          "mapMs": 15.672000000000025,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 34
+        },
+        "wallMs": 965.4171999999999,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 180576256,
+        "phaseRss": {
+          "check": 155652096,
+          "codegen": 123928576,
+          "map": 31698944
+        },
+        "phases": {
+          "checkMs": 303.40060000000005,
+          "codegenMs": 641.7676,
+          "mapMs": 15.385500000000093,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 34
+        },
+        "wallMs": 987.3453999999983,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 182423552,
+        "phaseRss": {
+          "check": 157556736,
+          "codegen": 130138112,
+          "map": 33198080
+        },
+        "phases": {
+          "checkMs": 297.69680000000005,
+          "codegenMs": 573.2239999999999,
+          "mapMs": 15.516099999999938,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 34
+        },
+        "wallMs": 914.108400000001,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 182595584,
+        "phaseRss": {
+          "check": 157630464,
+          "codegen": 121393152,
+          "map": 104103936
+        },
+        "phases": {
+          "checkMs": 291.89880000000005,
+          "codegenMs": 596.0726999999999,
+          "mapMs": 15.427500000000009,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 34
+        },
+        "wallMs": 938.6258000000016,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "vue-check (1 thread)": [
+      {
+        "exitCode": 0,
+        "peakRssBytes": 157868032,
+        "phaseRss": {
+          "check": 130117632,
+          "codegen": 127647744,
+          "map": 33792000
+        },
+        "phases": {
+          "checkMs": 427.0965,
+          "codegenMs": 583.5569999999999,
+          "mapMs": 15.009700000000066,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 34
+        },
+        "wallMs": 1051.697500000002,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 157626368,
+        "phaseRss": {
+          "check": 129355776,
+          "codegen": 128974848,
+          "map": 33767424
+        },
+        "phases": {
+          "checkMs": 436.4943999999999,
+          "codegenMs": 583.2307000000001,
+          "mapMs": 15.532799999999952,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 34
+        },
+        "wallMs": 1061.4580999999998,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 155484160,
+        "phaseRss": {
+          "check": 130514944,
+          "codegen": 122384384,
+          "map": 33357824
+        },
+        "phases": {
+          "checkMs": 421.2053000000001,
+          "codegenMs": 587.3387,
+          "mapMs": 16.666600000000017,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 34
+        },
+        "wallMs": 1051.7416999999987,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 156700672,
+        "phaseRss": {
+          "check": 131727360,
+          "codegen": 124399616,
+          "map": 28872704
+        },
+        "phases": {
+          "checkMs": 410.7839,
+          "codegenMs": 590.9656,
+          "mapMs": 17.145000000000095,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 34
+        },
+        "wallMs": 1045.9971000000005,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 248803328,
+        "phaseRss": {
+          "check": 129687552,
+          "codegen": 123355136,
+          "map": 129400832
+        },
+        "phases": {
+          "checkMs": 451.60079999999994,
+          "codegenMs": 593.3127,
+          "mapMs": 15.34050000000002,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 34
+        },
+        "wallMs": 1088.1062999999995,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "vue-vben-admin": {
+    "vue-tsc": [
+      {
+        "exitCode": 0,
+        "peakRssBytes": 1738416128,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1738416128
+        },
+        "wallMs": 12348.9053,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 1535332352,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1535332352
+        },
+        "wallMs": 12770.851,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 1559855104,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1559855104
+        },
+        "wallMs": 12740.732899999999,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 1623494656,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1623494656
+        },
+        "wallMs": 11714.491499999996,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 1548861440,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1548861440
+        },
+        "wallMs": 12465.859099999994,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "vue-check": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 459632640,
+        "phaseRss": {
+          "check": 433377280,
+          "codegen": 210485248,
+          "map": 211181568
+        },
+        "phases": {
+          "checkMs": 1327.3152000000002,
+          "codegenMs": 1433.4921,
+          "mapMs": 505.7777000000001,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 40,
+          "vueFiles": 376
+        },
+        "wallMs": 3310.425199999998,
+        "diagnosticsSha256": "71eeed95723f17917c45c68809cf264c8496148e6fcee557eee6190d6c16c0c6"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 456024064,
+        "phaseRss": {
+          "check": 429760512,
+          "codegen": 169803776,
+          "map": 206729216
+        },
+        "phases": {
+          "checkMs": 1270.5902999999998,
+          "codegenMs": 1004.0063,
+          "mapMs": 483.4838,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 40,
+          "vueFiles": 376
+        },
+        "wallMs": 2792.794799999996,
+        "diagnosticsSha256": "71eeed95723f17917c45c68809cf264c8496148e6fcee557eee6190d6c16c0c6"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 449904640,
+        "phaseRss": {
+          "check": 423624704,
+          "codegen": 201658368,
+          "map": 203489280
+        },
+        "phases": {
+          "checkMs": 1282.7817,
+          "codegenMs": 996.4661000000001,
+          "mapMs": 494.6354000000001,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 40,
+          "vueFiles": 376
+        },
+        "wallMs": 2805.289399999994,
+        "diagnosticsSha256": "71eeed95723f17917c45c68809cf264c8496148e6fcee557eee6190d6c16c0c6"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 450736128,
+        "phaseRss": {
+          "check": 424464384,
+          "codegen": 193560576,
+          "map": 207040512
+        },
+        "phases": {
+          "checkMs": 1238.8494999999998,
+          "codegenMs": 1012.4753,
+          "mapMs": 507.64350000000013,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 40,
+          "vueFiles": 376
+        },
+        "wallMs": 2791.196000000011,
+        "diagnosticsSha256": "71eeed95723f17917c45c68809cf264c8496148e6fcee557eee6190d6c16c0c6"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 451223552,
+        "phaseRss": {
+          "check": 424878080,
+          "codegen": 180875264,
+          "map": 211169280
+        },
+        "phases": {
+          "checkMs": 1378.2492000000002,
+          "codegenMs": 1007.1573999999999,
+          "mapMs": 489.3928000000001,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 40,
+          "vueFiles": 376
+        },
+        "wallMs": 2906.9677999999985,
+        "diagnosticsSha256": "71eeed95723f17917c45c68809cf264c8496148e6fcee557eee6190d6c16c0c6"
+      }
+    ],
+    "vue-check (1 thread)": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 373641216,
+        "phaseRss": {
+          "check": 347308032,
+          "codegen": 192147456,
+          "map": 203231232
+        },
+        "phases": {
+          "checkMs": 1802.1741000000002,
+          "codegenMs": 1034.5484000000001,
+          "mapMs": 675.4562000000001,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 40,
+          "vueFiles": 376
+        },
+        "wallMs": 3548.2296999999962,
+        "diagnosticsSha256": "71eeed95723f17917c45c68809cf264c8496148e6fcee557eee6190d6c16c0c6"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 375451648,
+        "phaseRss": {
+          "check": 349331456,
+          "codegen": 175894528,
+          "map": 202371072
+        },
+        "phases": {
+          "checkMs": 1843.2216999999998,
+          "codegenMs": 1043.6888999999999,
+          "mapMs": 533.6410000000001,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 40,
+          "vueFiles": 376
+        },
+        "wallMs": 3464.919099999999,
+        "diagnosticsSha256": "71eeed95723f17917c45c68809cf264c8496148e6fcee557eee6190d6c16c0c6"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 374718464,
+        "phaseRss": {
+          "check": 348364800,
+          "codegen": 172748800,
+          "map": 200192000
+        },
+        "phases": {
+          "checkMs": 1803.8999000000001,
+          "codegenMs": 1051.6058,
+          "mapMs": 474.90589999999975,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 40,
+          "vueFiles": 376
+        },
+        "wallMs": 3363.5576,
+        "diagnosticsSha256": "71eeed95723f17917c45c68809cf264c8496148e6fcee557eee6190d6c16c0c6"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 372383744,
+        "phaseRss": {
+          "check": 346030080,
+          "codegen": 189587456,
+          "map": 221237248
+        },
+        "phases": {
+          "checkMs": 1866.5075000000002,
+          "codegenMs": 1051.6517000000001,
+          "mapMs": 537.2417,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 40,
+          "vueFiles": 376
+        },
+        "wallMs": 3488.7062000000005,
+        "diagnosticsSha256": "71eeed95723f17917c45c68809cf264c8496148e6fcee557eee6190d6c16c0c6"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 373317632,
+        "phaseRss": {
+          "check": 346968064,
+          "codegen": 184004608,
+          "map": 222380032
+        },
+        "phases": {
+          "checkMs": 2282.6619,
+          "codegenMs": 1141.8515,
+          "mapMs": 511.02149999999983,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 40,
+          "vueFiles": 376
+        },
+        "wallMs": 3971.0907000000007,
+        "diagnosticsSha256": "71eeed95723f17917c45c68809cf264c8496148e6fcee557eee6190d6c16c0c6"
+      }
+    ]
+  },
+  "gitea": {
+    "vue-tsc": [
+      {
+        "exitCode": 0,
+        "peakRssBytes": 1071271936,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1071271936
+        },
+        "wallMs": 11037.0804,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 1070481408,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1070481408
+        },
+        "wallMs": 10633.259600000001,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 1084051456,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1084051456
+        },
+        "wallMs": 10595.490700000002,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 1057079296,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1057079296
+        },
+        "wallMs": 10574.161,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 1078669312,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1078669312
+        },
+        "wallMs": 10650.7935,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "vue-check": [
+      {
+        "exitCode": 0,
+        "peakRssBytes": 277213184,
+        "phaseRss": {
+          "check": 251166720,
+          "codegen": 173330432,
+          "map": 80605184
+        },
+        "phases": {
+          "checkMs": 782.3062000000002,
+          "codegenMs": 1372.8442,
+          "mapMs": 23.553100000000086,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 26
+        },
+        "wallMs": 2223.9856999999975,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 281878528,
+        "phaseRss": {
+          "check": 255799296,
+          "codegen": 130146304,
+          "map": 126189568
+        },
+        "phases": {
+          "checkMs": 819.7198000000001,
+          "codegenMs": 853.3001999999999,
+          "mapMs": 25.380299999999806,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 26
+        },
+        "wallMs": 1729.9516999999978,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 280264704,
+        "phaseRss": {
+          "check": 254156800,
+          "codegen": 131829760,
+          "map": 40054784
+        },
+        "phases": {
+          "checkMs": 796.0394,
+          "codegenMs": 820.8387,
+          "mapMs": 25.77189999999996,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 26
+        },
+        "wallMs": 1674.6762999999992,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 277090304,
+        "phaseRss": {
+          "check": 250929152,
+          "codegen": 134557696,
+          "map": 37687296
+        },
+        "phases": {
+          "checkMs": 771.9762999999999,
+          "codegenMs": 835.2384999999999,
+          "mapMs": 26.156600000000026,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 26
+        },
+        "wallMs": 1666.2369999999937,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 278118400,
+        "phaseRss": {
+          "check": 251953152,
+          "codegen": 132472832,
+          "map": 39620608
+        },
+        "phases": {
+          "checkMs": 853.6419,
+          "codegenMs": 828.908,
+          "mapMs": 27.904899999999998,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 26
+        },
+        "wallMs": 1742.461900000002,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "vue-check (1 thread)": [
+      {
+        "exitCode": 0,
+        "peakRssBytes": 249249792,
+        "phaseRss": {
+          "check": 223072256,
+          "codegen": 134025216,
+          "map": 148246528
+        },
+        "phases": {
+          "checkMs": 1183.4468,
+          "codegenMs": 801.8965000000001,
+          "mapMs": 25.537900000000036,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 26
+        },
+        "wallMs": 2043.3948999999993,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 249335808,
+        "phaseRss": {
+          "check": 223166464,
+          "codegen": 133230592,
+          "map": 134311936
+        },
+        "phases": {
+          "checkMs": 1195.8906,
+          "codegenMs": 814.5221,
+          "mapMs": 25.62180000000012,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 26
+        },
+        "wallMs": 2067.6073000000033,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 249135104,
+        "phaseRss": {
+          "check": 222961664,
+          "codegen": 133021696,
+          "map": 134393856
+        },
+        "phases": {
+          "checkMs": 1187.2413999999999,
+          "codegenMs": 805.2805999999999,
+          "mapMs": 25.594800000000077,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 26
+        },
+        "wallMs": 2049.6823000000004,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 249643008,
+        "phaseRss": {
+          "check": 223449088,
+          "codegen": 132550656,
+          "map": 36409344
+        },
+        "phases": {
+          "checkMs": 1197.1781999999998,
+          "codegenMs": 805.6890000000001,
+          "mapMs": 24.561500000000024,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 26
+        },
+        "wallMs": 2062.8956000000035,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 249049088,
+        "phaseRss": {
+          "check": 222953472,
+          "codegen": 133152768,
+          "map": 38887424
+        },
+        "phases": {
+          "checkMs": 1211.097,
+          "codegenMs": 812.6889,
+          "mapMs": 25.232099999999946,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 26
+        },
+        "wallMs": 2084.4832000000024,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "vue-pure-admin": {
+    "vue-tsc": [
+      {
+        "exitCode": 0,
+        "peakRssBytes": 1495896064,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1495896064
+        },
+        "wallMs": 12499.2289,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 1523367936,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1523367936
+        },
+        "wallMs": 11085.4331,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 1489801216,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1489801216
+        },
+        "wallMs": 11377.363900000004,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 1464979456,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1464979456
+        },
+        "wallMs": 11656.7566,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 1495515136,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1495515136
+        },
+        "wallMs": 11739.802800000005,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "vue-check": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 355368960,
+        "phaseRss": {
+          "check": 329109504,
+          "codegen": 198758400,
+          "map": 155926528
+        },
+        "phases": {
+          "checkMs": 751.6713,
+          "codegenMs": 1234.7819,
+          "mapMs": 385.55330000000004,
+          "regeneratedFiles": 2,
+          "spansParsed": 0,
+          "spansRead": 5,
+          "vueFiles": 255
+        },
+        "wallMs": 2410.1500000000015,
+        "diagnosticsSha256": "02bb5aa6abab76d78be11f38d61e41c457f994a7cc9763da81afcc38b33c202e"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 358019072,
+        "phaseRss": {
+          "check": 331849728,
+          "codegen": 190959616,
+          "map": 158969856
+        },
+        "phases": {
+          "checkMs": 754.8064000000002,
+          "codegenMs": 838.421,
+          "mapMs": 401.4354000000001,
+          "regeneratedFiles": 2,
+          "spansParsed": 0,
+          "spansRead": 5,
+          "vueFiles": 255
+        },
+        "wallMs": 2025.1061000000045,
+        "diagnosticsSha256": "02bb5aa6abab76d78be11f38d61e41c457f994a7cc9763da81afcc38b33c202e"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 358821888,
+        "phaseRss": {
+          "check": 332615680,
+          "codegen": 176914432,
+          "map": 155369472
+        },
+        "phases": {
+          "checkMs": 770.4777999999999,
+          "codegenMs": 833.2119,
+          "mapMs": 382.3883000000001,
+          "regeneratedFiles": 2,
+          "spansParsed": 0,
+          "spansRead": 5,
+          "vueFiles": 255
+        },
+        "wallMs": 2015.9146000000037,
+        "diagnosticsSha256": "02bb5aa6abab76d78be11f38d61e41c457f994a7cc9763da81afcc38b33c202e"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 357847040,
+        "phaseRss": {
+          "check": 331628544,
+          "codegen": 191557632,
+          "map": 157081600
+        },
+        "phases": {
+          "checkMs": 754.2110000000001,
+          "codegenMs": 786.2413,
+          "mapMs": 383.1705000000002,
+          "regeneratedFiles": 2,
+          "spansParsed": 0,
+          "spansRead": 5,
+          "vueFiles": 255
+        },
+        "wallMs": 1952.0504999999976,
+        "diagnosticsSha256": "02bb5aa6abab76d78be11f38d61e41c457f994a7cc9763da81afcc38b33c202e"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 356130816,
+        "phaseRss": {
+          "check": 329900032,
+          "codegen": 198381568,
+          "map": 230494208
+        },
+        "phases": {
+          "checkMs": 726.0125,
+          "codegenMs": 767.4945,
+          "mapMs": 388.74739999999997,
+          "regeneratedFiles": 2,
+          "spansParsed": 0,
+          "spansRead": 5,
+          "vueFiles": 255
+        },
+        "wallMs": 1910.8622000000032,
+        "diagnosticsSha256": "02bb5aa6abab76d78be11f38d61e41c457f994a7cc9763da81afcc38b33c202e"
+      }
+    ],
+    "vue-check (1 thread)": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 319942656,
+        "phaseRss": {
+          "check": 293707776,
+          "codegen": 175292416,
+          "map": 159911936
+        },
+        "phases": {
+          "checkMs": 1193.4087,
+          "codegenMs": 771.5622,
+          "mapMs": 387.12799999999993,
+          "regeneratedFiles": 2,
+          "spansParsed": 0,
+          "spansRead": 5,
+          "vueFiles": 255
+        },
+        "wallMs": 2380.107600000003,
+        "diagnosticsSha256": "02bb5aa6abab76d78be11f38d61e41c457f994a7cc9763da81afcc38b33c202e"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 319799296,
+        "phaseRss": {
+          "check": 293527552,
+          "codegen": 179806208,
+          "map": 158748672
+        },
+        "phases": {
+          "checkMs": 1243.313,
+          "codegenMs": 770.4638,
+          "mapMs": 364.06700000000023,
+          "regeneratedFiles": 2,
+          "spansParsed": 0,
+          "spansRead": 5,
+          "vueFiles": 255
+        },
+        "wallMs": 2405.5976999999984,
+        "diagnosticsSha256": "02bb5aa6abab76d78be11f38d61e41c457f994a7cc9763da81afcc38b33c202e"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 319721472,
+        "phaseRss": {
+          "check": 293433344,
+          "codegen": 176766976,
+          "map": 159780864
+        },
+        "phases": {
+          "checkMs": 1223.9834,
+          "codegenMs": 768.8236,
+          "mapMs": 371.02120000000014,
+          "regeneratedFiles": 2,
+          "spansParsed": 0,
+          "spansRead": 5,
+          "vueFiles": 255
+        },
+        "wallMs": 2391.4622999999992,
+        "diagnosticsSha256": "02bb5aa6abab76d78be11f38d61e41c457f994a7cc9763da81afcc38b33c202e"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 321634304,
+        "phaseRss": {
+          "check": 295350272,
+          "codegen": 175157248,
+          "map": 151756800
+        },
+        "phases": {
+          "checkMs": 1223.9431,
+          "codegenMs": 799.186,
+          "mapMs": 379.3657999999998,
+          "regeneratedFiles": 2,
+          "spansParsed": 0,
+          "spansRead": 5,
+          "vueFiles": 255
+        },
+        "wallMs": 2430.799899999998,
+        "diagnosticsSha256": "02bb5aa6abab76d78be11f38d61e41c457f994a7cc9763da81afcc38b33c202e"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 320036864,
+        "phaseRss": {
+          "check": 293761024,
+          "codegen": 179773440,
+          "map": 159956992
+        },
+        "phases": {
+          "checkMs": 1284.9954,
+          "codegenMs": 795.2929,
+          "mapMs": 383.5625,
+          "regeneratedFiles": 2,
+          "spansParsed": 0,
+          "spansRead": 5,
+          "vueFiles": 255
+        },
+        "wallMs": 2491.4660000000003,
+        "diagnosticsSha256": "02bb5aa6abab76d78be11f38d61e41c457f994a7cc9763da81afcc38b33c202e"
+      }
+    ]
+  },
+  "element-plus": {
+    "vue-tsc": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 1186983936,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1186983936
+        },
+        "wallMs": 15916.340900000001,
+        "diagnosticsSha256": "8c96a188ea944148f9aead3cbc942fab4aed7bed3e516b6b20d811188733099d"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 1065308160,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1065308160
+        },
+        "wallMs": 14513.843100000002,
+        "diagnosticsSha256": "8c96a188ea944148f9aead3cbc942fab4aed7bed3e516b6b20d811188733099d"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 1064710144,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1064710144
+        },
+        "wallMs": 14667.082799999996,
+        "diagnosticsSha256": "8c96a188ea944148f9aead3cbc942fab4aed7bed3e516b6b20d811188733099d"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 1318711296,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1318711296
+        },
+        "wallMs": 14493.416899999997,
+        "diagnosticsSha256": "8c96a188ea944148f9aead3cbc942fab4aed7bed3e516b6b20d811188733099d"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 1072701440,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1072701440
+        },
+        "wallMs": 15157.648299999993,
+        "diagnosticsSha256": "8c96a188ea944148f9aead3cbc942fab4aed7bed3e516b6b20d811188733099d"
+      }
+    ],
+    "vue-check": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 371712000,
+        "phaseRss": {
+          "check": 233250816,
+          "codegen": 345329664,
+          "map": 60801024
+        },
+        "phases": {
+          "checkMs": 1106.1574,
+          "codegenMs": 2737.8043000000002,
+          "mapMs": 85.92419999999993,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 3,
+          "vueFiles": 165
+        },
+        "wallMs": 3968.774900000004,
+        "diagnosticsSha256": "60ed98789cdb2629a31d7b8eaf6efd53bf45d2ef91c9904dc9a7f825f4122534"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 353280000,
+        "phaseRss": {
+          "check": 234328064,
+          "codegen": 326897664,
+          "map": 78118912
+        },
+        "phases": {
+          "checkMs": 1099.8076999999998,
+          "codegenMs": 2141.6014,
+          "mapMs": 83.84720000000016,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 3,
+          "vueFiles": 165
+        },
+        "wallMs": 3353.073199999999,
+        "diagnosticsSha256": "60ed98789cdb2629a31d7b8eaf6efd53bf45d2ef91c9904dc9a7f825f4122534"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 356327424,
+        "phaseRss": {
+          "check": 233721856,
+          "codegen": 329936896,
+          "map": 337862656
+        },
+        "phases": {
+          "checkMs": 1087.0747000000001,
+          "codegenMs": 2127.5212,
+          "mapMs": 81.94799999999987,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 3,
+          "vueFiles": 165
+        },
+        "wallMs": 3324.5348999999987,
+        "diagnosticsSha256": "60ed98789cdb2629a31d7b8eaf6efd53bf45d2ef91c9904dc9a7f825f4122534"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 352964608,
+        "phaseRss": {
+          "check": 233177088,
+          "codegen": 326656000,
+          "map": 152817664
+        },
+        "phases": {
+          "checkMs": 1088.1878000000002,
+          "codegenMs": 2134.6685,
+          "mapMs": 90.00049999999965,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 3,
+          "vueFiles": 165
+        },
+        "wallMs": 3344.301499999987,
+        "diagnosticsSha256": "60ed98789cdb2629a31d7b8eaf6efd53bf45d2ef91c9904dc9a7f825f4122534"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 354979840,
+        "phaseRss": {
+          "check": 235347968,
+          "codegen": 328564736,
+          "map": 63143936
+        },
+        "phases": {
+          "checkMs": 1084.2485000000001,
+          "codegenMs": 2134.3561,
+          "mapMs": 88.80240000000003,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 3,
+          "vueFiles": 165
+        },
+        "wallMs": 3335.368399999992,
+        "diagnosticsSha256": "60ed98789cdb2629a31d7b8eaf6efd53bf45d2ef91c9904dc9a7f825f4122534"
+      }
+    ],
+    "vue-check (1 thread)": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 344236032,
+        "phaseRss": {
+          "check": 210821120,
+          "codegen": 317825024,
+          "map": 327647232
+        },
+        "phases": {
+          "checkMs": 2069.6784,
+          "codegenMs": 2147.2003,
+          "mapMs": 83.6313999999993,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 3,
+          "vueFiles": 165
+        },
+        "wallMs": 4328.681899999996,
+        "diagnosticsSha256": "60ed98789cdb2629a31d7b8eaf6efd53bf45d2ef91c9904dc9a7f825f4122534"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 350879744,
+        "phaseRss": {
+          "check": 217821184,
+          "codegen": 324558848,
+          "map": 63250432
+        },
+        "phases": {
+          "checkMs": 2089.5518000000006,
+          "codegenMs": 2156.9505,
+          "mapMs": 84.65189999999984,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 3,
+          "vueFiles": 165
+        },
+        "wallMs": 4358.909700000004,
+        "diagnosticsSha256": "60ed98789cdb2629a31d7b8eaf6efd53bf45d2ef91c9904dc9a7f825f4122534"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 353513472,
+        "phaseRss": {
+          "check": 211423232,
+          "codegen": 327102464,
+          "map": 336138240
+        },
+        "phases": {
+          "checkMs": 2070.7647,
+          "codegenMs": 2128.0289000000002,
+          "mapMs": 82.02679999999964,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 3,
+          "vueFiles": 165
+        },
+        "wallMs": 4307.777299999987,
+        "diagnosticsSha256": "60ed98789cdb2629a31d7b8eaf6efd53bf45d2ef91c9904dc9a7f825f4122534"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 357060608,
+        "phaseRss": {
+          "check": 211042304,
+          "codegen": 330649600,
+          "map": 292130816
+        },
+        "phases": {
+          "checkMs": 2010.3344000000002,
+          "codegenMs": 2050.8014,
+          "mapMs": 83.75959999999986,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 3,
+          "vueFiles": 165
+        },
+        "wallMs": 4173.721699999995,
+        "diagnosticsSha256": "60ed98789cdb2629a31d7b8eaf6efd53bf45d2ef91c9904dc9a7f825f4122534"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 359141376,
+        "phaseRss": {
+          "check": 215371776,
+          "codegen": 332718080,
+          "map": 298807296
+        },
+        "phases": {
+          "checkMs": 2039.4182999999998,
+          "codegenMs": 2102.2331999999997,
+          "mapMs": 85.88459999999941,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 3,
+          "vueFiles": 165
+        },
+        "wallMs": 4255.888500000001,
+        "diagnosticsSha256": "60ed98789cdb2629a31d7b8eaf6efd53bf45d2ef91c9904dc9a7f825f4122534"
+      }
+    ]
+  },
+  "dozzle": {
+    "vue-tsc": [
+      {
+        "exitCode": 0,
+        "peakRssBytes": 1525772288,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1525772288
+        },
+        "wallMs": 4633.7504,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 1518669824,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1518669824
+        },
+        "wallMs": 4610.0575,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 1575747584,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1575747584
+        },
+        "wallMs": 4553.6350999999995,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 1576382464,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1576382464
+        },
+        "wallMs": 4710.419899999999,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 1575415808,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1575415808
+        },
+        "wallMs": 4573.235100000002,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "vue-check": [
+      {
+        "exitCode": 0,
+        "peakRssBytes": 269430784,
+        "phaseRss": {
+          "check": 244424704,
+          "codegen": 190312448,
+          "map": 215506944
+        },
+        "phases": {
+          "checkMs": 459.9918,
+          "codegenMs": 1048.186,
+          "mapMs": 58.88909999999987,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 5,
+          "vueFiles": 219
+        },
+        "wallMs": 1602.7036999999982,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 269783040,
+        "phaseRss": {
+          "check": 243621888,
+          "codegen": 167178240,
+          "map": 64192512
+        },
+        "phases": {
+          "checkMs": 436.0154,
+          "codegenMs": 681.2633000000001,
+          "mapMs": 54.98349999999982,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 5,
+          "vueFiles": 219
+        },
+        "wallMs": 1197.6589999999997,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 270741504,
+        "phaseRss": {
+          "check": 244572160,
+          "codegen": 169738240,
+          "map": 119435264
+        },
+        "phases": {
+          "checkMs": 443.7902999999999,
+          "codegenMs": 665.7425,
+          "mapMs": 51.62439999999992,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 5,
+          "vueFiles": 219
+        },
+        "wallMs": 1186.1142,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 269168640,
+        "phaseRss": {
+          "check": 242991104,
+          "codegen": 166260736,
+          "map": 67530752
+        },
+        "phases": {
+          "checkMs": 425.00930000000005,
+          "codegenMs": 670.0401,
+          "mapMs": 57.05619999999999,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 5,
+          "vueFiles": 219
+        },
+        "wallMs": 1178.9673000000003,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 268873728,
+        "phaseRss": {
+          "check": 242696192,
+          "codegen": 169037824,
+          "map": 79683584
+        },
+        "phases": {
+          "checkMs": 429.9447999999999,
+          "codegenMs": 674.9739999999999,
+          "mapMs": 58.36209999999983,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 5,
+          "vueFiles": 219
+        },
+        "wallMs": 1188.0285000000003,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "vue-check (1 thread)": [
+      {
+        "exitCode": 0,
+        "peakRssBytes": 245628928,
+        "phaseRss": {
+          "check": 219451392,
+          "codegen": 171323392,
+          "map": 61181952
+        },
+        "phases": {
+          "checkMs": 878.2388,
+          "codegenMs": 674.616,
+          "mapMs": 53.19489999999996,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 5,
+          "vueFiles": 219
+        },
+        "wallMs": 1632.7731000000022,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 244875264,
+        "phaseRss": {
+          "check": 218681344,
+          "codegen": 168304640,
+          "map": 178720768
+        },
+        "phases": {
+          "checkMs": 872.9733999999999,
+          "codegenMs": 666.9366,
+          "mapMs": 93.86800000000017,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 5,
+          "vueFiles": 219
+        },
+        "wallMs": 1662.3667999999998,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 244764672,
+        "phaseRss": {
+          "check": 218566656,
+          "codegen": 168361984,
+          "map": 60268544
+        },
+        "phases": {
+          "checkMs": 875.5447999999999,
+          "codegenMs": 692.1097,
+          "mapMs": 65.11700000000019,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 5,
+          "vueFiles": 219
+        },
+        "wallMs": 1659.7619999999988,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 245751808,
+        "phaseRss": {
+          "check": 219566080,
+          "codegen": 172392448,
+          "map": 64831488
+        },
+        "phases": {
+          "checkMs": 905.4164,
+          "codegenMs": 685.8799,
+          "mapMs": 58.06970000000001,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 5,
+          "vueFiles": 219
+        },
+        "wallMs": 1675.5622000000003,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 246169600,
+        "phaseRss": {
+          "check": 219979776,
+          "codegen": 173756416,
+          "map": 61677568
+        },
+        "phases": {
+          "checkMs": 912.8609999999999,
+          "codegenMs": 677.8998,
+          "mapMs": 55.1268,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 5,
+          "vueFiles": 219
+        },
+        "wallMs": 1671.719299999997,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "vueuse": {
+    "vue-tsc": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 718848000,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 718848000
+        },
+        "wallMs": 5131.781599999999,
+        "diagnosticsSha256": "f3979504daac56262b2e7a0f58ff9bcbe04c7efc2f54cfd5aafdf9ae48ce1924"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 734285824,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 734285824
+        },
+        "wallMs": 6169.687500000001,
+        "diagnosticsSha256": "f3979504daac56262b2e7a0f58ff9bcbe04c7efc2f54cfd5aafdf9ae48ce1924"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 733859840,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 733859840
+        },
+        "wallMs": 5964.017599999997,
+        "diagnosticsSha256": "f3979504daac56262b2e7a0f58ff9bcbe04c7efc2f54cfd5aafdf9ae48ce1924"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 736722944,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 736722944
+        },
+        "wallMs": 5585.966800000002,
+        "diagnosticsSha256": "f3979504daac56262b2e7a0f58ff9bcbe04c7efc2f54cfd5aafdf9ae48ce1924"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 730812416,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 730812416
+        },
+        "wallMs": 5740.213899999999,
+        "diagnosticsSha256": "f3979504daac56262b2e7a0f58ff9bcbe04c7efc2f54cfd5aafdf9ae48ce1924"
+      }
+    ],
+    "vue-check": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 233660416,
+        "phaseRss": {
+          "check": 207396864,
+          "codegen": 175489024,
+          "map": 37679104
+        },
+        "phases": {
+          "checkMs": 323.7886000000001,
+          "codegenMs": 1691.2177,
+          "mapMs": 2.7132000000001426,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 214
+        },
+        "wallMs": 2056.3248999999996,
+        "diagnosticsSha256": "f3979504daac56262b2e7a0f58ff9bcbe04c7efc2f54cfd5aafdf9ae48ce1924"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 228831232,
+        "phaseRss": {
+          "check": 202641408,
+          "codegen": 147730432,
+          "map": 127389696
+        },
+        "phases": {
+          "checkMs": 315.1055000000001,
+          "codegenMs": 1247.4671,
+          "mapMs": 2.701799999999821,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 214
+        },
+        "wallMs": 1594.3940999999977,
+        "diagnosticsSha256": "f3979504daac56262b2e7a0f58ff9bcbe04c7efc2f54cfd5aafdf9ae48ce1924"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 224997376,
+        "phaseRss": {
+          "check": 198774784,
+          "codegen": 147550208,
+          "map": 52199424
+        },
+        "phases": {
+          "checkMs": 303.03739999999993,
+          "codegenMs": 1165.6118000000001,
+          "mapMs": 2.5991999999998825,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 214
+        },
+        "wallMs": 1500.0697,
+        "diagnosticsSha256": "f3979504daac56262b2e7a0f58ff9bcbe04c7efc2f54cfd5aafdf9ae48ce1924"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 232189952,
+        "phaseRss": {
+          "check": 205955072,
+          "codegen": 145633280,
+          "map": 37171200
+        },
+        "phases": {
+          "checkMs": 318.91280000000006,
+          "codegenMs": 1169.7602,
+          "mapMs": 2.1884999999999764,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 214
+        },
+        "wallMs": 1519.318800000001,
+        "diagnosticsSha256": "f3979504daac56262b2e7a0f58ff9bcbe04c7efc2f54cfd5aafdf9ae48ce1924"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 230957056,
+        "phaseRss": {
+          "check": 204726272,
+          "codegen": 143843328,
+          "map": 37384192
+        },
+        "phases": {
+          "checkMs": 311.9680999999998,
+          "codegenMs": 1179.5665,
+          "mapMs": 2.336999999999989,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 214
+        },
+        "wallMs": 1523.2357000000047,
+        "diagnosticsSha256": "f3979504daac56262b2e7a0f58ff9bcbe04c7efc2f54cfd5aafdf9ae48ce1924"
+      }
+    ],
+    "vue-check (1 thread)": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 194846720,
+        "phaseRss": {
+          "check": 168599552,
+          "codegen": 143888384,
+          "map": 88559616
+        },
+        "phases": {
+          "checkMs": 591.5858000000001,
+          "codegenMs": 1186.8757,
+          "mapMs": 2.3519999999998618,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 214
+        },
+        "wallMs": 1808.7551999999996,
+        "diagnosticsSha256": "f3979504daac56262b2e7a0f58ff9bcbe04c7efc2f54cfd5aafdf9ae48ce1924"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 193949696,
+        "phaseRss": {
+          "check": 167702528,
+          "codegen": 143458304,
+          "map": 62746624
+        },
+        "phases": {
+          "checkMs": 598.5782999999999,
+          "codegenMs": 1385.4613,
+          "mapMs": 2.388400000000047,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 214
+        },
+        "wallMs": 2015.6002999999982,
+        "diagnosticsSha256": "f3979504daac56262b2e7a0f58ff9bcbe04c7efc2f54cfd5aafdf9ae48ce1924"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 196141056,
+        "phaseRss": {
+          "check": 169897984,
+          "codegen": 144756736,
+          "map": 37851136
+        },
+        "phases": {
+          "checkMs": 592.8419999999999,
+          "codegenMs": 1177.8848,
+          "mapMs": 3.115000000000009,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 214
+        },
+        "wallMs": 1801.2194000000018,
+        "diagnosticsSha256": "f3979504daac56262b2e7a0f58ff9bcbe04c7efc2f54cfd5aafdf9ae48ce1924"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 194547712,
+        "phaseRss": {
+          "check": 168300544,
+          "codegen": 143982592,
+          "map": 51953664
+        },
+        "phases": {
+          "checkMs": 594.6428999999998,
+          "codegenMs": 1173.8866,
+          "mapMs": 2.2329999999999472,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 214
+        },
+        "wallMs": 1798.4838000000018,
+        "diagnosticsSha256": "f3979504daac56262b2e7a0f58ff9bcbe04c7efc2f54cfd5aafdf9ae48ce1924"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 194568192,
+        "phaseRss": {
+          "check": 168304640,
+          "codegen": 143380480,
+          "map": 39231488
+        },
+        "phases": {
+          "checkMs": 599.4576999999999,
+          "codegenMs": 1168.768,
+          "mapMs": 2.4845000000000255,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 0,
+          "vueFiles": 214
+        },
+        "wallMs": 1800.0702999999994,
+        "diagnosticsSha256": "f3979504daac56262b2e7a0f58ff9bcbe04c7efc2f54cfd5aafdf9ae48ce1924"
+      }
+    ]
+  },
+  "vikunja": {
+    "vue-tsc": [
+      {
+        "exitCode": 0,
+        "peakRssBytes": 1415221248,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1415221248
+        },
+        "wallMs": 19315.6564,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 1421926400,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1421926400
+        },
+        "wallMs": 18206.175499999998,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 1461194752,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1461194752
+        },
+        "wallMs": 18350.767999999996,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 1464012800,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1464012800
+        },
+        "wallMs": 18329.538900000007,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 1378836480,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1378836480
+        },
+        "wallMs": 19654.655499999993,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "vue-check": [
+      {
+        "exitCode": 0,
+        "peakRssBytes": 383361024,
+        "phaseRss": {
+          "check": 357302272,
+          "codegen": 194543616,
+          "map": 68571136
+        },
+        "phases": {
+          "checkMs": 2906.7975,
+          "codegenMs": 1930.3306,
+          "mapMs": 97.11380000000008,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 1,
+          "vueFiles": 249
+        },
+        "wallMs": 4985.531100000007,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 385179648,
+        "phaseRss": {
+          "check": 359043072,
+          "codegen": 173662208,
+          "map": 71909376
+        },
+        "phases": {
+          "checkMs": 2899.9817000000003,
+          "codegenMs": 1408.4404,
+          "mapMs": 111.90680000000066,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 1,
+          "vueFiles": 249
+        },
+        "wallMs": 4452.058499999999,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 383148032,
+        "phaseRss": {
+          "check": 356986880,
+          "codegen": 195481600,
+          "map": 210845696
+        },
+        "phases": {
+          "checkMs": 2846.5092,
+          "codegenMs": 1401.6417,
+          "mapMs": 98.01459999999952,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 1,
+          "vueFiles": 249
+        },
+        "wallMs": 4380.303599999999,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 388775936,
+        "phaseRss": {
+          "check": 362602496,
+          "codegen": 174170112,
+          "map": 69013504
+        },
+        "phases": {
+          "checkMs": 2938.2599,
+          "codegenMs": 1382.8908999999999,
+          "mapMs": 99.83020000000033,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 1,
+          "vueFiles": 249
+        },
+        "wallMs": 4454.329500000007,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 383455232,
+        "phaseRss": {
+          "check": 357294080,
+          "codegen": 174833664,
+          "map": 68849664
+        },
+        "phases": {
+          "checkMs": 2852.1563000000006,
+          "codegenMs": 1372.0621,
+          "mapMs": 97.6210000000001,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 1,
+          "vueFiles": 249
+        },
+        "wallMs": 4355.602700000003,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "vue-check (1 thread)": [
+      {
+        "exitCode": 0,
+        "peakRssBytes": 364265472,
+        "phaseRss": {
+          "check": 338100224,
+          "codegen": 174153728,
+          "map": 70950912
+        },
+        "phases": {
+          "checkMs": 5326.800300000001,
+          "codegenMs": 1403.3035,
+          "mapMs": 107.57250000000022,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 1,
+          "vueFiles": 249
+        },
+        "wallMs": 6870.468399999998,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 362745856,
+        "phaseRss": {
+          "check": 336588800,
+          "codegen": 175132672,
+          "map": 70569984
+        },
+        "phases": {
+          "checkMs": 5334.0291,
+          "codegenMs": 1393.7,
+          "mapMs": 100.86789999999928,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 1,
+          "vueFiles": 249
+        },
+        "wallMs": 6860.975600000005,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 363139072,
+        "phaseRss": {
+          "check": 337051648,
+          "codegen": 173449216,
+          "map": 72736768
+        },
+        "phases": {
+          "checkMs": 5375.9606,
+          "codegenMs": 1374.315,
+          "mapMs": 106.24099999999999,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 1,
+          "vueFiles": 249
+        },
+        "wallMs": 6890.882300000012,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 363974656,
+        "phaseRss": {
+          "check": 337997824,
+          "codegen": 174080000,
+          "map": 133779456
+        },
+        "phases": {
+          "checkMs": 5313.4601,
+          "codegenMs": 1393.9805000000001,
+          "mapMs": 101.6271999999999,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 1,
+          "vueFiles": 249
+        },
+        "wallMs": 6841.367799999978,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 365187072,
+        "phaseRss": {
+          "check": 339369984,
+          "codegen": 195653632,
+          "map": 151687168
+        },
+        "phases": {
+          "checkMs": 5304.9357,
+          "codegenMs": 1402.2163,
+          "mapMs": 107.70920000000024,
+          "regeneratedFiles": 0,
+          "spansParsed": 0,
+          "spansRead": 1,
+          "vueFiles": 249
+        },
+        "wallMs": 6846.8217,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "reka-ui": {
+    "vue-tsc": [
+      {
+        "exitCode": 0,
+        "peakRssBytes": 1117618176,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1117618176
+        },
+        "wallMs": 13477.1813,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 659767296,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 659767296
+        },
+        "wallMs": 4867.971599999999,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 653950976,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 653950976
+        },
+        "wallMs": 5061.224399999999,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 650129408,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 650129408
+        },
+        "wallMs": 4971.466199999999,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exitCode": 0,
+        "peakRssBytes": 661843968,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 661843968
+        },
+        "wallMs": 4895.317300000002,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "vue-check": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 243634176,
+        "phaseRss": {
+          "check": 217530368,
+          "codegen": 179146752,
+          "map": 143933440
+        },
+        "phases": {
+          "checkMs": 1514.9945,
+          "codegenMs": 1690.9557,
+          "mapMs": 635.2505999999998,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 10,
+          "vueFiles": 470
+        },
+        "wallMs": 3889.1196000000054,
+        "diagnosticsSha256": "64bda1e2c33744b95a89edeeae4923c70ac683f0afffd18e880193689ed30580"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 245334016,
+        "phaseRss": {
+          "check": 219246592,
+          "codegen": 154730496,
+          "map": 142995456
+        },
+        "phases": {
+          "checkMs": 1602.1891,
+          "codegenMs": 1172.5171,
+          "mapMs": 625.5074,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 10,
+          "vueFiles": 470
+        },
+        "wallMs": 3437.112500000003,
+        "diagnosticsSha256": "64bda1e2c33744b95a89edeeae4923c70ac683f0afffd18e880193689ed30580"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 244002816,
+        "phaseRss": {
+          "check": 217874432,
+          "codegen": 160739328,
+          "map": 153899008
+        },
+        "phases": {
+          "checkMs": 1488.8559,
+          "codegenMs": 1162.7656,
+          "mapMs": 620.4222,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 10,
+          "vueFiles": 470
+        },
+        "wallMs": 3307.964700000004,
+        "diagnosticsSha256": "64bda1e2c33744b95a89edeeae4923c70ac683f0afffd18e880193689ed30580"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 245313536,
+        "phaseRss": {
+          "check": 219271168,
+          "codegen": 155332608,
+          "map": 150634496
+        },
+        "phases": {
+          "checkMs": 1466.204,
+          "codegenMs": 1178.7602000000002,
+          "mapMs": 628.2356,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 10,
+          "vueFiles": 470
+        },
+        "wallMs": 3316.1868999999933,
+        "diagnosticsSha256": "64bda1e2c33744b95a89edeeae4923c70ac683f0afffd18e880193689ed30580"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 245616640,
+        "phaseRss": {
+          "check": 219447296,
+          "codegen": 156291072,
+          "map": 145514496
+        },
+        "phases": {
+          "checkMs": 1513.0578,
+          "codegenMs": 1156.3720999999998,
+          "mapMs": 626.3445000000002,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 10,
+          "vueFiles": 470
+        },
+        "wallMs": 3331.7137000000002,
+        "diagnosticsSha256": "64bda1e2c33744b95a89edeeae4923c70ac683f0afffd18e880193689ed30580"
+      }
+    ],
+    "vue-check (1 thread)": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 218169344,
+        "phaseRss": {
+          "check": 191950848,
+          "codegen": 155189248,
+          "map": 146436096
+        },
+        "phases": {
+          "checkMs": 2292.0361999999996,
+          "codegenMs": 1174.4642,
+          "mapMs": 629.2777000000001,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 10,
+          "vueFiles": 470
+        },
+        "wallMs": 4132.523800000003,
+        "diagnosticsSha256": "64bda1e2c33744b95a89edeeae4923c70ac683f0afffd18e880193689ed30580"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 219271168,
+        "phaseRss": {
+          "check": 193040384,
+          "codegen": 156119040,
+          "map": 146059264
+        },
+        "phases": {
+          "checkMs": 2300.9364,
+          "codegenMs": 1209.8342,
+          "mapMs": 634.5076999999997,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 10,
+          "vueFiles": 470
+        },
+        "wallMs": 4187.480899999995,
+        "diagnosticsSha256": "64bda1e2c33744b95a89edeeae4923c70ac683f0afffd18e880193689ed30580"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 217124864,
+        "phaseRss": {
+          "check": 190881792,
+          "codegen": 153866240,
+          "map": 144429056
+        },
+        "phases": {
+          "checkMs": 2282.5597,
+          "codegenMs": 1183.5953000000002,
+          "mapMs": 630.4813000000004,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 10,
+          "vueFiles": 470
+        },
+        "wallMs": 4133.825200000007,
+        "diagnosticsSha256": "64bda1e2c33744b95a89edeeae4923c70ac683f0afffd18e880193689ed30580"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 216973312,
+        "phaseRss": {
+          "check": 190746624,
+          "codegen": 154841088,
+          "map": 144662528
+        },
+        "phases": {
+          "checkMs": 2284.8581,
+          "codegenMs": 1179.7533999999998,
+          "mapMs": 645.9767000000002,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 10,
+          "vueFiles": 470
+        },
+        "wallMs": 4147.6422999999995,
+        "diagnosticsSha256": "64bda1e2c33744b95a89edeeae4923c70ac683f0afffd18e880193689ed30580"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 217272320,
+        "phaseRss": {
+          "check": 191049728,
+          "codegen": 155770880,
+          "map": 169021440
+        },
+        "phases": {
+          "checkMs": 2271.6794,
+          "codegenMs": 1150.3040999999998,
+          "mapMs": 625.5244000000002,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 10,
+          "vueFiles": 470
+        },
+        "wallMs": 4084.135599999994,
+        "diagnosticsSha256": "64bda1e2c33744b95a89edeeae4923c70ac683f0afffd18e880193689ed30580"
+      }
+    ]
+  },
+  "vue-devtools": {
+    "vue-tsc": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 408387584,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 408387584
+        },
+        "wallMs": 3323.1052,
+        "diagnosticsSha256": "0d8722b3074dd40a0a3da2946a1a3d6e654fe14b69105cd19fe90ccdbe905d9c"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 413450240,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 413450240
+        },
+        "wallMs": 2807.6722999999997,
+        "diagnosticsSha256": "0d8722b3074dd40a0a3da2946a1a3d6e654fe14b69105cd19fe90ccdbe905d9c"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 412180480,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 412180480
+        },
+        "wallMs": 2812.5882999999994,
+        "diagnosticsSha256": "0d8722b3074dd40a0a3da2946a1a3d6e654fe14b69105cd19fe90ccdbe905d9c"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 412454912,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 412454912
+        },
+        "wallMs": 2806.3963999999996,
+        "diagnosticsSha256": "0d8722b3074dd40a0a3da2946a1a3d6e654fe14b69105cd19fe90ccdbe905d9c"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 412561408,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 412561408
+        },
+        "wallMs": 2815.4781999999996,
+        "diagnosticsSha256": "0d8722b3074dd40a0a3da2946a1a3d6e654fe14b69105cd19fe90ccdbe905d9c"
+      }
+    ],
+    "vue-check": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 203509760,
+        "phaseRss": {
+          "check": 107585536,
+          "codegen": 178520064,
+          "map": 115814400
+        },
+        "phases": {
+          "checkMs": 155.34420000000011,
+          "codegenMs": 923.5832,
+          "mapMs": 237.54039999999986,
+          "regeneratedFiles": 0,
+          "spansParsed": 5,
+          "spansRead": 50,
+          "vueFiles": 31
+        },
+        "wallMs": 1353.9225999999999,
+        "diagnosticsSha256": "d85886db2a413f977b59999e468bb66dac926b9966c8d4e33b14e43a367ce367"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 156307456,
+        "phaseRss": {
+          "check": 105091072,
+          "codegen": 127578112,
+          "map": 97480704
+        },
+        "phases": {
+          "checkMs": 153.56489999999997,
+          "codegenMs": 523.796,
+          "mapMs": 240.24029999999993,
+          "regeneratedFiles": 0,
+          "spansParsed": 5,
+          "spansRead": 50,
+          "vueFiles": 31
+        },
+        "wallMs": 945.7481999999982,
+        "diagnosticsSha256": "d85886db2a413f977b59999e468bb66dac926b9966c8d4e33b14e43a367ce367"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 153858048,
+        "phaseRss": {
+          "check": 105000960,
+          "codegen": 125640704,
+          "map": 100184064
+        },
+        "phases": {
+          "checkMs": 137.37929999999994,
+          "codegenMs": 519.7628000000001,
+          "mapMs": 233.7813,
+          "regeneratedFiles": 0,
+          "spansParsed": 5,
+          "spansRead": 50,
+          "vueFiles": 31
+        },
+        "wallMs": 918.8891000000003,
+        "diagnosticsSha256": "d85886db2a413f977b59999e468bb66dac926b9966c8d4e33b14e43a367ce367"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 152932352,
+        "phaseRss": {
+          "check": 108945408,
+          "codegen": 122609664,
+          "map": 97230848
+        },
+        "phases": {
+          "checkMs": 140.75200000000007,
+          "codegenMs": 546.06,
+          "mapMs": 236.38780000000008,
+          "regeneratedFiles": 0,
+          "spansParsed": 5,
+          "spansRead": 50,
+          "vueFiles": 31
+        },
+        "wallMs": 950.6457000000009,
+        "diagnosticsSha256": "d85886db2a413f977b59999e468bb66dac926b9966c8d4e33b14e43a367ce367"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 156811264,
+        "phaseRss": {
+          "check": 107106304,
+          "codegen": 125222912,
+          "map": 152358912
+        },
+        "phases": {
+          "checkMs": 138.39239999999995,
+          "codegenMs": 518.8392,
+          "mapMs": 240.72929999999997,
+          "regeneratedFiles": 0,
+          "spansParsed": 5,
+          "spansRead": 50,
+          "vueFiles": 31
+        },
+        "wallMs": 926.1055000000015,
+        "diagnosticsSha256": "d85886db2a413f977b59999e468bb66dac926b9966c8d4e33b14e43a367ce367"
+      }
+    ],
+    "vue-check (1 thread)": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 158330880,
+        "phaseRss": {
+          "check": 86724608,
+          "codegen": 123461632,
+          "map": 150478848
+        },
+        "phases": {
+          "checkMs": 253.47619999999995,
+          "codegenMs": 519.34,
+          "mapMs": 236.84090000000003,
+          "regeneratedFiles": 0,
+          "spansParsed": 5,
+          "spansRead": 50,
+          "vueFiles": 31
+        },
+        "wallMs": 1039.214899999999,
+        "diagnosticsSha256": "d85886db2a413f977b59999e468bb66dac926b9966c8d4e33b14e43a367ce367"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 157249536,
+        "phaseRss": {
+          "check": 87302144,
+          "codegen": 124096512,
+          "map": 100216832
+        },
+        "phases": {
+          "checkMs": 257.14300000000003,
+          "codegenMs": 510.60519999999997,
+          "mapMs": 234.08450000000005,
+          "regeneratedFiles": 0,
+          "spansParsed": 5,
+          "spansRead": 50,
+          "vueFiles": 31
+        },
+        "wallMs": 1030.2029999999977,
+        "diagnosticsSha256": "d85886db2a413f977b59999e468bb66dac926b9966c8d4e33b14e43a367ce367"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 152178688,
+        "phaseRss": {
+          "check": 87425024,
+          "codegen": 123928576,
+          "map": 101572608
+        },
+        "phases": {
+          "checkMs": 262.09719999999993,
+          "codegenMs": 522.3655,
+          "mapMs": 232.93220000000008,
+          "regeneratedFiles": 0,
+          "spansParsed": 5,
+          "spansRead": 50,
+          "vueFiles": 31
+        },
+        "wallMs": 1044.6733999999997,
+        "diagnosticsSha256": "d85886db2a413f977b59999e468bb66dac926b9966c8d4e33b14e43a367ce367"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 153739264,
+        "phaseRss": {
+          "check": 87420928,
+          "codegen": 121905152,
+          "map": 130052096
+        },
+        "phases": {
+          "checkMs": 257.928,
+          "codegenMs": 516.9618,
+          "mapMs": 242.52020000000005,
+          "regeneratedFiles": 0,
+          "spansParsed": 5,
+          "spansRead": 50,
+          "vueFiles": 31
+        },
+        "wallMs": 1045.0845999999983,
+        "diagnosticsSha256": "d85886db2a413f977b59999e468bb66dac926b9966c8d4e33b14e43a367ce367"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 152481792,
+        "phaseRss": {
+          "check": 87179264,
+          "codegen": 120033280,
+          "map": 97714176
+        },
+        "phases": {
+          "checkMs": 260.3315,
+          "codegenMs": 514.7706000000001,
+          "mapMs": 259.41820000000007,
+          "regeneratedFiles": 0,
+          "spansParsed": 5,
+          "spansRead": 50,
+          "vueFiles": 31
+        },
+        "wallMs": 1062.6928999999982,
+        "diagnosticsSha256": "d85886db2a413f977b59999e468bb66dac926b9966c8d4e33b14e43a367ce367"
+      }
+    ]
+  },
+  "1panel": {
+    "vue-tsc": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 2703745024,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 2703745024
+        },
+        "wallMs": 26267.6928,
+        "diagnosticsSha256": "630c2cd8ac0eb8b6736289bc510f31661672bed05523a91d6f24fb46c5f16e7f"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 2862129152,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 2862129152
+        },
+        "wallMs": 21190.5383,
+        "diagnosticsSha256": "630c2cd8ac0eb8b6736289bc510f31661672bed05523a91d6f24fb46c5f16e7f"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 2653069312,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 2653069312
+        },
+        "wallMs": 22128.369699999996,
+        "diagnosticsSha256": "630c2cd8ac0eb8b6736289bc510f31661672bed05523a91d6f24fb46c5f16e7f"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 2891489280,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 2891489280
+        },
+        "wallMs": 20723.2485,
+        "diagnosticsSha256": "630c2cd8ac0eb8b6736289bc510f31661672bed05523a91d6f24fb46c5f16e7f"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 2788278272,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 2788278272
+        },
+        "wallMs": 21508.160699999993,
+        "diagnosticsSha256": "630c2cd8ac0eb8b6736289bc510f31661672bed05523a91d6f24fb46c5f16e7f"
+      }
+    ],
+    "vue-check": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 573640704,
+        "phaseRss": {
+          "check": 426864640,
+          "codegen": 547213312,
+          "map": 472309760
+        },
+        "phases": {
+          "checkMs": 1045.0668,
+          "codegenMs": 2093.5424,
+          "mapMs": 726.6243,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 274,
+          "vueFiles": 623
+        },
+        "wallMs": 3923.424199999994,
+        "diagnosticsSha256": "a869df76ea61fa99bb44af6dcfd7a0d9ddca103f1fe1b28128666701cef8ba12"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 553484288,
+        "phaseRss": {
+          "check": 425209856,
+          "codegen": 527130624,
+          "map": 414564352
+        },
+        "phases": {
+          "checkMs": 1019.876,
+          "codegenMs": 1676.4928,
+          "mapMs": 773.1867000000002,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 274,
+          "vueFiles": 623
+        },
+        "wallMs": 3513.7460999999894,
+        "diagnosticsSha256": "a869df76ea61fa99bb44af6dcfd7a0d9ddca103f1fe1b28128666701cef8ba12"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 578052096,
+        "phaseRss": {
+          "check": 427962368,
+          "codegen": 551710720,
+          "map": 422252544
+        },
+        "phases": {
+          "checkMs": 1049.1992,
+          "codegenMs": 1700.576,
+          "mapMs": 737.0221999999999,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 274,
+          "vueFiles": 623
+        },
+        "wallMs": 3531.160600000003,
+        "diagnosticsSha256": "a869df76ea61fa99bb44af6dcfd7a0d9ddca103f1fe1b28128666701cef8ba12"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 557453312,
+        "phaseRss": {
+          "check": 424509440,
+          "codegen": 531189760,
+          "map": 420757504
+        },
+        "phases": {
+          "checkMs": 1017.8237000000001,
+          "codegenMs": 1663.1220999999998,
+          "mapMs": 747.7019999999998,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 274,
+          "vueFiles": 623
+        },
+        "wallMs": 3474.3102999999974,
+        "diagnosticsSha256": "a869df76ea61fa99bb44af6dcfd7a0d9ddca103f1fe1b28128666701cef8ba12"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 553811968,
+        "phaseRss": {
+          "check": 426057728,
+          "codegen": 527577088,
+          "map": 431738880
+        },
+        "phases": {
+          "checkMs": 998.5098,
+          "codegenMs": 1702.496,
+          "mapMs": 715.3847000000001,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 274,
+          "vueFiles": 623
+        },
+        "wallMs": 3460.7831000000006,
+        "diagnosticsSha256": "a869df76ea61fa99bb44af6dcfd7a0d9ddca103f1fe1b28128666701cef8ba12"
+      }
+    ],
+    "vue-check (1 thread)": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 524894208,
+        "phaseRss": {
+          "check": 406671360,
+          "codegen": 498610176,
+          "map": 524894208
+        },
+        "phases": {
+          "checkMs": 2114.1070999999997,
+          "codegenMs": 1645.8991999999998,
+          "mapMs": 733.1051000000002,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 274,
+          "vueFiles": 623
+        },
+        "wallMs": 4536.744000000006,
+        "diagnosticsSha256": "a869df76ea61fa99bb44af6dcfd7a0d9ddca103f1fe1b28128666701cef8ba12"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 553197568,
+        "phaseRss": {
+          "check": 404291584,
+          "codegen": 527409152,
+          "map": 421539840
+        },
+        "phases": {
+          "checkMs": 2151.2857999999997,
+          "codegenMs": 1660.6668,
+          "mapMs": 716.8764000000001,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 274,
+          "vueFiles": 623
+        },
+        "wallMs": 4572.0288,
+        "diagnosticsSha256": "a869df76ea61fa99bb44af6dcfd7a0d9ddca103f1fe1b28128666701cef8ba12"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 535498752,
+        "phaseRss": {
+          "check": 400916480,
+          "codegen": 509771776,
+          "map": 474783744
+        },
+        "phases": {
+          "checkMs": 2165.9294,
+          "codegenMs": 1696.5074,
+          "mapMs": 733.1648999999998,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 274,
+          "vueFiles": 623
+        },
+        "wallMs": 4641.270699999994,
+        "diagnosticsSha256": "a869df76ea61fa99bb44af6dcfd7a0d9ddca103f1fe1b28128666701cef8ba12"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 545710080,
+        "phaseRss": {
+          "check": 402489344,
+          "codegen": 519647232,
+          "map": 442695680
+        },
+        "phases": {
+          "checkMs": 2188.9975,
+          "codegenMs": 1697.5768,
+          "mapMs": 769.6504,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 274,
+          "vueFiles": 623
+        },
+        "wallMs": 4701.197899999999,
+        "diagnosticsSha256": "a869df76ea61fa99bb44af6dcfd7a0d9ddca103f1fe1b28128666701cef8ba12"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 554348544,
+        "phaseRss": {
+          "check": 404520960,
+          "codegen": 528297984,
+          "map": 417398784
+        },
+        "phases": {
+          "checkMs": 2308.7463,
+          "codegenMs": 1745.9615999999999,
+          "mapMs": 762.8813,
+          "regeneratedFiles": 1,
+          "spansParsed": 0,
+          "spansRead": 274,
+          "vueFiles": 623
+        },
+        "wallMs": 4864.356900000013,
+        "diagnosticsSha256": "a869df76ea61fa99bb44af6dcfd7a0d9ddca103f1fe1b28128666701cef8ba12"
+      }
+    ]
+  },
+  "misskey": {
+    "vue-tsc": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 2350260224,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 2350260224
+        },
+        "wallMs": 20545.873900000002,
+        "diagnosticsSha256": "4c674c83808a876d363e70de4a31abcf099d3aa777ff188d0a5e3a748a66735d"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 2239447040,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 2239447040
+        },
+        "wallMs": 20217.668799999996,
+        "diagnosticsSha256": "4c674c83808a876d363e70de4a31abcf099d3aa777ff188d0a5e3a748a66735d"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 2286108672,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 2286108672
+        },
+        "wallMs": 20658.603800000004,
+        "diagnosticsSha256": "4c674c83808a876d363e70de4a31abcf099d3aa777ff188d0a5e3a748a66735d"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 2276835328,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 2276835328
+        },
+        "wallMs": 20222.673300000002,
+        "diagnosticsSha256": "4c674c83808a876d363e70de4a31abcf099d3aa777ff188d0a5e3a748a66735d"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 2301079552,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 2301079552
+        },
+        "wallMs": 20641.887100000007,
+        "diagnosticsSha256": "4c674c83808a876d363e70de4a31abcf099d3aa777ff188d0a5e3a748a66735d"
+      }
+    ],
+    "vue-check": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 691453952,
+        "phaseRss": {
+          "check": 665075712,
+          "codegen": 307224576,
+          "map": 285585408
+        },
+        "phases": {
+          "checkMs": 3560.0069000000003,
+          "codegenMs": 1534.9189,
+          "mapMs": 742.7535000000007,
+          "regeneratedFiles": 1,
+          "spansParsed": 2,
+          "spansRead": 610,
+          "vueFiles": 592
+        },
+        "wallMs": 5890.579899999997,
+        "diagnosticsSha256": "1d11dc1cd7cbd90a5fd261250fde91a6fe7f5bb306806f72a27c67833406a2f4"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 677466112,
+        "phaseRss": {
+          "check": 651264000,
+          "codegen": 301613056,
+          "map": 298278912
+        },
+        "phases": {
+          "checkMs": 3682.3145,
+          "codegenMs": 1186.7603000000001,
+          "mapMs": 674.3868999999995,
+          "regeneratedFiles": 1,
+          "spansParsed": 2,
+          "spansRead": 610,
+          "vueFiles": 592
+        },
+        "wallMs": 5584.8891999999905,
+        "diagnosticsSha256": "1d11dc1cd7cbd90a5fd261250fde91a6fe7f5bb306806f72a27c67833406a2f4"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 681742336,
+        "phaseRss": {
+          "check": 655515648,
+          "codegen": 296988672,
+          "map": 297488384
+        },
+        "phases": {
+          "checkMs": 3487.2201000000005,
+          "codegenMs": 1127.36,
+          "mapMs": 659.1215000000002,
+          "regeneratedFiles": 1,
+          "spansParsed": 2,
+          "spansRead": 610,
+          "vueFiles": 592
+        },
+        "wallMs": 5313.375700000004,
+        "diagnosticsSha256": "1d11dc1cd7cbd90a5fd261250fde91a6fe7f5bb306806f72a27c67833406a2f4"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 679411712,
+        "phaseRss": {
+          "check": 653180928,
+          "codegen": 283762688,
+          "map": 291205120
+        },
+        "phases": {
+          "checkMs": 3523.1756,
+          "codegenMs": 1116.4862,
+          "mapMs": 655.8989999999994,
+          "regeneratedFiles": 1,
+          "spansParsed": 2,
+          "spansRead": 610,
+          "vueFiles": 592
+        },
+        "wallMs": 5334.849000000002,
+        "diagnosticsSha256": "1d11dc1cd7cbd90a5fd261250fde91a6fe7f5bb306806f72a27c67833406a2f4"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 675282944,
+        "phaseRss": {
+          "check": 649170944,
+          "codegen": 294096896,
+          "map": 297910272
+        },
+        "phases": {
+          "checkMs": 3467.2402,
+          "codegenMs": 1088.9203,
+          "mapMs": 648.5142999999998,
+          "regeneratedFiles": 1,
+          "spansParsed": 2,
+          "spansRead": 610,
+          "vueFiles": 592
+        },
+        "wallMs": 5243.237300000008,
+        "diagnosticsSha256": "1d11dc1cd7cbd90a5fd261250fde91a6fe7f5bb306806f72a27c67833406a2f4"
+      }
+    ],
+    "vue-check (1 thread)": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 672780288,
+        "phaseRss": {
+          "check": 646885376,
+          "codegen": 284901376,
+          "map": 301379584
+        },
+        "phases": {
+          "checkMs": 7241.1516,
+          "codegenMs": 1092.3906,
+          "mapMs": 661.3797000000013,
+          "regeneratedFiles": 1,
+          "spansParsed": 2,
+          "spansRead": 610,
+          "vueFiles": 592
+        },
+        "wallMs": 9032.266499999998,
+        "diagnosticsSha256": "1d11dc1cd7cbd90a5fd261250fde91a6fe7f5bb306806f72a27c67833406a2f4"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 675733504,
+        "phaseRss": {
+          "check": 649830400,
+          "codegen": 299753472,
+          "map": 288231424
+        },
+        "phases": {
+          "checkMs": 7199.217000000001,
+          "codegenMs": 1056.2784,
+          "mapMs": 646.9395000000004,
+          "regeneratedFiles": 1,
+          "spansParsed": 2,
+          "spansRead": 610,
+          "vueFiles": 592
+        },
+        "wallMs": 8940.320000000007,
+        "diagnosticsSha256": "1d11dc1cd7cbd90a5fd261250fde91a6fe7f5bb306806f72a27c67833406a2f4"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 674729984,
+        "phaseRss": {
+          "check": 648863744,
+          "codegen": 285962240,
+          "map": 326012928
+        },
+        "phases": {
+          "checkMs": 6974.8947,
+          "codegenMs": 1052.47,
+          "mapMs": 636.2221000000009,
+          "regeneratedFiles": 1,
+          "spansParsed": 2,
+          "spansRead": 610,
+          "vueFiles": 592
+        },
+        "wallMs": 8702.030399999989,
+        "diagnosticsSha256": "1d11dc1cd7cbd90a5fd261250fde91a6fe7f5bb306806f72a27c67833406a2f4"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 673939456,
+        "phaseRss": {
+          "check": 648093696,
+          "codegen": 295841792,
+          "map": 287494144
+        },
+        "phases": {
+          "checkMs": 7024.8486,
+          "codegenMs": 1049.7948000000001,
+          "mapMs": 683.8169000000007,
+          "regeneratedFiles": 1,
+          "spansParsed": 2,
+          "spansRead": 610,
+          "vueFiles": 592
+        },
+        "wallMs": 8795.528099999996,
+        "diagnosticsSha256": "1d11dc1cd7cbd90a5fd261250fde91a6fe7f5bb306806f72a27c67833406a2f4"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 672833536,
+        "phaseRss": {
+          "check": 647151616,
+          "codegen": 281939968,
+          "map": 296341504
+        },
+        "phases": {
+          "checkMs": 7317.7687,
+          "codegenMs": 1061.9037,
+          "mapMs": 662.1237999999994,
+          "regeneratedFiles": 1,
+          "spansParsed": 2,
+          "spansRead": 610,
+          "vueFiles": 592
+        },
+        "wallMs": 9080.826300000015,
+        "diagnosticsSha256": "1d11dc1cd7cbd90a5fd261250fde91a6fe7f5bb306806f72a27c67833406a2f4"
+      }
+    ]
+  },
+  "directus": {
+    "vue-tsc": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 2569732096,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 2569732096
+        },
+        "wallMs": 26744.2333,
+        "diagnosticsSha256": "7320c4ee112fe9e75c80e0f59c6fc62cad78aa760b5c9c31e59b5808f04fa116"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 2497994752,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 2497994752
+        },
+        "wallMs": 28570.7414,
+        "diagnosticsSha256": "7320c4ee112fe9e75c80e0f59c6fc62cad78aa760b5c9c31e59b5808f04fa116"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 2647543808,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 2647543808
+        },
+        "wallMs": 25450.951499999996,
+        "diagnosticsSha256": "7320c4ee112fe9e75c80e0f59c6fc62cad78aa760b5c9c31e59b5808f04fa116"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 2652299264,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 2652299264
+        },
+        "wallMs": 25138.642399999997,
+        "diagnosticsSha256": "7320c4ee112fe9e75c80e0f59c6fc62cad78aa760b5c9c31e59b5808f04fa116"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 2566459392,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 2566459392
+        },
+        "wallMs": 25724.211999999985,
+        "diagnosticsSha256": "7320c4ee112fe9e75c80e0f59c6fc62cad78aa760b5c9c31e59b5808f04fa116"
+      }
+    ],
+    "vue-check": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 681652224,
+        "phaseRss": {
+          "check": 502689792,
+          "codegen": 654782464,
+          "map": 627687424
+        },
+        "phases": {
+          "checkMs": 1762.7925999999998,
+          "codegenMs": 4339.5554,
+          "mapMs": 829.6246000000001,
+          "regeneratedFiles": 0,
+          "spansParsed": 21,
+          "spansRead": 1032,
+          "vueFiles": 597
+        },
+        "wallMs": 6993.787799999991,
+        "diagnosticsSha256": "874e7809280796e53a12ec3bb061c72cd6d9a3ba745ecd92d00b57c44ebf33d5"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 675463168,
+        "phaseRss": {
+          "check": 502755328,
+          "codegen": 649277440,
+          "map": 500256768
+        },
+        "phases": {
+          "checkMs": 1726.5711999999999,
+          "codegenMs": 3951.123,
+          "mapMs": 809.5627000000004,
+          "regeneratedFiles": 0,
+          "spansParsed": 21,
+          "spansRead": 1032,
+          "vueFiles": 597
+        },
+        "wallMs": 6539.109200000006,
+        "diagnosticsSha256": "874e7809280796e53a12ec3bb061c72cd6d9a3ba745ecd92d00b57c44ebf33d5"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 679976960,
+        "phaseRss": {
+          "check": 499597312,
+          "codegen": 655020032,
+          "map": 470429696
+        },
+        "phases": {
+          "checkMs": 1719.9763000000003,
+          "codegenMs": 3970.8642999999997,
+          "mapMs": 807.9525999999996,
+          "regeneratedFiles": 0,
+          "spansParsed": 21,
+          "spansRead": 1032,
+          "vueFiles": 597
+        },
+        "wallMs": 6548.810100000002,
+        "diagnosticsSha256": "874e7809280796e53a12ec3bb061c72cd6d9a3ba745ecd92d00b57c44ebf33d5"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 706260992,
+        "phaseRss": {
+          "check": 508018688,
+          "codegen": 680591360,
+          "map": 537530368
+        },
+        "phases": {
+          "checkMs": 1719.2133000000003,
+          "codegenMs": 4010.8224999999998,
+          "mapMs": 805.0882000000001,
+          "regeneratedFiles": 0,
+          "spansParsed": 21,
+          "spansRead": 1032,
+          "vueFiles": 597
+        },
+        "wallMs": 6586.020099999994,
+        "diagnosticsSha256": "874e7809280796e53a12ec3bb061c72cd6d9a3ba745ecd92d00b57c44ebf33d5"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 688123904,
+        "phaseRss": {
+          "check": 503898112,
+          "codegen": 662077440,
+          "map": 669597696
+        },
+        "phases": {
+          "checkMs": 1750.0633000000003,
+          "codegenMs": 3946.2118,
+          "mapMs": 806.6886999999997,
+          "regeneratedFiles": 0,
+          "spansParsed": 21,
+          "spansRead": 1032,
+          "vueFiles": 597
+        },
+        "wallMs": 6555.409299999999,
+        "diagnosticsSha256": "874e7809280796e53a12ec3bb061c72cd6d9a3ba745ecd92d00b57c44ebf33d5"
+      }
+    ],
+    "vue-check (1 thread)": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 681476096,
+        "phaseRss": {
+          "check": 456110080,
+          "codegen": 655908864,
+          "map": 432009216
+        },
+        "phases": {
+          "checkMs": 3725.0555000000004,
+          "codegenMs": 3890.283,
+          "mapMs": 808.9201000000003,
+          "regeneratedFiles": 0,
+          "spansParsed": 21,
+          "spansRead": 1032,
+          "vueFiles": 597
+        },
+        "wallMs": 8478.082200000004,
+        "diagnosticsSha256": "874e7809280796e53a12ec3bb061c72cd6d9a3ba745ecd92d00b57c44ebf33d5"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 670314496,
+        "phaseRss": {
+          "check": 457592832,
+          "codegen": 644759552,
+          "map": 512704512
+        },
+        "phases": {
+          "checkMs": 3693.2409999999995,
+          "codegenMs": 3914.0791,
+          "mapMs": 834.5491999999995,
+          "regeneratedFiles": 0,
+          "spansParsed": 21,
+          "spansRead": 1032,
+          "vueFiles": 597
+        },
+        "wallMs": 8492.42240000001,
+        "diagnosticsSha256": "874e7809280796e53a12ec3bb061c72cd6d9a3ba745ecd92d00b57c44ebf33d5"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 664547328,
+        "phaseRss": {
+          "check": 452161536,
+          "codegen": 639139840,
+          "map": 654508032
+        },
+        "phases": {
+          "checkMs": 3658.2885,
+          "codegenMs": 4044.0252,
+          "mapMs": 827.0088000000005,
+          "regeneratedFiles": 0,
+          "spansParsed": 21,
+          "spansRead": 1032,
+          "vueFiles": 597
+        },
+        "wallMs": 8581.07620000001,
+        "diagnosticsSha256": "874e7809280796e53a12ec3bb061c72cd6d9a3ba745ecd92d00b57c44ebf33d5"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 695861248,
+        "phaseRss": {
+          "check": 456028160,
+          "codegen": 670183424,
+          "map": 545431552
+        },
+        "phases": {
+          "checkMs": 3651.7742,
+          "codegenMs": 3932.0018999999998,
+          "mapMs": 816.6901000000007,
+          "regeneratedFiles": 0,
+          "spansParsed": 21,
+          "spansRead": 1032,
+          "vueFiles": 597
+        },
+        "wallMs": 8452.5778,
+        "diagnosticsSha256": "874e7809280796e53a12ec3bb061c72cd6d9a3ba745ecd92d00b57c44ebf33d5"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 648331264,
+        "phaseRss": {
+          "check": 458002432,
+          "codegen": 623128576,
+          "map": 600870912
+        },
+        "phases": {
+          "checkMs": 3611.2753,
+          "codegenMs": 3963.7889,
+          "mapMs": 816.0250999999989,
+          "regeneratedFiles": 0,
+          "spansParsed": 21,
+          "spansRead": 1032,
+          "vueFiles": 597
+        },
+        "wallMs": 8444.420199999993,
+        "diagnosticsSha256": "874e7809280796e53a12ec3bb061c72cd6d9a3ba745ecd92d00b57c44ebf33d5"
+      }
+    ]
+  },
+  "airi": {
+    "vue-tsc": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 2629595136,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 2629595136
+        },
+        "wallMs": 30018.3609,
+        "diagnosticsSha256": "257448e2799e3ca1a2ef0adf616bfa329c7c9653c2071885055119dc24a31297"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 2539548672,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 2539548672
+        },
+        "wallMs": 27687.348299999998,
+        "diagnosticsSha256": "257448e2799e3ca1a2ef0adf616bfa329c7c9653c2071885055119dc24a31297"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 2658029568,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 2658029568
+        },
+        "wallMs": 24671.840899999996,
+        "diagnosticsSha256": "257448e2799e3ca1a2ef0adf616bfa329c7c9653c2071885055119dc24a31297"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 2796265472,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 2796265472
+        },
+        "wallMs": 25116.8802,
+        "diagnosticsSha256": "257448e2799e3ca1a2ef0adf616bfa329c7c9653c2071885055119dc24a31297"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 2547601408,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 2547601408
+        },
+        "wallMs": 26035.7632,
+        "diagnosticsSha256": "257448e2799e3ca1a2ef0adf616bfa329c7c9653c2071885055119dc24a31297"
+      }
+    ],
+    "vue-check": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 665968640,
+        "phaseRss": {
+          "check": 640188416,
+          "codegen": 489246720,
+          "map": 389582848
+        },
+        "phases": {
+          "checkMs": 2578.0221999999994,
+          "codegenMs": 4061.5804999999996,
+          "mapMs": 787.2251000000006,
+          "regeneratedFiles": 1,
+          "spansParsed": 5,
+          "spansRead": 146,
+          "vueFiles": 351
+        },
+        "wallMs": 7557.30799999999,
+        "diagnosticsSha256": "4f57b26c9c120403e49e511204c043e32a869fe3a8d1d64a86b42c3ad6e5ed55"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 699699200,
+        "phaseRss": {
+          "check": 674631680,
+          "codegen": 474300416,
+          "map": 339984384
+        },
+        "phases": {
+          "checkMs": 2543.2161,
+          "codegenMs": 3231.1845,
+          "mapMs": 789.7703999999994,
+          "regeneratedFiles": 1,
+          "spansParsed": 5,
+          "spansRead": 146,
+          "vueFiles": 351
+        },
+        "wallMs": 6603.462999999989,
+        "diagnosticsSha256": "4f57b26c9c120403e49e511204c043e32a869fe3a8d1d64a86b42c3ad6e5ed55"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 674152448,
+        "phaseRss": {
+          "check": 650321920,
+          "codegen": 473464832,
+          "map": 481775616
+        },
+        "phases": {
+          "checkMs": 2988.5179999999996,
+          "codegenMs": 3165.0338,
+          "mapMs": 911.6948000000002,
+          "regeneratedFiles": 1,
+          "spansParsed": 5,
+          "spansRead": 146,
+          "vueFiles": 351
+        },
+        "wallMs": 7104.164599999989,
+        "diagnosticsSha256": "4f57b26c9c120403e49e511204c043e32a869fe3a8d1d64a86b42c3ad6e5ed55"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 649617408,
+        "phaseRss": {
+          "check": 623915008,
+          "codegen": 480505856,
+          "map": 348049408
+        },
+        "phases": {
+          "checkMs": 2470.6513,
+          "codegenMs": 3625.0454000000004,
+          "mapMs": 803.0718999999999,
+          "regeneratedFiles": 1,
+          "spansParsed": 5,
+          "spansRead": 146,
+          "vueFiles": 351
+        },
+        "wallMs": 6940.211299999995,
+        "diagnosticsSha256": "4f57b26c9c120403e49e511204c043e32a869fe3a8d1d64a86b42c3ad6e5ed55"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 663359488,
+        "phaseRss": {
+          "check": 637698048,
+          "codegen": 481247232,
+          "map": 297435136
+        },
+        "phases": {
+          "checkMs": 3328.0396,
+          "codegenMs": 3901.8854,
+          "mapMs": 853.8229000000001,
+          "regeneratedFiles": 1,
+          "spansParsed": 5,
+          "spansRead": 146,
+          "vueFiles": 351
+        },
+        "wallMs": 8123.5288,
+        "diagnosticsSha256": "4f57b26c9c120403e49e511204c043e32a869fe3a8d1d64a86b42c3ad6e5ed55"
+      }
+    ],
+    "vue-check (1 thread)": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 577105920,
+        "phaseRss": {
+          "check": 551444480,
+          "codegen": 462557184,
+          "map": 291840000
+        },
+        "phases": {
+          "checkMs": 4050.6935999999996,
+          "codegenMs": 3279.8317,
+          "mapMs": 795.9726,
+          "regeneratedFiles": 1,
+          "spansParsed": 5,
+          "spansRead": 146,
+          "vueFiles": 351
+        },
+        "wallMs": 8164.981800000009,
+        "diagnosticsSha256": "4f57b26c9c120403e49e511204c043e32a869fe3a8d1d64a86b42c3ad6e5ed55"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 577249280,
+        "phaseRss": {
+          "check": 551989248,
+          "codegen": 486670336,
+          "map": 381911040
+        },
+        "phases": {
+          "checkMs": 4024.5548000000003,
+          "codegenMs": 3476.0167,
+          "mapMs": 788.7828000000009,
+          "regeneratedFiles": 1,
+          "spansParsed": 5,
+          "spansRead": 146,
+          "vueFiles": 351
+        },
+        "wallMs": 8329.872000000003,
+        "diagnosticsSha256": "4f57b26c9c120403e49e511204c043e32a869fe3a8d1d64a86b42c3ad6e5ed55"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 576618496,
+        "phaseRss": {
+          "check": 551084032,
+          "codegen": 477978624,
+          "map": 243998720
+        },
+        "phases": {
+          "checkMs": 4008.6704999999997,
+          "codegenMs": 3240.5128,
+          "mapMs": 780.0846999999994,
+          "regeneratedFiles": 1,
+          "spansParsed": 5,
+          "spansRead": 146,
+          "vueFiles": 351
+        },
+        "wallMs": 8068.4342999999935,
+        "diagnosticsSha256": "4f57b26c9c120403e49e511204c043e32a869fe3a8d1d64a86b42c3ad6e5ed55"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 575991808,
+        "phaseRss": {
+          "check": 550674432,
+          "codegen": 472879104,
+          "map": 302809088
+        },
+        "phases": {
+          "checkMs": 4066.2429000000006,
+          "codegenMs": 3252.7113999999997,
+          "mapMs": 768.8383999999996,
+          "regeneratedFiles": 1,
+          "spansParsed": 5,
+          "spansRead": 146,
+          "vueFiles": 351
+        },
+        "wallMs": 8126.169900000008,
+        "diagnosticsSha256": "4f57b26c9c120403e49e511204c043e32a869fe3a8d1d64a86b42c3ad6e5ed55"
+      },
+      {
+        "exitCode": 2,
+        "peakRssBytes": 575623168,
+        "phaseRss": {
+          "check": 550715392,
+          "codegen": 481865728,
+          "map": 243408896
+        },
+        "phases": {
+          "checkMs": 4065.0193000000004,
+          "codegenMs": 3216.7316,
+          "mapMs": 771.4378999999999,
+          "regeneratedFiles": 1,
+          "spansParsed": 5,
+          "spansRead": 146,
+          "vueFiles": 351
+        },
+        "wallMs": 8091.507699999987,
+        "diagnosticsSha256": "4f57b26c9c120403e49e511204c043e32a869fe3a8d1d64a86b42c3ad6e5ed55"
+      }
+    ]
+  },
+  "vue-pure-admin-planted-errors": {
+    "vue-tsc": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 1493786624,
+        "phaseRss": {
+          "check": 0,
+          "codegen": 0,
+          "map": 1493786624
+        },
+        "wallMs": 20861.523100000002,
+        "diagnosticsSha256": "aa6ef34b4b9f27d0c13b5f24a271ddb627efdafb66c180234ab237935dd6119f"
+      }
+    ],
+    "vue-check": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 353239040,
+        "phaseRss": {
+          "check": 328220672,
+          "codegen": 202125312,
+          "map": 259383296
+        },
+        "phases": {
+          "checkMs": 1688.9792,
+          "codegenMs": 1952.8876,
+          "mapMs": 1204.1058000000003,
+          "regeneratedFiles": 42,
+          "spansParsed": 2,
+          "spansRead": 200,
+          "vueFiles": 255
+        },
+        "wallMs": 4901.363799999999,
+        "diagnosticsSha256": "833fca873a1dae06390f5076ea7a3728de2b1ede14618f50a2c8a3358e6d011c"
+      }
+    ],
+    "vue-check (1 thread)": [
+      {
+        "exitCode": 2,
+        "peakRssBytes": 322658304,
+        "phaseRss": {
+          "check": 296579072,
+          "codegen": 198438912,
+          "map": 258764800
+        },
+        "phases": {
+          "checkMs": 2260.2005,
+          "codegenMs": 1457.1046999999999,
+          "mapMs": 1197.8384,
+          "regeneratedFiles": 42,
+          "spansParsed": 2,
+          "spansRead": 200,
+          "vueFiles": 255
+        },
+        "wallMs": 4957.869300000002,
+        "diagnosticsSha256": "833fca873a1dae06390f5076ea7a3728de2b1ede14618f50a2c8a3358e6d011c"
+      }
+    ]
+  }
+}

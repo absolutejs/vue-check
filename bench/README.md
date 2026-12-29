@@ -1,5 +1,11 @@
 # Running the benchmark
 
+To reproduce the [paired results](results/bun-1.5.0/README.md), use Bun 1.5.0,
+Node 26.15.1 and the locked TypeScript 7.1.2 reference. The
+[workflow](../.github/workflows/windows-bench.yml) pins the native binaries and
+installs Node for the Linux container. The standalone Docker helper uses the
+Node version in its base image.
+
 Use a local filesystem for the OS being measured. On Windows use 64-bit Bun and
 Node on NTFS. From WSL you can launch PowerShell, but install dependencies and
 run the commands with Windows executables in the Windows checkout.
@@ -47,9 +53,12 @@ bun run bench sweep ./corpus --inside-vm --runs=5
 ## Reading results
 
 Reports and raw samples go to bench/results. Native sweeps prefix filenames with
-win32- or linux-. Check invalidRuns, oraclesFinished, identical and
+win32- or linux-. Check invalidRuns, unstable, oraclesFinished, identical and
 bunCheckMatchesTsc7 before interpreting timings. Review conformance failures
-separately. The default fixture exercises correctness and is too small for
+separately. A completed sweep can still contain differences. Every measured
+repetition must reproduce its tool’s first sorted diagnostic list, including
+duplicates. Single-thread vue-check must also match default vue-check.
+The default fixture exercises correctness and is too small for
 performance claims.
 
 At each 20 ms interval the runner sums resident memory for the live process

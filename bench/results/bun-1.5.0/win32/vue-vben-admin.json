@@ -1,0 +1,84 @@
+{
+  "environment": {
+    "bun": "1.5.0",
+    "containerMemoryLimit": "unknown",
+    "cpu": "AMD EPYC 9V45 96-Core Processor                ",
+    "node": "v26.15.1",
+    "platform": "win32",
+    "arch": "x64",
+    "memoryMetric": "working set",
+    "sampleIntervalMs": 20,
+    "projectTypeScript": "6.0.3",
+    "totalMemoryGB": 16,
+    "tsc7": "7.1.2",
+    "vueTsc": "3.3.11"
+  },
+  "invalidRuns": {
+    "vue-tsc": [],
+    "vue-check": [],
+    "vue-check (1 thread)": []
+  },
+  "unstable": [],
+  "oraclesFinished": true,
+  "cores": 4,
+  "identical": true,
+  "bunCheckMatchesTsc7": true,
+  "bunVsTsc7": {
+    "onlyBunCheck": [],
+    "onlyTsc7": []
+  },
+  "endToEnd": {
+    "onlyExpected": [],
+    "onlyVueCheck": []
+  },
+  "typeScript7Changes": {
+    "added": [
+      "../../packages/@core/base/shared/src/utils/download.ts(117,5): error TS2322: Type '\"\"' is not assignable to type '\"anonymous\" | \"use-credentials\" | null'.",
+      "../../packages/effects/common-ui/src/components/captcha/slider-translate-captcha/index.vue(156,3): error TS2820: Type '\"Anonymous\"' is not assignable to type '\"anonymous\" | \"use-credentials\" | null'. Did you mean '\"anonymous\"'?"
+    ],
+    "removed": []
+  },
+  "vueHandling": {
+    "onlyVueCheck": [],
+    "onlyVueTsc": []
+  },
+  "project": "D:\\c\\vue-vben-admin\\apps\\web-antdv-next",
+  "runs": 5,
+  "summary": {
+    "vue-tsc": {
+      "errors": 0,
+      "medianPeakRssMB": 1488,
+      "medianWallS": 12.47
+    },
+    "vue-check": {
+      "errors": 2,
+      "medianPeakRssMB": 430,
+      "medianWallS": 2.81,
+      "phases": {
+        "checkMB": 405,
+        "checkS": 1.28,
+        "codegenMB": 185,
+        "codegenS": 1.01,
+        "mapMB": 197,
+        "regeneratedFiles": 1,
+        "mapS": 0.49,
+        "vueFiles": 376
+      }
+    },
+    "vue-check (1 thread)": {
+      "errors": 2,
+      "medianPeakRssMB": 356,
+      "medianWallS": 3.49,
+      "phases": {
+        "checkMB": 331,
+        "checkS": 1.84,
+        "codegenMB": 175,
+        "codegenS": 1.05,
+        "mapMB": 194,
+        "regeneratedFiles": 1,
+        "mapS": 0.53,
+        "vueFiles": 376
+      }
+    }
+  }
+}

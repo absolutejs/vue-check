@@ -1,0 +1,81 @@
+{
+  "environment": {
+    "bun": "1.5.0",
+    "containerMemoryLimit": "10 GB",
+    "cpu": "Intel(R) Xeon(R) 6975P-C",
+    "node": "v26.15.1",
+    "platform": "linux",
+    "arch": "x64",
+    "memoryMetric": "RSS",
+    "sampleIntervalMs": 20,
+    "projectTypeScript": "6.0.3",
+    "totalMemoryGB": 15,
+    "tsc7": "7.1.2",
+    "vueTsc": "3.3.9"
+  },
+  "invalidRuns": {
+    "vue-tsc": [],
+    "vue-check": [],
+    "vue-check (1 thread)": []
+  },
+  "unstable": [],
+  "oraclesFinished": true,
+  "cores": 4,
+  "identical": true,
+  "bunCheckMatchesTsc7": true,
+  "bunVsTsc7": {
+    "onlyBunCheck": [],
+    "onlyTsc7": []
+  },
+  "endToEnd": {
+    "onlyExpected": [],
+    "onlyVueCheck": []
+  },
+  "typeScript7Changes": {
+    "added": [],
+    "removed": []
+  },
+  "vueHandling": {
+    "onlyVueCheck": [],
+    "onlyVueTsc": []
+  },
+  "project": "/tmp/c/halo/ui/packages/components",
+  "runs": 5,
+  "summary": {
+    "vue-tsc": {
+      "errors": 0,
+      "medianPeakRssMB": 336,
+      "medianWallS": 1.82
+    },
+    "vue-check": {
+      "errors": 0,
+      "medianPeakRssMB": 155,
+      "medianWallS": 0.45,
+      "phases": {
+        "checkMB": 74,
+        "checkS": 0.07,
+        "codegenMB": 131,
+        "codegenS": 0.36,
+        "mapMB": 26,
+        "regeneratedFiles": 0,
+        "mapS": 0,
+        "vueFiles": 31
+      }
+    },
+    "vue-check (1 thread)": {
+      "errors": 0,
+      "medianPeakRssMB": 153,
+      "medianWallS": 0.52,
+      "phases": {
+        "checkMB": 59,
+        "checkS": 0.13,
+        "codegenMB": 128,
+        "codegenS": 0.37,
+        "mapMB": 24,
+        "regeneratedFiles": 0,
+        "mapS": 0,
+        "vueFiles": 31
+      }
+    }
+  }
+}

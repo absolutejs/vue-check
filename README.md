@@ -51,8 +51,8 @@ equality (every code, message, file, line and column):
 
 - **The Vue handling.** `vue-check` on your project's own TypeScript reports exactly what `vue-tsc`
   reports.
-- **Bun's checker.** `vue-check` on `bun check` reports exactly what it reports on real `tsc` 7.0.2,
-  the version Bun tests against, for the same generated program.
+- **Bun's checker.** `vue-check` on `bun check` is compared with real `tsc` 7.1.2 on the same
+  generated program when running Bun 1.5.0.
 - **TypeScript 7.** `bun check` follows TypeScript 7. Its changes are whatever the same program gives
   on your TypeScript and on `tsc` 7, by definition, and the end-to-end result must be `vue-tsc`'s with
   exactly those changes.
@@ -63,6 +63,11 @@ equality (every code, message, file, line and column):
 - **Unit tests** cover the codegen normalization and the source-map serialization (`bun test`).
 
 ## Results
+
+See the [Bun 1.5.0 results for Linux and Windows](bench/results/bun-1.5.0/README.md)
+for the current comparison with TypeScript 7.1.2.
+
+### Historical Linux run on Bun 1.4.4+absolute.2
 
 Measured in an isolated container (no network, memory-capped). Memory is the peak RSS of the whole
 process tree, so every `vue-check` process is counted. Times are wall clock; the figures are medians.
@@ -148,7 +153,7 @@ Environment: Intel(R) Core(TM) Ultra 7 155U, 12 GB RAM (container limit 6 GB), B
 
 - **TypeScript 7 semantics.** `vue-check` checks your code the way TypeScript 7 does. Where TypeScript 7
   differs from your TypeScript 5 or 6, it reports what `tsc` 7 reports; the benchmark verifies each case
-  with real `tsc` 7.0.2.
+  with real `tsc` 7.1.2 for Bun 1.5.0.
 - **Codegen normalization.** Two patterns Vue's codegen produces, `//` inside a string in a component's
   props copy and an event modifier with an empty handler (`@click.stop=""`), are normalized to valid
   TypeScript of the same length before checking, so every source-map offset stays exact
@@ -167,10 +172,15 @@ Environment: Intel(R) Core(TM) Ultra 7 155U, 12 GB RAM (container limit 6 GB), B
   `vue-tsc` at the path under `node_modules`. An error in that file is reported under the other path,
   and an import in it that resolves from only one of the two places is an error in one tool and not
   the other.
-- **One conformance case.** In `_failed_#4569`, which Vue's own suite marks as a known failure, a
-  declaration-emit error (TS4025) on Vue's internal export is reported on a different line: `tsc`-style
-  output carries where an error starts but not its length, and this error's span is the one the
-  mapping can't recover.
+- **One conformance case.** Both tools report TS4025 for the generated export in
+  `_failed_#4569`. vue-tsc reports a virtual position on line 13 of a seven-line file.
+  vue-check maps it to line 1, column 33. The [declaration diagnostic investigation](UPSTREAM_ISSUES.md#declaration-diagnostics)
+  explains the difference.
+- **Generated code boundaries.** When a setup block runs into the generated `const __VLS_ctx`
+  declaration, vue-check inserts a newline at the mapped script boundary and adjusts subsequent offsets.
+- **Narrow rootDir.** If only generated files trigger a global TS6059, vue-check retries with
+  the project folder as the root. It verifies the file list against the original root and refuses
+  to accept a clean retry when an unrelated source is outside it.
 
 Workarounds for upstream bugs, and when to remove them, are tracked in
 [UPSTREAM_ISSUES.md](UPSTREAM_ISSUES.md).

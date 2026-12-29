@@ -1,0 +1,81 @@
+{
+  "environment": {
+    "bun": "1.5.0",
+    "containerMemoryLimit": "10 GB",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "node": "v26.15.1",
+    "platform": "linux",
+    "arch": "x64",
+    "memoryMetric": "RSS",
+    "sampleIntervalMs": 20,
+    "projectTypeScript": "6.0.3",
+    "totalMemoryGB": 16,
+    "tsc7": "7.1.2",
+    "vueTsc": "3.3.14"
+  },
+  "invalidRuns": {
+    "vue-tsc": [],
+    "vue-check": [],
+    "vue-check (1 thread)": []
+  },
+  "unstable": [],
+  "oraclesFinished": true,
+  "cores": 4,
+  "identical": true,
+  "bunCheckMatchesTsc7": true,
+  "bunVsTsc7": {
+    "onlyBunCheck": [],
+    "onlyTsc7": []
+  },
+  "endToEnd": {
+    "onlyExpected": [],
+    "onlyVueCheck": []
+  },
+  "typeScript7Changes": {
+    "added": [],
+    "removed": []
+  },
+  "vueHandling": {
+    "onlyVueCheck": [],
+    "onlyVueTsc": []
+  },
+  "project": "/tmp/c/gitea",
+  "runs": 5,
+  "summary": {
+    "vue-tsc": {
+      "errors": 0,
+      "medianPeakRssMB": 1176,
+      "medianWallS": 8.4
+    },
+    "vue-check": {
+      "errors": 0,
+      "medianPeakRssMB": 249,
+      "medianWallS": 0.94,
+      "phases": {
+        "checkMB": 225,
+        "checkS": 0.51,
+        "codegenMB": 131,
+        "codegenS": 0.4,
+        "mapMB": 38,
+        "regeneratedFiles": 0,
+        "mapS": 0.01,
+        "vueFiles": 26
+      }
+    },
+    "vue-check (1 thread)": {
+      "errors": 0,
+      "medianPeakRssMB": 225,
+      "medianWallS": 1.27,
+      "phases": {
+        "checkMB": 201,
+        "checkS": 0.83,
+        "codegenMB": 131,
+        "codegenS": 0.41,
+        "mapMB": 38,
+        "regeneratedFiles": 0,
+        "mapS": 0.01,
+        "vueFiles": 26
+      }
+    }
+  }
+}

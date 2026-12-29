@@ -1,0 +1,103 @@
+{
+  "environment": {
+    "bun": "1.5.0",
+    "containerMemoryLimit": "unknown",
+    "cpu": "AMD EPYC 9V45 96-Core Processor                ",
+    "node": "v26.15.1",
+    "platform": "win32",
+    "arch": "x64",
+    "memoryMetric": "working set",
+    "sampleIntervalMs": 20,
+    "projectTypeScript": "6.0.3",
+    "totalMemoryGB": 16,
+    "tsc7": "7.1.2",
+    "vueTsc": "3.3.9"
+  },
+  "invalidRuns": {
+    "vue-tsc": [],
+    "vue-check": [],
+    "vue-check (1 thread)": []
+  },
+  "unstable": [],
+  "oraclesFinished": true,
+  "cores": 4,
+  "identical": true,
+  "bunCheckMatchesTsc7": true,
+  "bunVsTsc7": {
+    "onlyBunCheck": [],
+    "onlyTsc7": []
+  },
+  "endToEnd": {
+    "onlyExpected": [],
+    "onlyVueCheck": []
+  },
+  "typeScript7Changes": {
+    "added": [
+      "src/components/log/file-drawer/index.vue(71,1): error TS2552: Cannot find name 'onBeforeUnmount'. Did you mean 'onbeforeinput'?",
+      "src/components/table/complex/ComplexTable.vue(523,1): error TS2552: Cannot find name 'onBeforeUnmount'. Did you mean 'onbeforeinput'?",
+      "src/views/app-store/components/tag.vue(204,1): error TS2552: Cannot find name 'onBeforeUnmount'. Did you mean 'onbeforeinput'?",
+      "src/views/host/process/process/detail/index.vue(41,70): error TS2339: Property 'pss' does not exist on type '{ name: string; envs: string[]; status: string; PID: number; PPID: number; numThreads: number; numConnections: number; diskRead: string; diskWrite: string; username: string; startTime: string; cmdLine: string; ... 8 more ...; connects: ...; }'.",
+      "src/views/host/process/process/detail/index.vue(42,70): error TS2339: Property 'uss' does not exist on type '{ name: string; envs: string[]; status: string; PID: number; PPID: number; numThreads: number; numConnections: number; diskRead: string; diskWrite: string; username: string; startTime: string; cmdLine: string; ... 8 more ...; connects: ...; }'.",
+      "src/views/host/process/process/detail/index.vue(44,73): error TS2339: Property 'shared' does not exist on type '{ name: string; envs: string[]; status: string; PID: number; PPID: number; numThreads: number; numConnections: number; diskRead: string; diskWrite: string; username: string; startTime: string; cmdLine: string; ... 8 more ...; connects: ...; }'.",
+      "src/views/host/process/process/detail/index.vue(50,71): error TS2339: Property 'text' does not exist on type '{ name: string; envs: string[]; status: string; PID: number; PPID: number; numThreads: number; numConnections: number; diskRead: string; diskWrite: string; username: string; startTime: string; cmdLine: string; ... 8 more ...; connects: ...; }'.",
+      "src/views/host/process/process/detail/index.vue(51,72): error TS2339: Property 'dirty' does not exist on type '{ name: string; envs: string[]; status: string; PID: number; PPID: number; numThreads: number; numConnections: number; diskRead: string; diskWrite: string; username: string; startTime: string; cmdLine: string; ... 8 more ...; connects: ...; }'.",
+      "src/views/login/index.vue(149,5): error TS2552: Cannot find name 'onUnmounted'. Did you mean 'onMounted'?",
+      "src/views/website/website/config/basic/index.vue(168,1): error TS2552: Cannot find name 'onUnmounted'. Did you mean 'onMounted'?"
+    ],
+    "removed": [
+      "src/components/log/file-drawer/index.vue(71,1): error TS2304: Cannot find name 'onBeforeUnmount'.",
+      "src/components/table/complex/ComplexTable.vue(523,1): error TS2304: Cannot find name 'onBeforeUnmount'.",
+      "src/views/app-store/components/tag.vue(204,1): error TS2304: Cannot find name 'onBeforeUnmount'.",
+      "src/views/host/process/process/detail/index.vue(41,70): error TS2339: Property 'pss' does not exist on type '{ name: string; envs: string[]; status: string; PID: number; PPID: number; numThreads: number; numConnections: number; diskRead: string; diskWrite: string; username: string; startTime: string; cmdLine: string; ... 8 more ...; connects: any[]; }'.",
+      "src/views/host/process/process/detail/index.vue(42,70): error TS2339: Property 'uss' does not exist on type '{ name: string; envs: string[]; status: string; PID: number; PPID: number; numThreads: number; numConnections: number; diskRead: string; diskWrite: string; username: string; startTime: string; cmdLine: string; ... 8 more ...; connects: any[]; }'.",
+      "src/views/host/process/process/detail/index.vue(44,73): error TS2339: Property 'shared' does not exist on type '{ name: string; envs: string[]; status: string; PID: number; PPID: number; numThreads: number; numConnections: number; diskRead: string; diskWrite: string; username: string; startTime: string; cmdLine: string; ... 8 more ...; connects: any[]; }'.",
+      "src/views/host/process/process/detail/index.vue(50,71): error TS2339: Property 'text' does not exist on type '{ name: string; envs: string[]; status: string; PID: number; PPID: number; numThreads: number; numConnections: number; diskRead: string; diskWrite: string; username: string; startTime: string; cmdLine: string; ... 8 more ...; connects: any[]; }'.",
+      "src/views/host/process/process/detail/index.vue(51,72): error TS2339: Property 'dirty' does not exist on type '{ name: string; envs: string[]; status: string; PID: number; PPID: number; numThreads: number; numConnections: number; diskRead: string; diskWrite: string; username: string; startTime: string; cmdLine: string; ... 8 more ...; connects: any[]; }'.",
+      "src/views/login/index.vue(149,5): error TS2304: Cannot find name 'onUnmounted'.",
+      "src/views/website/website/config/basic/index.vue(168,1): error TS2304: Cannot find name 'onUnmounted'."
+    ]
+  },
+  "vueHandling": {
+    "onlyVueCheck": [],
+    "onlyVueTsc": []
+  },
+  "project": "D:\\c\\1panel\\frontend",
+  "runs": 5,
+  "summary": {
+    "vue-tsc": {
+      "errors": 267,
+      "medianPeakRssMB": 2659,
+      "medianWallS": 21.51
+    },
+    "vue-check": {
+      "errors": 267,
+      "medianPeakRssMB": 532,
+      "medianWallS": 3.51,
+      "phases": {
+        "checkMB": 406,
+        "checkS": 1.02,
+        "codegenMB": 507,
+        "codegenS": 1.7,
+        "mapMB": 403,
+        "regeneratedFiles": 1,
+        "mapS": 0.74,
+        "vueFiles": 623
+      }
+    },
+    "vue-check (1 thread)": {
+      "errors": 267,
+      "medianPeakRssMB": 520,
+      "medianWallS": 4.64,
+      "phases": {
+        "checkMB": 386,
+        "checkS": 2.17,
+        "codegenMB": 496,
+        "codegenS": 1.7,
+        "mapMB": 422,
+        "regeneratedFiles": 1,
+        "mapS": 0.73,
+        "vueFiles": 623
+      }
+    }
+  }
+}

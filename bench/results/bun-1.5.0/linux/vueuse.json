@@ -1,0 +1,81 @@
+{
+  "environment": {
+    "bun": "1.5.0",
+    "containerMemoryLimit": "10 GB",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "node": "v26.15.1",
+    "platform": "linux",
+    "arch": "x64",
+    "memoryMetric": "RSS",
+    "sampleIntervalMs": 20,
+    "projectTypeScript": "6.0.3",
+    "totalMemoryGB": 16,
+    "tsc7": "7.1.2",
+    "vueTsc": "3.3.14"
+  },
+  "invalidRuns": {
+    "vue-tsc": [],
+    "vue-check": [],
+    "vue-check (1 thread)": []
+  },
+  "unstable": [],
+  "oraclesFinished": true,
+  "cores": 4,
+  "identical": true,
+  "bunCheckMatchesTsc7": true,
+  "bunVsTsc7": {
+    "onlyBunCheck": [],
+    "onlyTsc7": []
+  },
+  "endToEnd": {
+    "onlyExpected": [],
+    "onlyVueCheck": []
+  },
+  "typeScript7Changes": {
+    "added": [],
+    "removed": []
+  },
+  "vueHandling": {
+    "onlyVueCheck": [],
+    "onlyVueTsc": []
+  },
+  "project": "/tmp/c/vueuse",
+  "runs": 5,
+  "summary": {
+    "vue-tsc": {
+      "errors": 1,
+      "medianPeakRssMB": 742,
+      "medianWallS": 4.57
+    },
+    "vue-check": {
+      "errors": 1,
+      "medianPeakRssMB": 199,
+      "medianWallS": 0.71,
+      "phases": {
+        "checkMB": 175,
+        "checkS": 0.15,
+        "codegenMB": 144,
+        "codegenS": 0.54,
+        "mapMB": 35,
+        "regeneratedFiles": 0,
+        "mapS": 0,
+        "vueFiles": 214
+      }
+    },
+    "vue-check (1 thread)": {
+      "errors": 1,
+      "medianPeakRssMB": 173,
+      "medianWallS": 0.87,
+      "phases": {
+        "checkMB": 149,
+        "checkS": 0.32,
+        "codegenMB": 145,
+        "codegenS": 0.54,
+        "mapMB": 35,
+        "regeneratedFiles": 0,
+        "mapS": 0,
+        "vueFiles": 214
+      }
+    }
+  }
+}

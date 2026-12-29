@@ -1,0 +1,85 @@
+{
+  "environment": {
+    "bun": "1.5.0",
+    "containerMemoryLimit": "10 GB",
+    "cpu": "Intel(R) Xeon(R) 6975P-C",
+    "node": "v26.15.1",
+    "platform": "linux",
+    "arch": "x64",
+    "memoryMetric": "RSS",
+    "sampleIntervalMs": 20,
+    "projectTypeScript": "6.0.3",
+    "totalMemoryGB": 15,
+    "tsc7": "7.1.2",
+    "vueTsc": "3.1.5"
+  },
+  "invalidRuns": {
+    "vue-tsc": [],
+    "vue-check": [],
+    "vue-check (1 thread)": []
+  },
+  "unstable": [],
+  "oraclesFinished": true,
+  "cores": 4,
+  "identical": true,
+  "bunCheckMatchesTsc7": true,
+  "bunVsTsc7": {
+    "onlyBunCheck": [],
+    "onlyTsc7": []
+  },
+  "endToEnd": {
+    "onlyExpected": [],
+    "onlyVueCheck": []
+  },
+  "typeScript7Changes": {
+    "added": [
+      "packages/components/popper/src/trigger.vue(111,15): error TS2769: No overload matches this call.",
+      "packages/components/popper/src/trigger.vue(161,11): error TS2769: No overload matches this call.",
+      "packages/components/popper/src/trigger.vue(97,15): error TS2769: No overload matches this call."
+    ],
+    "removed": []
+  },
+  "vueHandling": {
+    "onlyVueCheck": [],
+    "onlyVueTsc": []
+  },
+  "project": "/tmp/c/element-plus",
+  "runs": 5,
+  "summary": {
+    "vue-tsc": {
+      "errors": 1,
+      "medianPeakRssMB": 1149,
+      "medianWallS": 12.62
+    },
+    "vue-check": {
+      "errors": 4,
+      "medianPeakRssMB": 359,
+      "medianWallS": 2.47,
+      "phases": {
+        "checkMB": 209,
+        "checkS": 0.89,
+        "codegenMB": 335,
+        "codegenS": 1.52,
+        "mapMB": 61,
+        "regeneratedFiles": 0,
+        "mapS": 0.05,
+        "vueFiles": 165
+      }
+    },
+    "vue-check (1 thread)": {
+      "errors": 4,
+      "medianPeakRssMB": 348,
+      "medianWallS": 2.85,
+      "phases": {
+        "checkMB": 191,
+        "checkS": 1.49,
+        "codegenMB": 324,
+        "codegenS": 1.31,
+        "mapMB": 62,
+        "regeneratedFiles": 0,
+        "mapS": 0.05,
+        "vueFiles": 165
+      }
+    }
+  }
+}

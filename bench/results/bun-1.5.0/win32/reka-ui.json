@@ -1,0 +1,85 @@
+{
+  "environment": {
+    "bun": "1.5.0",
+    "containerMemoryLimit": "unknown",
+    "cpu": "AMD EPYC 7763 64-Core Processor                ",
+    "node": "v26.15.1",
+    "platform": "win32",
+    "arch": "x64",
+    "memoryMetric": "working set",
+    "sampleIntervalMs": 20,
+    "projectTypeScript": "5.8.3",
+    "totalMemoryGB": 16,
+    "tsc7": "7.1.2",
+    "vueTsc": "3.3.11"
+  },
+  "invalidRuns": {
+    "vue-tsc": [],
+    "vue-check": [],
+    "vue-check (1 thread)": []
+  },
+  "unstable": [],
+  "oraclesFinished": true,
+  "cores": 4,
+  "identical": true,
+  "bunCheckMatchesTsc7": true,
+  "bunVsTsc7": {
+    "onlyBunCheck": [],
+    "onlyTsc7": []
+  },
+  "endToEnd": {
+    "onlyExpected": [],
+    "onlyVueCheck": []
+  },
+  "typeScript7Changes": {
+    "added": [
+      "src/Avatar/utils.ts(59,9): error TS2322: Type '\"\" | \"anonymous\" | \"use-credentials\"' is not assignable to type '\"anonymous\" | \"use-credentials\" | null'.",
+      "src/Select/SelectRoot.vue(115,3): error TS2769: No overload matches this call.",
+      "src/Tree/TreeRoot.vue(125,3): error TS2769: No overload matches this call."
+    ],
+    "removed": []
+  },
+  "vueHandling": {
+    "onlyVueCheck": [],
+    "onlyVueTsc": []
+  },
+  "project": "D:\\c\\reka-ui\\packages\\core",
+  "runs": 5,
+  "summary": {
+    "vue-tsc": {
+      "errors": 0,
+      "medianPeakRssMB": 629,
+      "medianWallS": 4.97
+    },
+    "vue-check": {
+      "errors": 3,
+      "medianPeakRssMB": 234,
+      "medianWallS": 3.33,
+      "phases": {
+        "checkMB": 209,
+        "checkS": 1.51,
+        "codegenMB": 149,
+        "codegenS": 1.17,
+        "mapMB": 139,
+        "regeneratedFiles": 1,
+        "mapS": 0.63,
+        "vueFiles": 470
+      }
+    },
+    "vue-check (1 thread)": {
+      "errors": 3,
+      "medianPeakRssMB": 207,
+      "medianWallS": 4.13,
+      "phases": {
+        "checkMB": 182,
+        "checkS": 2.28,
+        "codegenMB": 148,
+        "codegenS": 1.18,
+        "mapMB": 139,
+        "regeneratedFiles": 1,
+        "mapS": 0.63,
+        "vueFiles": 470
+      }
+    }
+  }
+}
