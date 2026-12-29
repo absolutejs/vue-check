@@ -22,6 +22,7 @@ Last checked: **2026-11-16**, on `vue-tsc` / `@vue/language-core` **3.3.14**, vu
 | 3   | `bun check` output carries no error length                 | oven-sh/bun#45708 open         | No     |
 | 4   | `bun check` reports a TS2589 others don't, repeated, depending on threads | oven-sh/bun#49100 open | No     |
 | 5   | `bun check` reports a TS2589 in the first file that hits it only | oven-sh/bun#46766 closed   | Not in a release |
+| 6   | [Declaration diagnostic position](#declaration-diagnostics) | Volar mapping in vue-tsc | Reproduced 2026-12-29 |
 
 ---
 
@@ -128,6 +129,22 @@ the position otherwise, and the comment for an unused `@ts-expect-error`. The co
 removing `spanAt`, `SPAN` and the lazy TypeScript parser. Declaration mapping is a separate issue.
 
 ### Declaration diagnostics
+
+The [original Vue issue #4569](https://github.com/vuejs/language-tools/issues/4569)
+concerns declaration generation for a generic component. It is closed. The remaining
+comparison concerns the position of TS4025. This is separate from Bun's
+[request for diagnostic spans](https://github.com/oven-sh/bun/issues/45708).
+
+We reran the seven-line fixture on Linux x64 in offline Docker. Every run reported
+the same error on `__VLS_export` using private name `Props`. The Absolute patches
+did not change the position.
+
+| Command | Runtime revision | Position in main.vue |
+|---|---|---|
+| vue-tsc --noEmit --pretty false | Node 22 | 13,7 |
+| vue-check --no-cache | 1.4.4+absolute.2.38afee6c8 | 1,33 |
+| vue-check --no-cache | 1.4.5+absolute.2.a7733435c | 1,33 |
+| vue-check --no-cache | 1.5.0+9749a871a | 1,33 |
 
 On 2026-12-29 we traced `_failed_#4569` using TypeScript 5.9.3, vue-tsc 3.3.14
 and @volar/typescript 2.4.30. Under `--noEmit` with declarations enabled,
