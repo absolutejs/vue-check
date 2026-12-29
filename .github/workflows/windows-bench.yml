@@ -7,36 +7,39 @@ on:
 permissions:
   contents: read
 jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      matrix: ${{ steps.projects.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - id: projects
+        env:
+          MESSAGE: ${{ github.event.head_commit.message }}
+        run: |
+          node --input-type=module <<'JS' >> "$GITHUB_OUTPUT"
+          import { readFileSync } from 'node:fs';
+          const names = readFileSync('bench/corpus.txt', 'utf8').split(/\r?\n/)
+            .filter(line => line && !line.startsWith('#')).map(line => line.split('|')[0]);
+          const matrix = {
+            os: ['ubuntu-24.04', 'windows-2025'],
+            project: ['conformance', 'vue-pure-admin-planted-errors', ...names]
+          };
+          if (process.env.MESSAGE.includes('[windows-probe]')) {
+            matrix.os = ['windows-2025'];
+            matrix.project = ['vitepress-docs', 'element-plus', 'misskey', 'vue-vben-admin', 'airi'];
+          }
+          console.log('matrix=' + JSON.stringify(matrix));
+          JS
   measure:
+    needs: plan
     runs-on: ${{ matrix.os }}
     timeout-minutes: 90
     strategy:
       fail-fast: false
-      matrix:
-        os: ${{ fromJSON(contains(github.event.head_commit.message, '[linux-only]') && '["ubuntu-24.04"]' || '["ubuntu-24.04","windows-2025"]') }}
-        project:
-          - conformance
-          - airi
-          - directus
-          - misskey
-          - 1panel
-          - vue-pure-admin-planted-errors
-          - soybean-admin
-          - naive-ui-admin
-          - slidev
-          - vitepress-client
-          - vitepress-docs
-          - halo-console-components
-          - vue-element-plus-admin
-          - vue-vben-admin
-          - gitea
-          - vue-pure-admin
-          - element-plus
-          - dozzle
-          - vueuse
-          - vikunja
-          - reka-ui
-          - vue-devtools
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
     env:
       PROJECT: ${{ matrix.project }}
     steps:
@@ -107,7 +110,17 @@ jobs:
           }
       - name: Measure
         if: runner.os == 'Windows'
-        run: bun run bench sweep D:/c --inside-vm --only=$env:PROJECT --runs=5
+        env:
+          TRACE: ${{ contains(github.event.head_commit.message, '[windows-probe]') }}
+        run: |
+          if ($env:TRACE -eq 'true') {
+            $env:VUE_CHECK_NATIVE_EXPLAIN='1'
+            bun run bench sweep D:/c --inside-vm --only=$env:PROJECT --runs=1
+            if ($LASTEXITCODE) { exit 1 }
+            node bench/trace.mjs "bench/results/win32-$env:PROJECT.json"
+          } else {
+            bun run bench sweep D:/c --inside-vm --only=$env:PROJECT --runs=5
+          }
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
