@@ -1,0 +1,85 @@
+{
+	"environment": {
+		"bun": "1.5.0+absolute.1",
+		"containerMemoryLimit": "6 GB",
+		"cpu": "Intel(R) Core(TM) Ultra 7 155U",
+		"node": "v26.15.1",
+		"platform": "linux",
+		"arch": "x64",
+		"memoryMetric": "RSS",
+		"sampleIntervalMs": 20,
+		"projectTypeScript": "5.8.3",
+		"totalMemoryGB": 12,
+		"tsc7": "7.1.2",
+		"vueTsc": "3.3.11"
+	},
+	"invalidRuns": {
+		"vue-tsc": [],
+		"vue-check": [],
+		"vue-check (1 thread)": []
+	},
+	"unstable": [],
+	"oraclesFinished": true,
+	"cores": 3,
+	"identical": true,
+	"bunCheckMatchesTsc7": true,
+	"bunVsTsc7": {
+		"onlyBunCheck": [],
+		"onlyTsc7": []
+	},
+	"endToEnd": {
+		"onlyExpected": [],
+		"onlyVueCheck": []
+	},
+	"typeScript7Changes": {
+		"added": [
+			"src/Avatar/utils.ts(59,9): error TS2322: Type '\"\" | \"anonymous\" | \"use-credentials\"' is not assignable to type '\"anonymous\" | \"use-credentials\" | null'.",
+			"src/Select/SelectRoot.vue(115,3): error TS2769: No overload matches this call.",
+			"src/Tree/TreeRoot.vue(125,3): error TS2769: No overload matches this call."
+		],
+		"removed": []
+	},
+	"vueHandling": {
+		"onlyVueCheck": [],
+		"onlyVueTsc": []
+	},
+	"project": "/tmp/next15/data/reka-ui/reka-ui/packages/core",
+	"runs": 1,
+	"summary": {
+		"vue-tsc": {
+			"errors": 0,
+			"medianPeakRssMB": 1099,
+			"medianWallS": 14.16
+		},
+		"vue-check": {
+			"errors": 3,
+			"medianPeakRssMB": 246,
+			"medianWallS": 3.82,
+			"phases": {
+				"checkMB": 191,
+				"checkS": 1.72,
+				"codegenMB": 201,
+				"codegenS": 1.4,
+				"mapMB": 168,
+				"regeneratedFiles": 1,
+				"mapS": 0.66,
+				"vueFiles": 470
+			}
+		},
+		"vue-check (1 thread)": {
+			"errors": 3,
+			"medianPeakRssMB": 227,
+			"medianWallS": 4.57,
+			"phases": {
+				"checkMB": 173,
+				"checkS": 2.82,
+				"codegenMB": 182,
+				"codegenS": 0.93,
+				"mapMB": 164,
+				"regeneratedFiles": 1,
+				"mapS": 0.79,
+				"vueFiles": 470
+			}
+		}
+	}
+}

@@ -1,0 +1,81 @@
+{
+	"environment": {
+		"bun": "1.5.0+absolute.1",
+		"containerMemoryLimit": "6 GB",
+		"cpu": "Intel(R) Core(TM) Ultra 7 155U",
+		"node": "v26.15.1",
+		"platform": "linux",
+		"arch": "x64",
+		"memoryMetric": "RSS",
+		"sampleIntervalMs": 20,
+		"projectTypeScript": "6.0.3",
+		"totalMemoryGB": 12,
+		"tsc7": "7.1.2",
+		"vueTsc": "3.4.5"
+	},
+	"invalidRuns": {
+		"vue-tsc": [],
+		"vue-check": [],
+		"vue-check (1 thread)": []
+	},
+	"unstable": [],
+	"oraclesFinished": true,
+	"cores": 3,
+	"identical": true,
+	"bunCheckMatchesTsc7": true,
+	"bunVsTsc7": {
+		"onlyBunCheck": [],
+		"onlyTsc7": []
+	},
+	"endToEnd": {
+		"onlyExpected": [],
+		"onlyVueCheck": []
+	},
+	"typeScript7Changes": {
+		"added": [],
+		"removed": []
+	},
+	"vueHandling": {
+		"onlyVueCheck": [],
+		"onlyVueTsc": []
+	},
+	"project": "/tmp/next15/data/vitepress-client/vitepress",
+	"runs": 1,
+	"summary": {
+		"vue-tsc": {
+			"errors": 33,
+			"medianPeakRssMB": 390,
+			"medianWallS": 3.35
+		},
+		"vue-check": {
+			"errors": 33,
+			"medianPeakRssMB": 301,
+			"medianWallS": 2.64,
+			"phases": {
+				"checkMB": 80,
+				"checkS": 0.15,
+				"codegenMB": 256,
+				"codegenS": 1.56,
+				"mapMB": 223,
+				"regeneratedFiles": 42,
+				"mapS": 0.89,
+				"vueFiles": 66
+			}
+		},
+		"vue-check (1 thread)": {
+			"errors": 33,
+			"medianPeakRssMB": 283,
+			"medianWallS": 2.24,
+			"phases": {
+				"checkMB": 69,
+				"checkS": 0.22,
+				"codegenMB": 238,
+				"codegenS": 1.06,
+				"mapMB": 220,
+				"regeneratedFiles": 42,
+				"mapS": 0.93,
+				"vueFiles": 66
+			}
+		}
+	}
+}

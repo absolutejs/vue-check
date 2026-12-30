@@ -1,0 +1,81 @@
+{
+	"environment": {
+		"bun": "1.5.0+absolute.1",
+		"containerMemoryLimit": "6 GB",
+		"cpu": "Intel(R) Core(TM) Ultra 7 155U",
+		"node": "v26.15.1",
+		"platform": "linux",
+		"arch": "x64",
+		"memoryMetric": "RSS",
+		"sampleIntervalMs": 20,
+		"projectTypeScript": "6.0.3",
+		"totalMemoryGB": 12,
+		"tsc7": "7.1.2",
+		"vueTsc": "3.3.14"
+	},
+	"invalidRuns": {
+		"vue-tsc": [],
+		"vue-check": [],
+		"vue-check (1 thread)": []
+	},
+	"unstable": [],
+	"oraclesFinished": true,
+	"cores": 3,
+	"identical": true,
+	"bunCheckMatchesTsc7": true,
+	"bunVsTsc7": {
+		"onlyBunCheck": [],
+		"onlyTsc7": []
+	},
+	"endToEnd": {
+		"onlyExpected": [],
+		"onlyVueCheck": []
+	},
+	"typeScript7Changes": {
+		"added": [],
+		"removed": []
+	},
+	"vueHandling": {
+		"onlyVueCheck": [],
+		"onlyVueTsc": []
+	},
+	"project": "/tmp/next15/data/slidev/slidev",
+	"runs": 1,
+	"summary": {
+		"vue-tsc": {
+			"errors": 1,
+			"medianPeakRssMB": 764,
+			"medianWallS": 6.23
+		},
+		"vue-check": {
+			"errors": 1,
+			"medianPeakRssMB": 235,
+			"medianWallS": 1.4,
+			"phases": {
+				"checkMB": 178,
+				"checkS": 0.24,
+				"codegenMB": 190,
+				"codegenS": 1.13,
+				"mapMB": 57,
+				"regeneratedFiles": 0,
+				"mapS": 0,
+				"vueFiles": 121
+			}
+		},
+		"vue-check (1 thread)": {
+			"errors": 1,
+			"medianPeakRssMB": 214,
+			"medianWallS": 0.98,
+			"phases": {
+				"checkMB": 155,
+				"checkS": 0.37,
+				"codegenMB": 163,
+				"codegenS": 0.6,
+				"mapMB": 54,
+				"regeneratedFiles": 0,
+				"mapS": 0,
+				"vueFiles": 121
+			}
+		}
+	}
+}

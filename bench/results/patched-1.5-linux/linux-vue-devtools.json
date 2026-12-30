@@ -1,0 +1,87 @@
+{
+	"environment": {
+		"bun": "1.5.0+absolute.1",
+		"containerMemoryLimit": "6 GB",
+		"cpu": "Intel(R) Core(TM) Ultra 7 155U",
+		"node": "v26.15.1",
+		"platform": "linux",
+		"arch": "x64",
+		"memoryMetric": "RSS",
+		"sampleIntervalMs": 20,
+		"projectTypeScript": "6.0.3",
+		"totalMemoryGB": 12,
+		"tsc7": "7.1.2",
+		"vueTsc": "3.3.14"
+	},
+	"invalidRuns": {
+		"vue-tsc": [],
+		"vue-check": [],
+		"vue-check (1 thread)": []
+	},
+	"unstable": [],
+	"oraclesFinished": true,
+	"cores": 3,
+	"identical": true,
+	"bunCheckMatchesTsc7": true,
+	"bunVsTsc7": {
+		"onlyBunCheck": [],
+		"onlyTsc7": []
+	},
+	"endToEnd": {
+		"onlyExpected": [],
+		"onlyVueCheck": []
+	},
+	"typeScript7Changes": {
+		"added": [
+			"src/components/components/ReactivityGraphToolbar.vue(221,30): error TS2739: Type '{}' is missing the following properties from type 'Pick<ReactivityGraphNode, \"label\" | \"type\">': label, type",
+			"src/components/components/ReactivityGraphToolbar.vue(226,34): error TS2739: Type '{}' is missing the following properties from type 'Pick<ReactivityGraphNode, \"label\" | \"type\">': label, type"
+		],
+		"removed": [
+			"src/components/components/ReactivityGraphToolbar.vue(221,30): error TS2345: Argument of type '{}' is not assignable to parameter of type 'Pick<ReactivityGraphNode, \"type\" | \"label\">'.",
+			"src/components/components/ReactivityGraphToolbar.vue(226,34): error TS2345: Argument of type '{}' is not assignable to parameter of type 'Pick<ReactivityGraphNode, \"type\" | \"label\">'."
+		]
+	},
+	"vueHandling": {
+		"onlyVueCheck": [],
+		"onlyVueTsc": []
+	},
+	"project": "/tmp/next15/data/vue-devtools/vue-devtools/packages/client",
+	"runs": 1,
+	"summary": {
+		"vue-tsc": {
+			"errors": 95,
+			"medianPeakRssMB": 437,
+			"medianWallS": 3.48
+		},
+		"vue-check": {
+			"errors": 95,
+			"medianPeakRssMB": 234,
+			"medianWallS": 1.37,
+			"phases": {
+				"checkMB": 91,
+				"checkS": 0.16,
+				"codegenMB": 188,
+				"codegenS": 0.93,
+				"mapMB": 119,
+				"regeneratedFiles": 0,
+				"mapS": 0.26,
+				"vueFiles": 31
+			}
+		},
+		"vue-check (1 thread)": {
+			"errors": 95,
+			"medianPeakRssMB": 194,
+			"medianWallS": 1.05,
+			"phases": {
+				"checkMB": 78,
+				"checkS": 0.27,
+				"codegenMB": 142,
+				"codegenS": 0.51,
+				"mapMB": 121,
+				"regeneratedFiles": 0,
+				"mapS": 0.25,
+				"vueFiles": 31
+			}
+		}
+	}
+}
