@@ -1,0 +1,81 @@
+{
+	"environment": {
+		"bun": "1.5.0+absolute.1",
+		"containerMemoryLimit": "unknown",
+		"cpu": "Intel(R) Core(TM) Ultra 7 155U",
+		"node": "v26.15.1",
+		"platform": "win32",
+		"arch": "x64",
+		"memoryMetric": "working set",
+		"sampleIntervalMs": 20,
+		"projectTypeScript": "6.0.3",
+		"totalMemoryGB": 5,
+		"tsc7": "7.1.2",
+		"vueTsc": "3.3.12"
+	},
+	"invalidRuns": {
+		"vue-tsc": [],
+		"vue-check": [],
+		"vue-check (1 thread)": []
+	},
+	"unstable": [],
+	"oraclesFinished": true,
+	"cores": 3,
+	"identical": true,
+	"bunCheckMatchesTsc7": true,
+	"bunVsTsc7": {
+		"onlyBunCheck": [],
+		"onlyTsc7": []
+	},
+	"endToEnd": {
+		"onlyExpected": [],
+		"onlyVueCheck": []
+	},
+	"typeScript7Changes": {
+		"added": [],
+		"removed": []
+	},
+	"vueHandling": {
+		"onlyVueCheck": [],
+		"onlyVueTsc": []
+	},
+	"project": "C:\\c\\soybean-admin",
+	"runs": 1,
+	"summary": {
+		"vue-tsc": {
+			"errors": 1,
+			"medianPeakRssMB": 502,
+			"medianWallS": 7.12
+		},
+		"vue-check": {
+			"errors": 1,
+			"medianPeakRssMB": 185,
+			"medianWallS": 5.96,
+			"phases": {
+				"checkMB": 159,
+				"checkS": 1.1,
+				"codegenMB": 131,
+				"codegenS": 4.62,
+				"mapMB": 116,
+				"regeneratedFiles": 0,
+				"mapS": 0.01,
+				"vueFiles": 90
+			}
+		},
+		"vue-check (1 thread)": {
+			"errors": 1,
+			"medianPeakRssMB": 166,
+			"medianWallS": 5.61,
+			"phases": {
+				"checkMB": 140,
+				"checkS": 1.6,
+				"codegenMB": 133,
+				"codegenS": 3.75,
+				"mapMB": 131,
+				"regeneratedFiles": 0,
+				"mapS": 0,
+				"vueFiles": 90
+			}
+		}
+	}
+}

@@ -1,0 +1,84 @@
+{
+	"environment": {
+		"bun": "1.5.0+absolute.1",
+		"containerMemoryLimit": "unknown",
+		"cpu": "Intel(R) Core(TM) Ultra 7 155U",
+		"node": "v26.15.1",
+		"platform": "win32",
+		"arch": "x64",
+		"memoryMetric": "working set",
+		"sampleIntervalMs": 20,
+		"projectTypeScript": "6.0.3",
+		"totalMemoryGB": 5,
+		"tsc7": "7.1.2",
+		"vueTsc": "3.3.11"
+	},
+	"invalidRuns": {
+		"vue-tsc": [],
+		"vue-check": [],
+		"vue-check (1 thread)": []
+	},
+	"unstable": [],
+	"oraclesFinished": true,
+	"cores": 3,
+	"identical": true,
+	"bunCheckMatchesTsc7": true,
+	"bunVsTsc7": {
+		"onlyBunCheck": [],
+		"onlyTsc7": []
+	},
+	"endToEnd": {
+		"onlyExpected": [],
+		"onlyVueCheck": []
+	},
+	"typeScript7Changes": {
+		"added": [
+			"../../packages/@core/base/shared/src/utils/download.ts(117,5): error TS2322: Type '\"\"' is not assignable to type '\"anonymous\" | \"use-credentials\" | null'.",
+			"../../packages/effects/common-ui/src/components/captcha/slider-translate-captcha/index.vue(156,3): error TS2820: Type '\"Anonymous\"' is not assignable to type '\"anonymous\" | \"use-credentials\" | null'. Did you mean '\"anonymous\"'?"
+		],
+		"removed": []
+	},
+	"vueHandling": {
+		"onlyVueCheck": [],
+		"onlyVueTsc": []
+	},
+	"project": "C:\\c\\vue-vben-admin\\apps\\web-antdv-next",
+	"runs": 1,
+	"summary": {
+		"vue-tsc": {
+			"errors": 0,
+			"medianPeakRssMB": 1454,
+			"medianWallS": 45.54
+		},
+		"vue-check": {
+			"errors": 2,
+			"medianPeakRssMB": 421,
+			"medianWallS": 17.31,
+			"phases": {
+				"checkMB": 395,
+				"checkS": 5.32,
+				"codegenMB": 165,
+				"codegenS": 9.98,
+				"mapMB": 189,
+				"regeneratedFiles": 1,
+				"mapS": 1.82,
+				"vueFiles": 376
+			}
+		},
+		"vue-check (1 thread)": {
+			"errors": 2,
+			"medianPeakRssMB": 362,
+			"medianWallS": 17.11,
+			"phases": {
+				"checkMB": 335,
+				"checkS": 6.47,
+				"codegenMB": 170,
+				"codegenS": 8.81,
+				"mapMB": 184,
+				"regeneratedFiles": 1,
+				"mapS": 1.73,
+				"vueFiles": 376
+			}
+		}
+	}
+}
